@@ -218,8 +218,12 @@ def run_daily_signal(
 def _panel(cfg: FrameworkConfig, mds: list[MarketData], as_of: pd.Timestamp, warnings: list[str]) -> list[dict]:
     rows, failed = [], []
     for md in mds:
-        if md.bars.index[-1].normalize() != as_of.normalize():
-            continue  # no bar today: no view
+        if md.bars.index[-1].normalize() > as_of.normalize():
+            # Yahoo sometimes has a newer stock bar than the Nifty bar: judge every symbol at the
+            # same close (the Nifty's) by dropping the later bars - never by skipping the stock.
+            md = dataclasses.replace(md, bars=md.bars.loc[md.bars.index.normalize() <= as_of.normalize()])
+        if md.bars.empty or md.bars.index[-1].normalize() != as_of.normalize():
+            continue  # no bar on that close: no view
         try:
             rows += panel_for(cfg, md)
         except Exception as exc:  # the advisory panel must never stop the signal

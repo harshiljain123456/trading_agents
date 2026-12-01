@@ -1,0 +1,3 @@
+# name: RSI oversold bounce
+# note: RSI(14) climbs back above 30 after being below 30 yesterday
+( {cash} ( latest rsi( 14 ) crossed above 30 ) )

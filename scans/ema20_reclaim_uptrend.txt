@@ -1,0 +1,3 @@
+# name: EMA20 reclaim in an uptrend
+# note: close moves back above the 20-day EMA while the 20-day EMA is above the 100-day EMA
+( {cash} ( latest close crossed above latest ema( latest close , 20 ) and latest ema( latest close , 20 ) > latest ema( latest close , 100 ) ) )

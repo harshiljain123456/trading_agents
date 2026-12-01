@@ -1,0 +1,3 @@
+# name: MACD bullish crossover above the 200-day average
+# note: MACD line crosses above its signal line while the close is above the 200-day average
+( {cash} ( latest macd line( 26 , 12 , 9 ) crossed above latest macd signal( 26 , 12 , 9 ) and latest close > latest sma( latest close , 200 ) ) )

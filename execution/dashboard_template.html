@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nifty Filter Dashboard</title>
+<title>Nifty Research Desk</title>
 <meta name="robots" content="noindex">
 <!-- Interactive charts (zoom, pan, crosshair). If this CDN is unreachable the page falls back to built-in SVG charts. -->
 <script src="https://unpkg.com/lightweight-charts@4.1.3/dist/lightweight-charts.standalone.production.js"></script>
@@ -106,6 +106,50 @@ td.num, th.num { text-align: right; }
 .scard .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; margin-top: 8px; font-size: 12px; color: var(--text-2); }
 .scard .grid div { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
 footer { margin-top: 28px; font-size: 12px; color: var(--muted); }
+.tabs { display: flex; gap: 6px; margin-top: 16px; flex-wrap: wrap; border-bottom: 1px solid var(--border); }
+.tabs button { border: 0; border-radius: 8px 8px 0 0; padding: 8px 14px; font-size: 14px; font-weight: 600; background: none; color: var(--text-2); border-bottom: 2px solid transparent; }
+.tabs button[aria-selected="true"] { color: var(--text); border-bottom-color: var(--s1); }
+.tabs .cnt { font-weight: 500; color: var(--muted); font-size: 12px; margin-left: 4px; }
+.notesbtn { font-size: 12px; padding: 3px 9px; }
+#notes { margin-top: 8px; }
+details.sizer { display: block; }
+details.sizer summary { margin: 0; font-size: 13px; }
+details.sizer .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 8px; }
+.scangroup { margin-top: 14px; }
+.scangroup h3 { font-size: 13px; color: var(--text-2); margin: 0 0 6px; text-transform: uppercase; letter-spacing: .04em; }
+.searchbox { position: relative; flex: 1 1 320px; max-width: 460px; }
+.searchbox input { width: 100%; font: inherit; font-size: 15px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--text); }
+.searchbox input:focus { outline: 2px solid var(--s1); outline-offset: 1px; }
+.results { position: absolute; left: 0; right: 0; top: calc(100% + 4px); background: var(--surface); border: 1px solid var(--border);
+  border-radius: 10px; box-shadow: 0 8px 28px rgba(0,0,0,.18); z-index: 40; max-height: 380px; overflow-y: auto; }
+.results button { display: flex; width: 100%; justify-content: space-between; gap: 10px; border: 0; border-radius: 0; text-align: left;
+  padding: 8px 12px; background: none; color: var(--text); border-bottom: 1px solid var(--grid); }
+.results button:hover, .results button.active { background: var(--bg); }
+.results .nm { color: var(--text-2); font-size: 12px; }
+.results a.btn { text-decoration: none; font-size: 12.5px; }
+.chip.NEAR { background: rgba(42,120,214,.13); color: var(--s1); }
+.chip.PASS { background: var(--chip-buy); color: var(--good); min-width: 56px; }
+.chip.BLOCK { background: var(--chip-sell); color: var(--critical); min-width: 56px; }
+.linkbtn { background: none; border: 0; padding: 0; color: var(--text); font-weight: 650; cursor: pointer; text-align: left; }
+.linkbtn:hover { color: var(--s1); text-decoration: underline; }
+.sizer { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 10px; padding: 8px 10px; border: 1px dashed var(--border); border-radius: 10px; }
+.sizer input { width: 110px; font: inherit; font-size: 13px; padding: 5px 8px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text); }
+.scans { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; margin-top: 10px; }
+.scan { border: 1px solid var(--grid); border-radius: 10px; padding: 10px 12px; }
+.scan h3 { font-size: 14px; margin: 0 0 2px; }
+.scan .m { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.scan .m button { font-size: 12px; padding: 2px 8px; border-radius: 999px; }
+details summary { cursor: pointer; color: var(--text-2); font-size: 12px; margin-top: 6px; }
+details code { display: block; white-space: pre-wrap; font-size: 11.5px; background: var(--bg); padding: 6px 8px; border-radius: 6px; margin-top: 4px; word-break: break-word; }
+.drawer { position: fixed; inset: 0; z-index: 50; background: rgba(0,0,0,.42); display: flex; justify-content: flex-end; }
+.drawer .panel { width: min(860px, 100%); height: 100%; overflow-y: auto; background: var(--bg); padding: 18px 18px 40px; box-shadow: -8px 0 30px rgba(0,0,0,.25); }
+.drawer .close { position: sticky; top: 0; float: right; z-index: 2; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px; margin-top: 8px; }
+.fact { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 8px 10px; }
+.fact .l { font-size: 11.5px; color: var(--text-2); } .fact .v { font-weight: 650; font-variant-numeric: tabular-nums; }
+.about { white-space: pre-line; font-size: 14px; line-height: 1.55; }
+.lv-ok { color: var(--good); } .lv-block { color: var(--critical); } .lv-warn { color: var(--warning); }
 @media (max-width: 700px) {
   .hero { grid-template-columns: 1fr; }
   .state { font-size: 24px; }
@@ -113,6 +157,8 @@ footer { margin-top: 28px; font-size: 12px; color: var(--muted); }
   .stock-table { display: none; }
   .cards { display: block; }
   .chartbox { height: 280px; }
+  .drawer .panel { padding: 14px 12px 40px; }
+  .searchbox { max-width: none; }
 }
 </style>
 </head>
@@ -120,25 +166,78 @@ footer { margin-top: 28px; font-size: 12px; color: var(--muted); }
 <div class="wrap">
   <header>
     <div>
-      <h1>Nifty crash-filter · paper trading</h1>
+      <h1>Nifty research desk</h1>
       <div class="sub" id="updated"></div>
+      <button type="button" class="notesbtn" id="notesBtn" hidden aria-expanded="false" aria-controls="notes"></button>
+      <div id="notes" hidden></div>
+    </div>
+    <div class="searchbox" role="search">
+      <input id="q" type="search" placeholder="Search any company - name, symbol or sector…" autocomplete="off" aria-label="Search company" aria-controls="qres">
+      <div class="results" id="qres" hidden></div>
     </div>
     <button id="themeBtn" type="button" aria-label="Toggle light or dark theme">◐ Theme</button>
   </header>
 
   <section class="card hero" aria-label="Today's signal">
-    <div><div class="sub">Nifty filter</div><div class="state" id="state"></div></div>
-    <div><div class="sub" id="nextLabel"></div><div class="action" id="action"></div><div class="sub" id="regime"></div></div>
+    <div><div class="sub">Market trend (Nifty 50)</div><div class="state" id="state"></div></div>
+    <div><div class="action" id="action"></div><div class="sub" id="regime"></div></div>
   </section>
-  <div id="warnings"></div>
-  <section class="kpis" id="kpis" aria-label="Key numbers"></section>
+  <nav class="tabs" role="tablist" aria-label="Sections">
+    <button type="button" role="tab" data-tab="short" aria-selected="true">BOSS shortlist<span class="cnt" id="cntShort"></span></button>
+    <button type="button" role="tab" data-tab="scans" aria-selected="false">Scans<span class="cnt" id="cntScans"></span></button>
+    <button type="button" role="tab" data-tab="market" aria-selected="false">Market &amp; agents</button>
+  </nav>
 
-  <!-- Nifty chart -->
-  <section class="card">
+  <!-- BOSS shortlist -->
+  <section class="card" aria-label="BOSS shortlist" data-pane="short">
     <div class="card-head">
       <div>
-        <h2>Nifty 50 and the filter</h2>
-        <div class="sub">Scroll or pinch to zoom, drag to pan, hover for exact values. Grey bands = filter in cash; arrows mark each switch.</div>
+        <h2>BOSS shortlist <span class="muted" style="font-weight:400;font-size:13px" id="deskUni"></span></h2>
+        <div class="sub" id="deskSub"></div>
+      </div>
+      <div class="ranges"><button type="button" id="dlShort">⬇ Shortlist CSV</button></div>
+    </div>
+    <div class="toolbar">
+      <label class="sub">Show <select id="fTag" aria-label="Which calls">
+        <option value="">BUY + near-BUY</option><option value="BUY">▲ BUY only</option><option value="NEAR">≈ near-BUY only</option></select></label>
+      <label class="sub"><input type="checkbox" id="fPass"> only risk-check PASS</label>
+      <label class="sub">Sector <select id="fSector" aria-label="Sector"><option value="">all</option></select></label>
+      <label class="sub">Sort <select id="sSort" aria-label="Sort">
+        <option value="k">Closest to BUY ↓</option><option value="conf">BOSS strength ↓</option>
+        <option value="rp">Past record: target hit ↓</option><option value="stop">Tightest stop ↑</option><option value="s">Name A–Z</option></select></label>
+      <span class="sub" id="shortShown"></span>
+      <span class="live" id="live" title=""><i></i><span></span></span>
+    </div>
+    <details class="sizer" aria-label="Quantity settings">
+      <summary>⚙ Quantity settings <span class="muted" id="zSummary"></span></summary>
+      <div class="row">
+        <label class="sub">Your capital ₹ <input id="zCap" type="number" min="0" step="10000" inputmode="numeric"></label>
+        <label class="sub">Max loss per trade ₹ <input id="zLoss" type="number" min="0" step="500" inputmode="numeric"></label>
+        <label class="sub">Max per stock % <input id="zPos" type="number" min="1" max="100" step="1" inputmode="numeric"></label>
+      </div>
+      <div class="sub muted" style="margin-top:6px">Only used to work out the Qty column: Qty = max loss ÷ (close − stop), capped so one stock is at most the per-stock % of your capital. Saved in this browser only.</div>
+    </details>
+    <div class="scroll stock-table"><table id="shortTable"></table></div>
+    <div class="cards" id="shortCards"></div>
+    <div class="note" id="deskRules"></div>
+  </section>
+
+  <!-- Chartink-style scans -->
+  <section class="card" aria-label="Scans" data-pane="scans" hidden>
+    <h2>Scans <span class="muted" style="font-weight:400;font-size:13px">· Chartink-style scan codes run on our own data</span></h2>
+    <div class="sub">Price-and-volume patterns checked on every stock after the close. Tap a stock to open its page. A stock showing up in a scan is not a buy call - check its BOSS view and risk first.</div>
+    <div class="toolbar"><label class="sub"><input type="checkbox" id="fScanHits" checked> hide scans with no matches today</label><span class="sub" id="scanShown"></span></div>
+    <div id="scanList"></div>
+    <div class="note">To add a scan, copy a screener's scan code from chartink.com into a new file in the <code>scans/</code> folder (see <code>scans/README.md</code>).</div>
+  </section>
+
+  <!-- Nifty chart -->
+  <section class="kpis" id="kpis" aria-label="Key numbers" data-pane="market" hidden></section>
+  <section class="card" data-pane="market" hidden>
+    <div class="card-head">
+      <div>
+        <h2>Nifty 50 trend</h2>
+        <div class="sub">Scroll or pinch to zoom, drag to pan, hover for exact values. Grey bands = weak market (Nifty below its averages in a downtrend); arrows mark each change.</div>
       </div>
       <div class="ranges" id="ranges" role="group" aria-label="Chart range">
         <button type="button" data-r="21">1M</button><button type="button" data-r="63">3M</button>
@@ -150,82 +249,26 @@ footer { margin-top: 28px; font-size: 12px; color: var(--muted); }
     <div class="chartbox" id="niftyChart"></div>
   </section>
 
-  <!-- Portfolio -->
-  <section class="card" aria-label="Paper portfolio">
-    <div class="card-head">
-      <div><h2>Paper portfolio</h2><div class="sub" id="paperSub"></div></div>
-      <div class="ranges"><button type="button" id="dlPaper">⬇ Paper value CSV</button></div>
-    </div>
-    <div class="kpis" id="pfKpis"></div>
-    <div class="chartbox small" id="paperChart"></div>
-    <h2 style="margin-top:16px">Open positions</h2>
-    <div class="scroll" id="posWrap"><table id="posTable"></table></div>
-  </section>
-
-  <section class="card" id="ordersCard" hidden>
-    <h2>Orders for the next session</h2>
-    <div class="sub">Paper only. Amounts are targets at the next open; share counts are rounded down at today's close.</div>
-    <div class="scroll"><table id="ordersTable"></table></div>
-  </section>
-
   <!-- Agent panel -->
-  <section class="card">
-    <h2>Agent panel <span class="muted" style="font-weight:400;font-size:13px">· advisory only, does not change the paper trades</span></h2>
+  <section class="card" data-pane="market" hidden>
+    <h2>What the agents say about the Nifty 50</h2>
     <div class="sub">Each agent's view on the Nifty at today's close. Hover or tap a view to see the numbers behind it.</div>
     <div class="scroll" style="max-height:none"><table id="niftyPanel"></table></div>
     <div id="bossExplain" class="explain" hidden></div>
   </section>
 
-  <!-- Stocks -->
-  <section class="card">
-    <div class="card-head">
-      <div><h2>The 50 stocks</h2><div class="sub">Every agent's view per stock. ⚠ = agents disagree (at least one BUY and one SELL).</div></div>
-      <div class="ranges"><button type="button" id="dlStocks">⬇ Stock list CSV</button></div>
-    </div>
-    <div class="counts" id="counts"></div>
-    <div class="toolbar">
-      <input id="search" type="search" placeholder="Search stock…" aria-label="Search stock">
-      <span class="live" id="live" title=""><i></i><span></span></span>
-      <label class="sub">Show where
-        <select id="fAgent" aria-label="Agent"></select> says
-        <select id="fSignal" aria-label="Action">
-          <option value="">any action</option><option value="BUY">▲ BUY</option><option value="SELL">▼ SELL</option><option value="HOLD">⏸ HOLD</option>
-        </select>
-      </label>
-      <label class="sub"><input type="checkbox" id="fDis"> only ⚠ disagreements</label>
-      <label class="sub">Sort
-        <select id="sortBy" aria-label="Sort">
-          <option value="sym">Name A–Z</option>
-          <option value="boss_conf">Boss confidence ↓</option>
-          <option value="trend_conf">Trend confidence ↓</option>
-          <option value="dis">Most disagreement ↓</option>
-        </select>
-      </label>
-      <span class="sub" id="shown"></span>
-    </div>
-    <div class="scroll stock-table"><table id="stockTable"></table></div>
-    <div class="cards" id="stockCards"></div>
-  </section>
-
-  <section class="card">
-    <h2>Live scorecard</h2>
+  <section class="card" data-pane="market" hidden>
+    <h2>Agent scorecard</h2>
     <div class="sub" id="scoreSub"></div>
     <div class="scroll" style="max-height:none"><table id="scoreTable"></table></div>
   </section>
 
-  <section class="card">
-    <div class="card-head">
-      <div><h2>Journal</h2><div class="sub">One line per trading day, written on the day and never changed.</div></div>
-      <div class="ranges"><button type="button" id="dlJournal">⬇ Journal CSV</button></div>
-    </div>
-    <div class="scroll"><table id="journalTable"></table></div>
-  </section>
-
   <footer>
-    Paper trading only - no orders are sent anywhere. Backtest and paper results are not a promise of future returns.
-    Data: Yahoo Finance end-of-day prices (free, unofficial). Universe: <span id="universe"></span>.
+    Research only - not investment advice, and no orders are sent anywhere. Calls, replays and backtests are not a promise of future returns.
+    Data: Yahoo Finance end-of-day prices and company data (free, unofficial); NSE index constituents. Scanned universe: <span id="universe"></span>.
   </footer>
 </div>
+<div class="drawer" id="drawer" hidden role="dialog" aria-modal="true" aria-labelledby="dTitle"><div class="panel" id="dPanel"></div></div>
 <div class="tip" id="tip" role="status"></div>
 <div class="pop" id="pop" role="tooltip"></div>
 
@@ -235,6 +278,7 @@ const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
 const inr = (v, d = 0) => v == null || isNaN(v) ? "–" : Number(v).toLocaleString("en-IN", {maximumFractionDigits: d, minimumFractionDigits: d});
 const pct = (v, d = 2) => v == null || isNaN(v) ? "–" : (v >= 0 ? "+" : "") + (v * 100).toFixed(d) + "%";
+const fmtDate = d => new Date(d + "T00:00:00").toLocaleDateString("en-IN", {day: "2-digit", month: "short", year: "numeric"});
 const css = (n) => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const tip = $("tip"), pop = $("pop");
 const L = D.agent_labels;
@@ -284,27 +328,44 @@ function downloadCSV(name, rows, cols) {
     const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
     root.dataset.theme = dark ? "light" : "dark";
     try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
-    drawCharts();
+    if (marketDrawn) drawCharts();
   };
 })();
 
 /* ---------- header, hero, KPIs ---------- */
-$("updated").textContent = `As of close ${D.as_of} · updated ${D.updated}`;
-$("universe").textContent = D.universe;
+const DK = D.desk || {shortlist: [], index: [], scans: [], rules: {}, scanned: 0, skipped: 0, universe: D.universe, as_of: D.as_of};
+$("updated").textContent = `Stocks as of close ${DK.as_of ? fmtDate(DK.as_of) : D.as_of} · Nifty trend as of ${D.as_of} · updated ${D.updated}`;
+$("universe").textContent = `${DK.universe} (${DK.scanned} stocks scanned)`;
 const on = D.filter === "INVESTED";
-$("state").innerHTML = `<span class="dot" style="background:${on ? "var(--good)" : "var(--muted)"}"></span>${on ? "▲ INVESTED" : "⏸ IN CASH"}` +
+$("state").innerHTML = `<span class="dot" style="background:${on ? "var(--good)" : "var(--critical)"}"></span>${on ? "▲ Healthy" : "▼ Weak"}` +
   (D.filter_changed ? `<span class="changed">changed today</span>` : "");
-$("nextLabel").textContent = `Action for the next session (~${D.next_session}, at the open)`;
-$("action").textContent = D.action;
+$("action").textContent = on ? "Nifty is above its 20- and 100-day averages in a confirmed trend - buys have the market behind them."
+  : "Nifty is below its averages in a downtrend - be selective with any buy.";
 $("regime").textContent = D.nifty.regime;
-$("warnings").innerHTML = (D.warnings || []).map(w => `<div class="warn">⚠ ${esc(w)}</div>`).join("");
-const P = D.paper;
+/* data notes: kept out of the way behind a small button */
+const NOTES = D.warnings || [];
+if (NOTES.length) {
+  const nb = $("notesBtn");
+  nb.hidden = false; nb.textContent = `ⓘ Data notes (${NOTES.length})`;
+  $("notes").innerHTML = NOTES.map(w => `<div class="note">• ${esc(w)}</div>`).join("");
+  nb.onclick = () => { const open = $("notes").hidden; $("notes").hidden = !open; nb.setAttribute("aria-expanded", String(open)); };
+}
+/* tabs */
+let marketDrawn = false;
+function showTab(t) {
+  document.querySelectorAll(".tabs button").forEach(b => b.setAttribute("aria-selected", String(b.dataset.tab === t)));
+  document.querySelectorAll("[data-pane]").forEach(el => { el.hidden = el.dataset.pane !== t; });
+  if (t === "market" && !marketDrawn) { marketDrawn = true; drawCharts(); }
+  try { localStorage.setItem("tab", t); } catch (e) {}
+}
+document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => showTab(b.dataset.tab));
+const nBuy = DK.shortlist.filter(r => r.t === "BUY").length, nNear = DK.shortlist.filter(r => r.t === "NEAR").length;
 $("kpis").innerHTML = [
   ["Nifty 50 close", inr(D.nifty.close, 2), ""],
   ["20-day average", inr(D.nifty.ema_fast, 2), D.nifty.close >= D.nifty.ema_fast ? "Nifty above it" : "Nifty below it"],
   ["100-day average", inr(D.nifty.ema_slow, 2), D.nifty.close >= D.nifty.ema_slow ? "Nifty above it" : "Nifty below it"],
   ["Trend strength (ADX)", Number(D.nifty.adx).toFixed(1), D.nifty.adx >= 20 ? "strong trend (≥ 20)" : "no clear trend (< 20)"],
-  ["Paper book value", "₹" + inr(P.value), pct(P.ret) + " since " + P.start],
+  ["BOSS calls today", `▲ ${nBuy} · ≈ ${nNear}`, `BUY · near-BUY of ${DK.scanned} stocks`],
 ].map(([l, v, n]) => `<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="n">${n}</div></div>`).join("");
 
 /* ---------- live status (NSE cash market hours, IST; exchange holidays not included) ---------- */
@@ -324,14 +385,13 @@ liveStatus(); setInterval(liveStatus, 60000);
 const hasLW = typeof window.LightweightCharts !== "undefined";
 let charts = [], niftyChart = null;
 const niftyRows = D.nifty_hist || [];
-const ph = D.paper_hist || [];
 const niftySeries = [
   {key: "c", name: "Nifty 50", color: "--s1"},
   {key: "f", name: "20-day average", color: "--s2"},
   {key: "s", name: "100-day average", color: "--s3"},
 ];
 $("niftyLegend").innerHTML = niftySeries.map(s => `<span><i style="background:var(${s.color})"></i>${s.name}</span>`).join("") +
-  `<span><i class="band"></i>filter in cash</span><span>▲▼ filter switch</span>`;
+  `<span><i class="band"></i>weak market</span><span>▲▼ trend change</span>`;
 
 function chartTip(el, html, x, y) {
   if (!html) { tip.style.display = "none"; return; }
@@ -342,7 +402,6 @@ function chartTip(el, html, x, y) {
 }
 const tkey = t => typeof t === "string" ? t : typeof t === "number" ? new Date(t * 1000).toISOString().slice(0, 10)
   : `${t.year}-${String(t.month).padStart(2, "0")}-${String(t.day).padStart(2, "0")}`;
-const fmtDate = d => new Date(d + "T00:00:00").toLocaleDateString("en-IN", {day: "2-digit", month: "short", year: "numeric"});
 
 function lwBase(el) {
   return LightweightCharts.createChart(el, {
@@ -372,7 +431,7 @@ function drawNiftyLW(el) {
   for (let i = 1; i < niftyRows.length; i++) if (niftyRows[i].m !== niftyRows[i - 1].m) {
     const inv = niftyRows[i].m === 1;
     marks.push({time: niftyRows[i].d, position: inv ? "belowBar" : "aboveBar", color: inv ? css("--good") : css("--critical"),
-      shape: inv ? "arrowUp" : "arrowDown", text: inv ? "invest" : "to cash"});
+      shape: inv ? "arrowUp" : "arrowDown", text: inv ? "healthy" : "weak"});
   }
   ser[0].setMarkers(marks);
   const byDate = Object.fromEntries(niftyRows.map(r => [r.d, r]));
@@ -382,23 +441,7 @@ function drawNiftyLW(el) {
     if (!r) { tip.style.display = "none"; return; }
     chartTip(el, `<div class="muted">${fmtDate(r.d)}</div>` +
       niftySeries.map(s => `<div><span class="sw" style="background:var(${s.color})"></span>${s.name}: <b>${inr(r[s.key], 2)}</b></div>`).join("") +
-      `<div class="muted">filter: ${r.m ? "▲ invested" : "⏸ in cash"}</div>`, p.point.x, p.point.y);
-  });
-  el.addEventListener("mouseleave", () => tip.style.display = "none");
-  return ch;
-}
-
-function drawPaperLW(el) {
-  const ch = lwBase(el);
-  const line = ch.addLineSeries({color: css("--s1"), lineWidth: 2, priceLineVisible: false});
-  line.setData(ph.map(r => ({time: r.d, value: r.v})));
-  line.createPriceLine({price: P.capital, color: css("--muted"), lineWidth: 1, lineStyle: 2, axisLabelVisible: true, title: "start"});
-  ch.timeScale().fitContent();
-  const byDate = Object.fromEntries(ph.map(r => [r.d, r]));
-  ch.subscribeCrosshairMove(p => {
-    if (!p.time || !p.point) { tip.style.display = "none"; return; }
-    const r = byDate[tkey(p.time)]; if (!r) { tip.style.display = "none"; return; }
-    chartTip(el, `<div class="muted">${fmtDate(r.d)}</div><div>Paper value: <b>₹${inr(r.v)}</b></div><div class="muted">${pct(r.v / P.capital - 1)} · invested ${(r.i * 100).toFixed(0)}%</div>`, p.point.x, p.point.y);
+      `<div class="muted">market: ${r.m ? "▲ healthy" : "▼ weak"}</div>`, p.point.x, p.point.y);
   });
   el.addEventListener("mouseleave", () => tip.style.display = "none");
   return ch;
@@ -439,50 +482,17 @@ document.querySelectorAll("#ranges button").forEach(b => b.onclick = () => { cur
 
 function drawCharts() {
   charts.forEach(c => c.remove()); charts = []; niftyChart = null;
-  const nEl = $("niftyChart"), pEl = $("paperChart");
-  nEl.innerHTML = ""; pEl.innerHTML = "";
+  const nEl = $("niftyChart");
+  nEl.innerHTML = "";
   let lwOK = hasLW;
   if (lwOK && niftyRows.length) {
     try { niftyChart = drawNiftyLW(nEl); charts.push(niftyChart); applyRange(); }
     catch (e) { console.error("interactive chart failed, using static chart", e); lwOK = false; nEl.innerHTML = ""; niftyChart = null; }
   }
   if (!lwOK) svgChart(nEl, niftyRows, niftySeries, {band: r => r.m === 0, label: "Nifty 50 with averages"});
-  if (!ph.length) { pEl.style.height = "auto"; pEl.innerHTML = `<div class="note">The paper book starts trading on ${P.start}; the value line appears after the first sessions.</div>`; }
-  else {
-    let ok = lwOK;
-    if (ok) { try { charts.push(drawPaperLW(pEl)); } catch (e) { console.error(e); ok = false; pEl.innerHTML = ""; } }
-    if (!ok) svgChart(pEl, ph, [{key: "v", name: "Paper value", color: "--s1"}], {height: 220, label: "Paper value"});
-  }
   $("ranges").hidden = !lwOK;
 }
-drawCharts();
-
-/* ---------- portfolio ---------- */
-const POS = D.positions || [], REC = D.record || {wins: 0, losses: 0, realized: 0};
-const unreal = POS.reduce((a, p) => a + p.pnl, 0), invested = POS.reduce((a, p) => a + p.value, 0);
-const closed = REC.wins + REC.losses;
-$("paperSub").textContent = `Started ${P.start} with ₹${inr(P.capital)} · ${P.sessions} sessions · tax set aside ₹${inr(P.tax)}`;
-$("pfKpis").innerHTML = [
-  ["Open positions", POS.length, POS.length ? `₹${inr(invested)} invested` : "all in cash"],
-  ["Unrealised P&L", `<span class="${unreal >= 0 ? "pos" : "neg"}">${unreal >= 0 ? "▲" : "▼"} ₹${inr(Math.abs(unreal))}</span>`, invested ? pct(unreal / (invested - unreal)) + " on cost" : "–"],
-  ["Realised P&L", `<span class="${REC.realized >= 0 ? "pos" : "neg"}">₹${inr(REC.realized)}</span>`, "before tax and charges"],
-  ["Win / loss", closed ? `${REC.wins} / ${REC.losses}` : "–", closed ? `${(REC.wins / closed * 100).toFixed(0)}% of sells were gains` : "no sells yet"],
-  ["Cash", "₹" + inr(P.cash), `${Math.max(0, 100 - P.invested * 100).toFixed(0)}% of the book`],
-].map(([l, v, n]) => `<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="n">${n}</div></div>`).join("");
-if (!POS.length) {
-  $("posTable").innerHTML = `<tbody><tr><td class="sub">No open positions${on ? "" : " - the Nifty filter is in cash"}.</td></tr></tbody>`;
-} else {
-  $("posTable").innerHTML = `<thead><tr><th>Stock</th><th class="num">Shares</th><th class="num">Avg cost</th><th class="num">Last</th><th class="num">Value</th><th class="num">P&amp;L</th><th class="num">P&amp;L %</th><th class="hide-sm">Since</th></tr></thead><tbody>` +
-    POS.sort((a, b) => b.pnl - a.pnl).map(p => `<tr><td><b>${esc(p.symbol)}</b></td><td class="num">${inr(p.units, 2)}</td><td class="num">${inr(p.avg_cost, 2)}</td><td class="num">${inr(p.last, 2)}</td><td class="num">₹${inr(p.value)}</td><td class="num ${p.pnl >= 0 ? "pos" : "neg"}">${p.pnl >= 0 ? "▲" : "▼"} ₹${inr(Math.abs(p.pnl))}</td><td class="num ${p.pnl >= 0 ? "pos" : "neg"}">${pct(p.pnl_pct)}</td><td class="hide-sm">${esc(p.since)}</td></tr>`).join("") + "</tbody>";
-}
-$("dlPaper").onclick = () => downloadCSV("paper_book_value.csv", ph, [["date", r => r.d], ["value_rs", r => r.v], ["invested_share", r => r.i]]);
-
-/* ---------- orders ---------- */
-if ((D.orders || []).length) {
-  $("ordersCard").hidden = false;
-  $("ordersTable").innerHTML = `<thead><tr><th>Stock</th><th>Side</th><th class="num">Amount (₹)</th><th class="num">~Shares</th><th class="num">At close</th></tr></thead><tbody>` +
-    D.orders.map(o => `<tr><td>${esc(o.symbol)}</td><td><span class="chip ${o.side}">${ICON[o.side]} ${o.side}</span></td><td class="num">${inr(o.rupees)}</td><td class="num">${o.approx_shares}</td><td class="num">${inr(o.ref_price, 2)}</td></tr>`).join("") + "</tbody>";
-}
+/* charts are drawn when the Market tab is first opened (a hidden box has no width) */
 
 /* ---------- agent views ---------- */
 const INPUT_NAMES = {ema_fast: "20-day average", ema_slow: "100-day average", adx: "ADX (trend strength)", realized_vol: "realised volatility",
@@ -529,63 +539,6 @@ if ($("explainBtn")) $("explainBtn").onclick = () => {
   if (open) box.innerHTML = bossMathHTML(bossN.math, "the Nifty 50");
 };
 
-/* ---------- stocks ---------- */
-const stocks = Object.entries(D.panel_stocks || {}).map(([sym, s]) => {
-  const views = s.views, buy = [], sell = [];
-  Object.entries(views).forEach(([a, v]) => { if (a === "boss") return; if (v.s === "BUY") buy.push(a); if (v.s === "SELL") sell.push(a); });
-  return {sym, close: s.close, views, buy, sell, dis: buy.length && sell.length ? Math.min(buy.length, sell.length) + (buy.length + sell.length) / 10 : 0};
-});
-const agentsPresent = ORDER.filter(a => stocks.some(s => s.views[a]));
-$("counts").innerHTML = agentsPresent.map(a => {
-  const c = {BUY: 0, SELL: 0, HOLD: 0, "n/a": 0};
-  stocks.forEach(s => { const v = s.views[a]; if (v) c[v.s] = (c[v.s] || 0) + 1; });
-  const tot = stocks.length || 1;
-  return `<div class="count"><b>${esc(L[a] || a)}</b>▲ ${c.BUY} · ▼ ${c.SELL} · ⏸ ${c.HOLD}${c["n/a"] ? " · – " + c["n/a"] : ""}
-    <div class="bar" aria-hidden="true"><span style="width:${c.BUY / tot * 100}%;background:var(--good)"></span><span style="width:${c.SELL / tot * 100}%;background:var(--critical)"></span><span style="width:${(c.HOLD + c["n/a"]) / tot * 100}%;background:var(--grid)"></span></div></div>`;
-}).join("");
-$("fAgent").innerHTML = agentsPresent.map(a => `<option value="${a}" ${a === "boss" ? "selected" : ""}>${esc(L[a] || a)}</option>`).join("");
-const alertBtn = s => s.dis ? `<button type="button" class="alert" ${popAttr(`<b>⚠ Agents disagree on ${esc(s.sym)}</b><div>▲ BUY: ${s.buy.map(a => esc(L[a])).join(", ")}</div><div>▼ SELL: ${s.sell.map(a => esc(L[a])).join(", ")}</div><div class="muted" style="margin-top:4px">Mixed signals usually mean low conviction; the boss tends to hold.</div>`)} aria-label="Agents disagree">⚠</button>` : "";
-const bossBtn = s => s.views.boss && s.views.boss.math ? `<button type="button" class="alert" style="color:var(--text-2)" ${popAttr(bossMathHTML(s.views.boss.math, s.sym))} aria-label="Explain boss for ${esc(s.sym)}">ⓘ</button>` : "";
-let sortKey = "sym", sortDir = 1, lastRows = [];
-function filtered() {
-  const q = $("search").value.trim().toUpperCase(), fa = $("fAgent").value, fs = $("fSignal").value, fd = $("fDis").checked;
-  const conf = (s, a) => s.views[a] ? +s.views[a].c : -1, rank = {BUY: 0, SELL: 1, HOLD: 2, "n/a": 3};
-  let rows = stocks.filter(s => (!q || s.sym.includes(q)) && (!fs || (s.views[fa] && s.views[fa].s === fs)) && (!fd || s.dis));
-  const k = sortKey;
-  rows.sort((a, b) => {
-    let d;
-    if (k === "sym") d = a.sym.localeCompare(b.sym);
-    else if (k === "close") d = a.close - b.close;
-    else if (k === "boss_conf") d = conf(b, "boss") - conf(a, "boss");
-    else if (k === "trend_conf") d = conf(b, "regime_detector") - conf(a, "regime_detector");
-    else if (k === "dis") d = b.dis - a.dis || a.sym.localeCompare(b.sym);
-    else { const va = a.views[k], vb = b.views[k]; d = (va ? rank[va.s] : 9) - (vb ? rank[vb.s] : 9) || conf(b, k) - conf(a, k); }
-    return d * sortDir;
-  });
-  return rows;
-}
-function renderStocks() {
-  const rows = lastRows = filtered();
-  $("shown").textContent = `${rows.length} of ${stocks.length} stocks`;
-  $("stockTable").innerHTML = `<thead><tr><th class="sort" data-k="sym">Stock</th><th class="sort num hide-sm" data-k="close">Close</th>` +
-    agentsPresent.map(a => `<th class="sort" data-k="${a}">${esc(L[a] || a)}</th>`).join("") + "</tr></thead><tbody>" +
-    rows.map(s => `<tr><td><b>${esc(s.sym)}</b> ${alertBtn(s)}</td><td class="num hide-sm">${inr(s.close, 2)}</td>` +
-      agentsPresent.map(a => `<td>${s.views[a] ? chip(a, s.views[a]) : "–"}${a === "boss" ? " " + bossBtn(s) : ""}</td>`).join("") + "</tr>").join("") + "</tbody>";
-  $("stockTable").querySelectorAll("th.sort").forEach(th => th.onclick = () => {
-    if (sortKey === th.dataset.k) sortDir = -sortDir; else { sortKey = th.dataset.k; sortDir = 1; }
-    $("sortBy").value = ["sym", "boss_conf", "trend_conf", "dis"].includes(sortKey) ? sortKey : "sym"; renderStocks(); });
-  $("stockCards").innerHTML = rows.map(s => `<div class="scard"><div class="top"><div><b>${esc(s.sym)}</b> ${alertBtn(s)} <span class="muted">₹${inr(s.close, 2)}</span></div>
-      <div>${s.views.boss ? chip("boss", s.views.boss) : ""} ${bossBtn(s)}</div></div>
-      <div class="grid">${agentsPresent.filter(a => a !== "boss").map(a => `<div><span>${esc(L[a] || a)}</span>${s.views[a] ? chip(a, s.views[a]) : "–"}</div>`).join("")}</div></div>`).join("") ||
-    `<div class="note">No stocks match these filters.</div>`;
-}
-["search", "fAgent", "fSignal", "fDis"].forEach(id => $(id).addEventListener("input", renderStocks));
-$("sortBy").addEventListener("input", () => { sortKey = $("sortBy").value; sortDir = 1; renderStocks(); });
-renderStocks();
-$("dlStocks").onclick = () => downloadCSV(`agent_views_${(D.as_of || "").replace(/[^0-9A-Za-z-]/g, "_")}.csv`, lastRows,
-  [["stock", r => r.sym], ["close", r => r.close], ["disagreement", r => r.dis ? "yes" : "no"]].concat(
-    agentsPresent.flatMap(a => [[a, r => r.views[a] ? r.views[a].s : ""], [a + "_confidence", r => r.views[a] ? r.views[a].c : ""], [a + "_why", r => r.views[a] ? r.views[a].why : ""]])));
-
 /* ---------- scorecard ---------- */
 const SC = D.scorecard;
 if (!SC || !SC.scores.some(s => s.calls)) {
@@ -596,11 +549,277 @@ if (!SC || !SC.scores.some(s => s.calls)) {
     SC.scores.map(s => `<tr><td>${esc(L[s.agent] || s.agent)}</td><td class="num">${s.calls}</td><td class="num">${s.buys}</td><td class="num">${s.sells}</td><td class="num">${s.hit_rate == null ? "–" : (s.hit_rate * 100).toFixed(0) + "%"}</td><td class="num">${pct(s.avg_signed_return)}</td></tr>`).join("") + "</tbody>";
 }
 
-/* ---------- journal ---------- */
-const J = D.journal || [];
-$("journalTable").innerHTML = `<thead><tr><th>Close</th><th class="num">Nifty</th><th class="num hide-sm">20-day</th><th class="num hide-sm">100-day</th><th class="num hide-sm">ADX</th><th>Filter</th><th>Action</th><th class="num">Paper value</th></tr></thead><tbody>` +
-  J.map(j => `<tr><td>${esc(j.as_of_close)}</td><td class="num">${inr(+j.nifty_close, 2)}</td><td class="num hide-sm">${inr(+j.ema_fast, 2)}</td><td class="num hide-sm">${inr(+j.ema_slow, 2)}</td><td class="num hide-sm">${(+j.adx).toFixed(1)}</td><td>${j.filter === "INVESTED" ? "▲" : "⏸"} ${esc(j.filter)}</td><td class="sub">${esc(j.action_next_session)}</td><td class="num">₹${inr(+j.paper_value)}</td></tr>`).join("") + "</tbody>";
-$("dlJournal").onclick = () => downloadCSV("journal.csv", J, Object.keys(J[0] || {}).map(k => [k, r => r[k]]));
+/* ---------- research desk: shortlist ---------- */
+const SL = DK.shortlist || [], IDX = DK.index || [], R = DK.rules || {};
+const safe = s => String(s).toUpperCase().replace(/[^A-Z0-9]/g, "_");
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : v; } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} },
+};
+$("zCap").value = store.get("zCap", "1000000"); $("zLoss").value = store.get("zLoss", "5000"); $("zPos").value = store.get("zPos", "20");
+$("deskUni").textContent = `· ${DK.universe} · ${DK.scanned} stocks checked${DK.skipped ? ` (${DK.skipped} could not be)` : ""}`;
+$("deskSub").textContent = "Every stock is checked in the background after the close. Only BOSS ▲ BUY calls and ≈ near-BUYs are listed " +
+  `(the vote leans up and has covered at least ${Math.round((R.near_threshold || 0.7) * 100)}% of the way to the BUY bars). Tap a stock for its full company page.`;
+if (R.atr_mult) $("deskRules").textContent = `Plan rules (fixed in advance, not tuned): stop = close − ${R.atr_mult} × ATR(${R.atr_window}); target = ${R.target_r}R. ` +
+  `The risk check BLOCKs a stop wider than ${(R.max_stop_pct * 100).toFixed(0)}%, median traded value below ₹${R.min_turnover_cr} cr, results due within ${R.results_block_days} days, a risk-agent veto or stale data. ` +
+  `Past record = the same stop/target on every past day in ${R.replay_years} years when the Trend agent's BUY condition held (time exit after ${R.replay_horizon} sessions). ` +
+  "Entry would be at the next open, so real fills differ. Research only - not advice.";
+const sectors = [...new Set(SL.map(r => r.i).filter(Boolean))].sort();
+$("fSector").innerHTML = `<option value="">all</option>` + sectors.map(x => `<option>${esc(x)}</option>`).join("");
+
+function qty(r) {
+  const p = r.plan; if (!p || !p.risk) return null;
+  const cap = +$("zCap").value || 0, loss = +$("zLoss").value || 0, pos = Math.min(100, +$("zPos").value || 100) / 100;
+  if (!loss) return null;
+  let q = Math.floor(loss / p.risk);
+  const capQ = cap ? Math.floor(cap * pos / p.entry) : q, capped = q > capQ;
+  q = Math.min(q, capQ);
+  return {q, value: q * p.entry, loss: q * p.risk, capped};
+}
+const tagChip = r => r.t === "BUY" ? `<span class="chip BUY">▲ BUY</span>`
+  : `<span class="chip NEAR" data-tip="near-BUY: the BOSS vote is ${Math.round(r.k * 100)}% of the way to its BUY bars">≈ ${Math.round(r.k * 100)}%</span>`;
+const chkChip = r => `<button type="button" class="chip ${r.chk}" data-tip="${esc(r.chk_why)}">${r.chk === "PASS" ? "✓" : "✕"} ${r.chk}</button>`;
+const MIN_SETUPS = 10;
+const timesWord = n => n === 1 ? "1 time" : `${n} times`;
+const rpPlain = rp => {
+  const n = rp.setups, win = Math.round(rp.target_pct * n), loss = Math.round(rp.stop_pct * n), rest = n - win - loss;
+  return `In the last ${rp.years || R.replay_years} years this stock was in a similar uptrend ${timesWord(n)}. ` +
+    `If you had bought each time with the same stop and target: the target was hit ${timesWord(win)}, the stop was hit ${timesWord(loss)}` +
+    (rest ? `, and ${rest} ended with neither within ${rp.horizon || R.replay_horizon} trading days` : "") + ". " +
+    (rp.avg_r >= 0 ? `On average each trade made ${(+rp.avg_r).toFixed(1)}× the money risked.` : `On average each trade lost ${Math.abs(+rp.avg_r).toFixed(1)}× the money risked.`) +
+    (n < MIN_SETUPS ? ` That is too few times to judge - ignore this number.` : "");
+};
+const rpText = r => !r.rp || !r.rp.setups ? `<span class="muted" data-tip="This stock has not been in a similar uptrend in the last ${R.replay_years} years, so there is no past record.">no past record</span>` :
+  r.rp.setups < MIN_SETUPS ? `<span class="muted" data-tip="${esc(rpPlain(r.rp))}">too few (${r.rp.setups})</span>` :
+  `<span data-tip="${esc(rpPlain(r.rp))}">🎯${Math.round(r.rp.target_pct * 100)}% · ✕${Math.round(r.rp.stop_pct * 100)}% <span class="muted">(${r.rp.setups})</span></span>`;
+const openBtn = sym => `<button type="button" class="linkbtn" data-open="${esc(sym)}">${esc(sym)}</button>`;
+
+function shortRows() {
+  const t = $("fTag").value, pass = $("fPass").checked, sec = $("fSector").value, k = $("sSort").value;
+  const rows = SL.filter(r => (!t || r.t === t) && (!pass || r.chk === "PASS") && (!sec || r.i === sec));
+  const key = {
+    k: r => -((r.t === "BUY") * 2 + r.k), conf: r => -(r.conf || 0),
+    rp: r => -(r.rp && r.rp.setups >= MIN_SETUPS ? r.rp.target_pct : -1), stop: r => r.plan ? r.plan.stop_pct : 9, s: r => r.s,
+  }[k] || (r => -r.k);
+  return rows.sort((a, b) => { const x = key(a), y = key(b); return typeof x === "string" ? x.localeCompare(y) : x - y; });
+}
+let shortLast = [];
+function renderShort() {
+  const rows = shortLast = shortRows();
+  $("shortShown").textContent = `${rows.length} of ${SL.length}`;
+  if (!SL.length) {
+    const msg = `No BOSS BUY or near-BUY today across ${DK.scanned} stocks. That is normal in a falling market - the BOSS waits for the agents to agree. Use the search box to look at any company.`;
+    $("shortTable").innerHTML = `<tbody><tr><td class="sub">${msg}</td></tr></tbody>`;
+    $("shortCards").innerHTML = `<div class="note">${msg}</div>`;
+    return;
+  }
+  $("shortTable").innerHTML = `<thead><tr><th>Stock</th><th>BOSS</th><th class="num">Close</th><th class="num">Stop</th><th class="num">Target</th><th class="num">Risk</th><th class="num">Qty</th><th>Check</th><th>Past record</th><th>Agents</th></tr></thead><tbody>` +
+    rows.map(r => {
+      const p = r.plan || {}, z = qty(r);
+      return `<tr><td>${openBtn(r.s)}<div class="sub" style="font-size:12px">${esc(r.n)}</div><div class="muted" style="font-size:11.5px">${esc(r.i)}</div></td>
+        <td>${tagChip(r)}</td>
+        <td class="num">${inr(r.c, 2)}<div class="${r.d >= 0 ? "pos" : "neg"}" style="font-size:11.5px">${pct(r.d)}</div></td>
+        <td class="num">${inr(p.stop, 2)}</td><td class="num">${inr(p.target, 2)}</td>
+        <td class="num">${p.stop_pct != null ? (p.stop_pct * 100).toFixed(1) + "%" : "–"}</td>
+        <td class="num">${z ? `<span data-tip="≈ ₹${inr(z.value)} position; loss if the stop is hit ≈ ₹${inr(z.loss)}${z.capped ? " (capped by the per-stock limit)" : ""}">${z.q}${z.capped ? "*" : ""}</span>` : "–"}</td>
+        <td>${chkChip(r)}</td><td>${rpText(r)}</td>
+        <td><span class="pos" data-tip="agents saying BUY">▲${r.agree}</span> <span class="neg" data-tip="agents saying SELL">▼${r.against}</span>${r.scans.length ? ` <span data-tip="${esc("Also in scans: " + r.scans.join(", "))}">🔎${r.scans.length}</span>` : ""}</td></tr>`;
+    }).join("") + "</tbody>";
+  $("shortCards").innerHTML = rows.map(r => {
+    const p = r.plan || {}, z = qty(r);
+    return `<div class="scard"><div class="top"><div>${openBtn(r.s)} <span class="muted">₹${inr(r.c, 2)}</span></div><div>${tagChip(r)} ${chkChip(r)}</div></div>
+      <div class="sub" style="margin-top:2px">${esc(r.n)}</div>
+      <div class="grid"><div><span>Stop</span><b>${inr(p.stop, 2)}</b></div><div><span>Target</span><b>${inr(p.target, 2)}</b></div>
+      <div><span>Risk</span><b>${p.stop_pct != null ? (p.stop_pct * 100).toFixed(1) + "%" : "–"}</b></div><div><span>Qty</span><b>${z ? z.q + (z.capped ? "*" : "") : "–"}</b></div>
+      <div><span>Past record</span>${rpText(r)}</div><div><span>Agents</span><span>▲${r.agree} ▼${r.against}</span></div></div></div>`;
+  }).join("") || `<div class="note">No stocks match these filters.</div>`;
+}
+["fTag", "fPass", "fSector", "sSort"].forEach(id => $(id).addEventListener("input", renderShort));
+const zSum = () => { $("zSummary").textContent = `· capital ₹${inr(+$("zCap").value || 0)}, max loss ₹${inr(+$("zLoss").value || 0)} per trade, max ${+$("zPos").value || 0}% per stock`; };
+["zCap", "zLoss", "zPos"].forEach(id => $(id).addEventListener("input", () => { store.set(id, $(id).value); zSum(); renderShort(); }));
+zSum();
+renderShort();
+$("dlShort").onclick = () => downloadCSV(`boss_shortlist_${DK.as_of}.csv`, shortLast, [
+  ["symbol", r => r.s], ["name", r => r.n], ["sector", r => r.i], ["boss", r => r.t], ["closeness", r => r.k], ["close", r => r.c],
+  ["stop", r => r.plan && r.plan.stop], ["target", r => r.plan && r.plan.target], ["stop_pct", r => r.plan && r.plan.stop_pct],
+  ["qty", r => { const z = qty(r); return z ? z.q : ""; }], ["check", r => r.chk], ["check_reason", r => r.chk_why],
+  ["replay_setups", r => r.rp && r.rp.setups], ["replay_target_first", r => r.rp && r.rp.target_pct], ["replay_stop_first", r => r.rp && r.rp.stop_pct],
+  ["boss_why", r => r.why]]);
+
+/* ---------- scans ---------- */
+const httpLink = (u, text) => /^https?:\/\//i.test(u || "") ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(text || u)}</a>` : esc(text || u || "");
+const SCANS = DK.scans || [];
+const scanCard = sc => `<div class="scan"><h3>${esc(sc.name)} <span class="muted" style="font-weight:500">· ${sc.matches.length}</span></h3><div class="sub">${esc(sc.note || "")}</div>
+  ${sc.error && !sc.matches.length ? `<div class="warn">${esc(sc.error)}</div>` : ""}
+  <div class="m">${sc.matches.slice(0, 60).map(m => `<button type="button" data-open="${esc(m)}">${esc(m)}</button>`).join("")}${sc.matches.length > 60 ? `<span class="sub">+${sc.matches.length - 60} more</span>` : ""}</div>
+  <details><summary>Scan code</summary><code>${esc(sc.clause)}</code>${sc.source ? `<div class="sub">Source: ${httpLink(sc.source)}</div>` : ""}</details></div>`;
+function renderScans() {
+  const hide = $("fScanHits").checked, withHits = SCANS.filter(sc => sc.matches.length), none = SCANS.filter(sc => !sc.matches.length);
+  $("scanShown").textContent = `${withHits.length} of ${SCANS.length} scans have matches today`;
+  $("scanList").innerHTML = !SCANS.length ? `<div class="note">No scans yet.</div>` :
+    `<div class="scans">${withHits.map(scanCard).join("") || `<div class="note">No scan has a match today.</div>`}</div>` +
+    (hide || !none.length ? "" : `<div class="scangroup"><h3>No matches today</h3><div class="scans">${none.map(scanCard).join("")}</div></div>`);
+}
+$("fScanHits").addEventListener("input", renderScans);
+renderScans();
+$("cntShort").textContent = `(${SL.length})`;
+$("cntScans").textContent = `(${SCANS.filter(sc => sc.matches.length).length}/${SCANS.length})`;
+
+/* ---------- search ---------- */
+const qEl = $("q"), qRes = $("qres");
+let qSel = 0, qHits = [];
+function search(text) {
+  const t = text.trim().toUpperCase();
+  if (!t) return [];
+  const score = r => {
+    const s = r.s, n = (r.n || "").toUpperCase(), i = (r.i || "").toUpperCase();
+    return s === t ? 0 : s.startsWith(t) ? 1 : n.startsWith(t) ? 2 : s.includes(t) ? 3 : n.includes(t) ? 4 : i.includes(t) ? 5 : 9;
+  };
+  return IDX.map(r => [score(r), r]).filter(x => x[0] < 9).sort((a, b) => a[0] - b[0] || a[1].s.localeCompare(b[1].s)).slice(0, 12).map(x => x[1]);
+}
+const bossChipIdx = r => r.t ? tagChip(r) : `<span class="chip ${r.b === "n/a" ? "na" : esc(r.b)}">${ICON[r.b] || ""} ${esc(r.b)}</span>`;
+const webLinks = text => {
+  const q = text.trim(), g = encodeURIComponent(q + " share price NSE");
+  return `<div style="padding:8px 12px;border-top:1px solid var(--grid)"><div class="nm">Look it up on the web (opens a new tab):</div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:6px">
+    <a class="btn" href="https://www.google.com/search?q=${g}" target="_blank" rel="noopener noreferrer">🔎 Google</a>
+    <a class="btn" href="https://www.screener.in/search/?q=${encodeURIComponent(q)}" target="_blank" rel="noopener noreferrer">Screener.in</a>
+    <a class="btn" href="https://www.tradingview.com/search/?query=${encodeURIComponent(q)}" target="_blank" rel="noopener noreferrer">TradingView</a></div></div>`;
+};
+function renderHits() {
+  const text = qEl.value.trim();
+  qRes.hidden = !text;
+  if (!text) return;
+  qRes.innerHTML = qHits.map((r, i) => `<button type="button" data-open="${esc(r.s)}" class="${i === qSel ? "active" : ""}">
+      <span><b>${esc(r.s)}</b> <span class="nm">${esc(r.n)}</span><div class="nm">${esc(r.i)}</div></span><span>${bossChipIdx(r)}</span></button>`).join("") +
+    (qHits.length ? "" : `<div class="note" style="padding:8px 12px">"${esc(text)}" is not in our ${esc(DK.universe)} list, so we have no agent views for it. Press Enter to search Google.</div>`) +
+    webLinks(text);
+}
+qEl.addEventListener("input", () => { qHits = search(qEl.value); qSel = 0; renderHits(); });
+qEl.addEventListener("focus", () => { if (qEl.value.trim()) renderHits(); });
+qEl.addEventListener("keydown", e => {
+  if (e.key === "ArrowDown") { qSel = Math.min(qSel + 1, qHits.length - 1); renderHits(); e.preventDefault(); }
+  else if (e.key === "ArrowUp") { qSel = Math.max(qSel - 1, 0); renderHits(); e.preventDefault(); }
+  else if (e.key === "Enter" && qHits[qSel]) { e.preventDefault(); openCompany(qHits[qSel].s); }
+  else if (e.key === "Enter" && qEl.value.trim()) { e.preventDefault(); window.open("https://www.google.com/search?q=" + encodeURIComponent(qEl.value.trim() + " share price NSE"), "_blank", "noopener"); }
+  else if (e.key === "Escape") qRes.hidden = true;
+});
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-open]");
+  if (b) { e.preventDefault(); openCompany(b.dataset.open); return; }
+  if (!e.target.closest(".searchbox")) qRes.hidden = true;
+});
+
+/* ---------- company page (drawer) ---------- */
+const drawer = $("drawer"), dPanel = $("dPanel");
+let lastFocus = null;
+function closeDrawer() {
+  drawer.hidden = true; document.body.style.overflow = "";
+  if (location.hash.startsWith("#c=")) history.replaceState(null, "", location.pathname + location.search);
+  if (lastFocus && lastFocus.focus) lastFocus.focus();
+}
+drawer.addEventListener("click", e => { if (e.target === drawer) closeDrawer(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && !drawer.hidden) closeDrawer(); });
+const crore = v => v == null ? "–" : "₹" + inr(v / 1e7, 0) + " cr";
+const pctv = (v, d = 1) => v == null ? "–" : (v * 100).toFixed(d) + "%";
+const num = (v, d = 1) => v == null ? "–" : (+v).toFixed(d);
+const fact = (l, v, tipText) => `<div class="fact"${tipText ? ` data-tip="${esc(tipText)}"` : ""}><div class="l">${l}</div><div class="v">${v}</div></div>`;
+
+async function openCompany(sym) {
+  qRes.hidden = true;
+  if (drawer.hidden) lastFocus = document.activeElement;
+  const meta = IDX.find(r => r.s === sym) || {s: sym, n: sym};
+  drawer.hidden = false; document.body.style.overflow = "hidden";
+  dPanel.innerHTML = `<button type="button" class="close" id="dClose">✕ Close</button><h2 id="dTitle">${esc(meta.n)} <span class="muted">${esc(sym)}</span></h2><div class="note" id="dLoad">Loading…</div>`;
+  $("dClose").onclick = closeDrawer; $("dClose").focus();
+  history.replaceState(null, "", "#c=" + encodeURIComponent(sym));
+  try {
+    if (window.COMPANIES && window.COMPANIES[sym]) { renderCompany(window.COMPANIES[sym]); return; }  // offline preview file
+    const res = await fetch(`company/${safe(sym)}.json`, {cache: "no-cache"});
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    renderCompany(await res.json());
+  } catch (e) {
+    const l = $("dLoad"); if (l) l.remove();
+    dPanel.insertAdjacentHTML("beforeend", `<div class="warn">Could not load this company's file (${esc(e.message)}). The files are made by the daily run; if you opened the page from a file on your computer, open the website instead.</div>`);
+  }
+}
+
+function resultsTable(rows, label) {
+  if (!rows || !rows.length) return "";
+  const r = rows.slice(-(label === "Quarterly" ? 6 : 5));
+  return `<h3 style="font-size:14px;margin:14px 0 4px">${label} results <span class="muted" style="font-weight:400">(₹ crore)</span></h3>
+    <div class="scroll" style="max-height:none"><table><thead><tr><th>Period ending</th><th class="num">Revenue</th><th class="num">Net profit</th><th class="num">Net margin</th><th class="num">Revenue change</th></tr></thead><tbody>` +
+    r.map((x, i) => {
+      const prev = i ? r[i - 1] : null;
+      const g = prev && prev.revenue && x.revenue != null ? x.revenue / prev.revenue - 1 : null;
+      return `<tr><td>${esc(fmtDate(x.period))}</td><td class="num">${x.revenue == null ? "–" : inr(x.revenue / 1e7, 0)}</td>
+        <td class="num ${x.net_income < 0 ? "neg" : ""}">${x.net_income == null ? "–" : inr(x.net_income / 1e7, 0)}</td>
+        <td class="num">${x.revenue && x.net_income != null ? pctv(x.net_income / x.revenue) : "–"}</td><td class="num">${g == null ? "–" : pct(g, 1)}</td></tr>`;
+    }).join("") + "</tbody></table></div>";
+}
+
+function renderCompany(c) {
+  const pr = c.profile || {}, st = pr.stats || {}, v = c.views || {}, boss = v.boss;
+  const tags = [c.industry_nse && "NSE industry: " + c.industry_nse, pr.sector && "Sector: " + pr.sector, pr.industry && "Industry: " + pr.industry, c.isin && "ISIN " + c.isin].filter(Boolean);
+  let h = `<button type="button" class="close" id="dClose">✕ Close</button>
+    <h2 id="dTitle" style="font-size:20px">${esc(pr.long_name || c.name)} <span class="muted">${esc(c.symbol)}</span></h2>
+    <div class="sub">${tags.map(esc).join(" · ")}</div>
+    <div style="margin-top:8px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+      <span style="font-size:22px;font-weight:700">₹${inr(c.close, 2)}</span><span class="${c.change >= 0 ? "pos" : "neg"}">${pct(c.change)}</span>
+      ${boss ? chip("boss", boss) : ""} ${c.tag ? tagChip({t: c.tag, k: c.near}) : ""}
+      <span class="sub">52-week ₹${inr(c.low_52w, 2)} – ₹${inr(c.high_52w, 2)}</span></div>
+    <section class="card"><h2>Price, last ${(c.prices || []).length} sessions</h2><div class="chartbox small" id="dChart"></div></section>`;
+
+  if (c.tag && c.plan) {
+    const p = c.plan, z = qty({plan: p}), ck = c.check || {checks: []}, rp = c.replay || {};
+    h += `<section class="card"><h2>Trade plan <span class="muted" style="font-weight:400;font-size:13px">· written before any entry</span></h2>
+      <div class="facts">${fact("Entry (ref. close)", "₹" + inr(p.entry, 2))}${fact("Stop", "₹" + inr(p.stop, 2), `close − ${R.atr_mult} × ATR (ATR ₹${inr(p.atr, 2)})`)}
+      ${fact("Target", "₹" + inr(p.target, 2), `${p.rr}R above the entry`)}${fact("Risk per share", "₹" + inr(p.risk, 2) + ` (${(p.stop_pct * 100).toFixed(1)}%)`)}
+      ${fact("Reward : risk", p.rr + " : 1")}${fact("Qty for your limits", z ? z.q + (z.capped ? "*" : "") : "–", z ? `≈ ₹${inr(z.value)} position, ≈ ₹${inr(z.loss)} loss at the stop` : "set capital and max loss in the shortlist")}</div>
+      <h3 style="font-size:14px;margin:14px 0 4px">Risk check: <span class="chip ${ck.status}">${ck.status === "PASS" ? "✓" : "✕"} ${esc(ck.status || "")}</span></h3>
+      <table><tbody>${(ck.checks || []).map(x => `<tr><td class="lv-${x.level}">${x.level === "ok" ? "✓" : x.level === "block" ? "✕ BLOCK" : "⚠"}</td><td><b>${esc(x.name)}</b></td><td class="sub">${esc(x.detail)}</td></tr>`).join("")}</tbody></table>
+      <h3 style="font-size:14px;margin:14px 0 4px">Past record (last ${rp.years || R.replay_years} years)</h3>
+      <div class="sub">${rp.setups ? esc(rpPlain(rp)) : `This stock has not been in a similar uptrend in the last ${R.replay_years} years, so there is no past record.`}
+      ${rp.setups && rp.now === false ? " (Today the stock is not in that kind of uptrend, so treat this only as a rough guide.)" : ""}</div></section>`;
+  }
+
+  const hasProfile = pr.summary || Object.values(st).some(x => x != null);
+  h += `<section class="card"><h2>About the business</h2>` + (pr.summary ? `<div class="about">${esc(pr.summary)}</div>` :
+      `<div class="note">The company description is not loaded yet - profiles are fetched from Yahoo a batch at a time and fill in over the next daily runs.</div>`) +
+    `<div class="facts">${pr.employees ? fact("Employees", inr(pr.employees)) : ""}${pr.city ? fact("Head office", esc(pr.city)) : ""}${pr.website ? fact("Website", httpLink(pr.website, pr.website.replace(/^https?:\/\//, ""))) : ""}${c.turnover_cr != null ? fact("Median daily traded value", "₹" + inr(c.turnover_cr, 1) + " cr", "last 20 sessions") : ""}</div>` +
+    ((pr.people || []).length ? `<div class="sub" style="margin-top:8px"><b>Key people:</b> ${pr.people.map(x => esc(x.name) + (x.title ? ` <span class="muted">(${esc(x.title)})</span>` : "")).join(" · ")}</div>` : "") + `</section>`;
+
+  if (hasProfile) {
+    h += `<section class="card"><h2>Key numbers</h2><div class="facts">
+      ${fact("Market cap", crore(st.market_cap))}${fact("P/E (trailing)", num(st.pe))}${fact("P/E (forward)", num(st.forward_pe))}${fact("Price / book", num(st.pb, 2))}
+      ${fact("Return on equity", pctv(st.roe))}${fact("Return on assets", pctv(st.roa))}${fact("Net margin", pctv(st.profit_margin))}${fact("Operating margin", pctv(st.operating_margin))}
+      ${fact("Revenue growth (yoy)", pctv(st.revenue_growth))}${fact("Earnings growth (yoy)", pctv(st.earnings_growth))}${fact("Debt / equity", st.debt_to_equity == null ? "–" : num(st.debt_to_equity / 100, 2), "Yahoo reports this as a percentage; shown here as a ratio")}
+      ${fact("Dividend yield", pctv(st.dividend_yield, 2))}${fact("Insiders / promoters", pctv(st.promoter_insider_pct))}${fact("Institutions", pctv(st.institution_pct))}${fact("Beta", num(st.beta, 2))}
+      ${fact("Next results", pr.next_results ? fmtDate(pr.next_results) : "–")}</div>
+      <div class="note">Yahoo Finance data${pr.fetched ? `, fetched ${fmtDate(pr.fetched)}` : ""}. Check the company's filings before relying on any figure.</div></section>`;
+  }
+  const res = pr.results || {};
+  if ((res.annual || []).length || (res.quarterly || []).length) h += `<section class="card"><h2>Results</h2>${resultsTable(res.annual, "Yearly")}${resultsTable(res.quarterly, "Quarterly")}</section>`;
+
+  const agents = ORDER.filter(a => v[a]);
+  h += `<section class="card"><h2>What each agent says</h2><div class="scroll" style="max-height:none"><table><thead><tr><th>Agent</th><th>View</th><th>Why</th></tr></thead><tbody>` +
+    agents.map(a => `<tr><td>${esc(L[a] || a)}</td><td>${chip(a, v[a])}</td><td class="sub">${esc(v[a].why)}</td></tr>`).join("") + `</tbody></table></div>` +
+    (boss && boss.math ? `<details><summary>Explain the BOSS math</summary><div class="explain">${bossMathHTML(boss.math, c.symbol)}</div></details>` : "") + `</section>`;
+  if ((c.scans || []).length) h += `<section class="card"><h2>In today's scans</h2><div class="sub">${c.scans.map(esc).join(" · ")}</div></section>`;
+  dPanel.innerHTML = h;
+  $("dClose").onclick = closeDrawer;
+  const rows = (c.prices || []).map(([d, x]) => ({d, c: x}));
+  const series = [{key: "c", name: "Close", color: "--s1"}];
+  if (c.plan) {
+    rows.slice(-40).forEach(r => { r.st = c.plan.stop; r.tg = c.plan.target; });
+    series.push({key: "st", name: "Stop", color: "--critical"}, {key: "tg", name: "Target", color: "--good"});
+  }
+  svgChart($("dChart"), rows, series, {height: 240, label: c.symbol + " price"});
+}
+let startTab = "short";
+try { startTab = localStorage.getItem("tab") || "short"; } catch (e) {}
+showTab(["short", "scans", "market"].includes(startTab) ? startTab : "short");
+if (location.hash.startsWith("#c=")) openCompany(decodeURIComponent(location.hash.slice(3)));
 </script>
 </body>
 </html>

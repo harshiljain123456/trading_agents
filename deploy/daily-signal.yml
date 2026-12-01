@@ -1,6 +1,8 @@
-# Runs the paper-trading signal every weekday after the NSE close on GitHub's servers,
-# saves the paper book back to this repository and publishes the dashboard website.
-# Paper only: no broker, no money, no secrets needed.
+# Runs every weekday after the NSE close on GitHub's servers:
+#  * the Nifty filter + paper book (kept in paper/, not shown on the website),
+#  * the research desk: agent panel on every Nifty 500 stock, BOSS shortlist, Chartink-style scans,
+#    company pages (site/company/*.json, rebuilt each run and not committed),
+# then publishes the website. No broker, no money, no secrets needed.
 name: Daily paper signal
 
 on:
@@ -20,7 +22,7 @@ concurrency:
 jobs:
   signal:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -35,14 +37,25 @@ jobs:
       - name: Install
         run: pip install -r requirements.txt
 
-      - name: Run the daily signal
-        run: python main.py --market nse --real --universe nifty50 --daily-signal --log-level WARNING
+      - name: Refresh the Nifty 500 list from NSE (keeps the old list if NSE is unreachable)
+        run: python scripts/update_universe.py
+        continue-on-error: true
+
+      - name: Restore cached company profiles
+        uses: actions/cache@v4
+        with:
+          path: data_cache/fundamentals
+          key: fundamentals-${{ github.run_id }}
+          restore-keys: fundamentals-
+
+      - name: Run the daily signal and the research desk
+        run: python main.py --market nse --real --universe nifty50 --daily-signal --scan-universe nifty500 --log-level WARNING
 
       - name: Save the paper book to the repository
         run: |
           git config user.name "daily-signal-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add paper site
+          git add paper site data/universes
           git diff --cached --quiet || git commit -m "Daily signal $(TZ=Asia/Kolkata date +%F)"
           git push
 

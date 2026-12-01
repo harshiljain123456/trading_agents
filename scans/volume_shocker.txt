@@ -1,0 +1,3 @@
+# name: Volume shocker (5x volume, up 5%)
+# note: today's volume above 5x its 10-day average and the price up more than 5% on the day
+( {cash} ( latest volume > latest sma( latest volume , 10 ) * 5 and latest close > 1 day ago close * 1.05 ) )

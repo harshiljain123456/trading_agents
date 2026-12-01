@@ -1,0 +1,3 @@
+# name: Gap up with volume
+# note: opens more than 2% above yesterday's high and volume is at least twice its 20-day average
+( {cash} ( latest open > 1 day ago high * 1.02 and latest volume > latest sma( latest volume , 20 ) * 2 ) )

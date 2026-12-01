@@ -1,0 +1,3 @@
+# name: Bollinger band breakout
+# note: close crosses above the upper Bollinger band (20, 2) with volume above its 20-day average
+( {cash} ( latest close crossed above latest upper bollinger band( 20 , 2 ) and latest volume > latest sma( latest volume , 20 ) ) )

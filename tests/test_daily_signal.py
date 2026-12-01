@@ -87,8 +87,14 @@ class TestDashboard(unittest.TestCase):
         rep = run_daily_signal(cfg, ["AAA", "BBB"], loader, tmp, "t", now=pd.Timestamp("2020-06-30 18:00", tz=IST))
         self.assertGreater(len(rep.nifty_hist), 100)
         self.assertGreater(len(rep.paper_hist), 50)
-        html = build_dashboard(rep, tmp, tmp / "site", "t").read_text(encoding="utf-8")
+        from execution.desk import run_desk
+        desk = run_desk(cfg, ["AAA", "BBB"], loader, rep.as_of, rep.filter_now > 0, "t", workers=1)
+        html = build_dashboard(rep, tmp, tmp / "site", "t", desk=desk).read_text(encoding="utf-8")
         self.assertNotIn("/*__DATA__*/null", html)
         data = json.loads((tmp / "site" / "data.json").read_text())
-        self.assertEqual(set(data["panel_stocks"]), {"AAA", "BBB"})
+        self.assertEqual({r["s"] for r in data["desk"]["index"]}, {"AAA", "BBB"})
+        self.assertTrue((tmp / "site" / "company" / "AAA.json").exists())
         self.assertIn(data["filter"], ("INVESTED", "IN CASH"))
+        # the paper book runs in the background but is not published
+        for key in ("paper", "positions", "orders", "journal", "paper_hist", "record"):
+            self.assertNotIn(key, data)

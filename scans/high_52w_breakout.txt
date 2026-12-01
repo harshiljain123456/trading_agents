@@ -1,0 +1,3 @@
+# name: 52-week high breakout
+# note: close above the highest high of the previous 250 sessions (about one year)
+( {cash} ( latest close > 1 day ago max( 250 , latest high ) ) )

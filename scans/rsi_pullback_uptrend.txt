@@ -1,0 +1,3 @@
+# name: RSI pullback in a long uptrend
+# note: RSI(14) below 40 while the close is above the 200-day average
+( {cash} ( latest rsi( 14 ) < 40 and latest close > latest sma( latest close , 200 ) ) )

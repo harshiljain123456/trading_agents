@@ -1,0 +1,3 @@
+# name: NR7 in an uptrend (tight day)
+# note: today's range is the narrowest of the last 7 days while the close is above the 50-day average - a quiet day that often comes before a bigger move
+( {cash} ( latest "high - low" < 1 day ago min( 6 , latest "high - low" ) and latest close > latest sma( latest close , 50 ) ) )

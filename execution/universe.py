@@ -42,9 +42,21 @@ def load_universe(name_or_path: str) -> list[str]:
     """Read a universe file (built-in name like ``nifty50`` or a path); '#' starts a comment."""
     p = Path(name_or_path)
     if not p.exists():
-        p = Path(__file__).resolve().parent.parent / "data" / "universes" / f"{name_or_path.lower()}.txt"
+        base = Path(__file__).resolve().parent.parent / "data" / "universes"
+        p = base / f"{name_or_path.lower()}.txt"
+        if not p.exists() and (base / f"{name_or_path.lower()}.csv").exists():
+            p = base / f"{name_or_path.lower()}.csv"
     if not p.exists():
         raise ValueError(f"universe '{name_or_path}' not found (looked for {p})")
+    if p.suffix.lower() == ".csv":  # NSE index constituents file (Company Name, Industry, Symbol, Series, ISIN)
+        import csv
+        with p.open(newline="", encoding="utf-8-sig") as f:
+            syms = [r["Symbol"].strip().upper() for r in csv.DictReader(f)
+                    if r.get("Symbol") and r.get("Series", "EQ").strip() in ("EQ", "BE")
+                    and not r["Symbol"].upper().startswith("DUMMY")]  # skip REITs (RR) and placeholder rows
+        if not syms:
+            raise ValueError(f"universe file {p} contains no symbols")
+        return list(dict.fromkeys(syms))
     syms = []
     for line in p.read_text(encoding="utf-8").splitlines():
         s = line.split("#", 1)[0].strip().upper()

@@ -1,7 +1,8 @@
 """Build the self-contained web dashboard (site/index.html) from a daily signal run.
 
-The page needs no server and no external scripts: all data is embedded as JSON and the
-charts are drawn with inline SVG. It is safe to publish (paper data only, no account data).
+The page needs no server: the main data is embedded as JSON; each company's detail page data
+is a small file in ``site/company/`` loaded on demand by the search. The paper book keeps
+running in the background (``paper/``) but is not published on the site.
 """
 
 from __future__ import annotations
@@ -25,20 +26,15 @@ def _read_csv(path: Path) -> list[dict]:
         return list(csv.DictReader(f))
 
 
-def dashboard_data(rep, paper_dir: Path, universe: str, index_symbol: str = "NIFTY50") -> dict:
+def safe_name(sym: str) -> str:
+    """File name used for ``site/company/<name>.json`` (the page computes the same)."""
+    return "".join(ch if ch.isalnum() else "_" for ch in sym.upper())
+
+
+def dashboard_data(rep, paper_dir: Path, universe: str, index_symbol: str = "NIFTY50", desk=None) -> dict:
+    """Published page data. Paper-book fields are deliberately left out (it runs in the background)."""
     panel = rep.panel or []
-    stocks: dict[str, dict] = {}
-    for r in panel:
-        if r["symbol"] == index_symbol:
-            continue
-        s = stocks.setdefault(r["symbol"], {"close": r["close"], "views": {}})
-        v = {"s": r["signal"] if r["available"] else "n/a", "c": r["confidence"], "why": r.get("why") or r["summary"],
-             "in": r.get("inputs", {})}
-        if "math" in r:
-            v["math"] = r["math"]
-        s["views"][r["agent"]] = v
     card = rep.scorecard
-    pnl = rep.paper_value / rep.capital - 1.0 if rep.capital else 0.0
     return {
         "universe": universe,
         "updated": pd.Timestamp.now(tz="Asia/Kolkata").strftime("%d-%b-%Y %H:%M IST"),
@@ -49,30 +45,33 @@ def dashboard_data(rep, paper_dir: Path, universe: str, index_symbol: str = "NIF
         "action": rep.action,
         "nifty": {"close": rep.nifty_close, "ema_fast": rep.ema_fast, "ema_slow": rep.ema_slow, "adx": rep.adx,
                   "regime": rep.regime_summary},
-        "paper": {"start": f"{rep.paper_start:%d-%b-%Y}", "capital": rep.capital, "value": rep.paper_value,
-                  "ret": pnl, "invested": rep.paper_invested, "cash": rep.paper_cash, "tax": rep.taxes_paid,
-                  "sessions": rep.sessions_traded},
-        "orders": [asdict(o) for o in rep.orders],
-        "positions": rep.positions,
-        "record": {"wins": rep.wins, "losses": rep.losses, "realized": rep.realized_pnl},
-        "warnings": list(rep.warnings),
-        "skipped": list(rep.symbols_skipped),
+        # paper-book notes stay in the console log; the site only shows data notes
+        "warnings": [w for w in rep.warnings if "paper" not in w.lower() and "order size" not in w.lower()]
+                    + (list(desk.warnings) if desk else []),
         "nifty_hist": rep.nifty_hist,
-        "paper_hist": rep.paper_hist,
         "agent_labels": AGENT_LABELS,
         "panel_nifty": [r for r in panel if r["symbol"] == index_symbol],
-        "panel_stocks": stocks,
         "scorecard": None if card is None else {
             "horizon": card.horizon, "matured_days": card.matured_days, "baseline": card.baseline_up_share,
             "scores": [asdict(s) for s in card.scores]},
-        "journal": _read_csv(paper_dir / "journal.csv")[::-1],
+        "desk": None if desk is None else {
+            "universe": desk.universe, "as_of": desk.as_of, "scanned": desk.scanned, "skipped": len(desk.skipped),
+            "shortlist": desk.shortlist, "index": desk.index, "scans": desk.scans, "rules": desk.rules},
     }
 
 
-def build_dashboard(rep, paper_dir: Path, out_dir: Path, universe: str) -> Path:
-    """Write ``out_dir/index.html`` and ``out_dir/data.json``; returns the HTML path."""
-    data = dashboard_data(rep, paper_dir, universe)
+def build_dashboard(rep, paper_dir: Path, out_dir: Path, universe: str, desk=None) -> Path:
+    """Write ``out_dir/index.html``, ``out_dir/data.json`` and ``out_dir/company/*.json``."""
+    data = dashboard_data(rep, paper_dir, universe, desk=desk)
     out_dir.mkdir(parents=True, exist_ok=True)
+    if desk is not None:
+        comp = out_dir / "company"
+        comp.mkdir(exist_ok=True)
+        for old in comp.glob("*.json"):
+            old.unlink()
+        for sym, det in desk.details.items():
+            (comp / f"{safe_name(sym)}.json").write_text(
+                json.dumps(det, default=str, separators=(",", ":")), encoding="utf-8")
     payload = json.dumps(data, default=str, separators=(",", ":")).replace("</", "<\\/")
     html = TEMPLATE.read_text(encoding="utf-8").replace("/*__DATA__*/null", payload)
     path = out_dir / "index.html"

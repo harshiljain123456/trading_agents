@@ -1,0 +1,3 @@
+# name: Supertrend (10,3) turns up
+# note: close crosses above Supertrend(10, 3)
+( {cash} ( latest close crossed above latest supertrend( 10 , 3 ) ) )

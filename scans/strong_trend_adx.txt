@@ -1,0 +1,3 @@
+# name: Strong uptrend (ADX)
+# note: ADX(14) above 25 with buyers in control (+DI above -DI) and the close above the 50-day EMA
+( {cash} ( latest adx( 14 ) > 25 and latest adx di positive( 14 ) > latest adx di negative( 14 ) and latest close > latest ema( latest close , 50 ) ) )

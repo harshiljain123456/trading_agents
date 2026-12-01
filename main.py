@@ -65,6 +65,11 @@ def build_parser() -> argparse.ArgumentParser:
                    help="Step 7: today's paper-trading signal for the Nifty crash filter basket (run after the close)")
     p.add_argument("--site-dir", default=None, help="folder for the web dashboard (default: site/)")
     p.add_argument("--paper-dir", default=None, help="folder for the paper book state, journal and orders (default: paper/)")
+    p.add_argument("--scan-universe", default=None,
+                   help="with --daily-signal: universe for the research desk scan shown on the site (e.g. nifty500; "
+                        "default: same as --universe). The paper book always uses --universe.")
+    p.add_argument("--profile-budget", type=int, default=120,
+                   help="with --daily-signal: max company profiles refreshed from Yahoo per run (0 = none; cached 7 days)")
     p.add_argument("--robustness", action="store_true",
                    help="Step 5: robustness test of the Nifty crash filter (option C) vs holding the basket")
     p.add_argument("--portfolio-test", action="store_true",
@@ -94,6 +99,38 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--paper-bars", type=int, default=300, help="paper mode: number of bars to replay from --start")
     p.add_argument("--output-dir", default=None, help="write equity/trades/decisions CSV and leaderboard JSON here")
     return p
+
+
+def _run_desk(args, cfg, srep, loader, paper_syms, label, progress):
+    """Research desk scan for the website (advisory; never touches the paper book)."""
+    from data.fundamentals import load_nse_meta, refresh_profiles
+    from data.providers import YahooProvider
+    from execution.chartink import load_scans
+    from execution.desk import run_desk
+
+    root = Path(__file__).resolve().parent
+    name = args.scan_universe or args.universe or label
+    try:
+        scan_syms = load_universe(name) if args.scan_universe else list(paper_syms)
+    except ValueError as exc:
+        print(f"desk: {exc}; scanning the paper universe instead", file=sys.stderr)
+        scan_syms, name = list(paper_syms), label
+    meta = load_nse_meta(root / "data" / "universes" / "nifty500.csv")
+    cache = Path(args.cache_dir) / "fundamentals"
+
+    def profiles(all_syms, priority):
+        return refresh_profiles(all_syms, cache, YahooProvider.ticker, priority=priority,
+                                budget=max(0, args.profile_budget))
+
+    from execution.daily_signal import completed_bars
+    now = pd.Timestamp.now(tz=cfg.app.timezone)
+
+    def closed_only(sym):  # same rule as the paper book: drop today's bar until the close (15:45 IST)
+        return completed_bars(loader(sym), now)
+
+    print(f"desk: scanning {len(scan_syms)} stocks ({name}) ...", file=sys.stderr, flush=True)
+    return run_desk(cfg, scan_syms, closed_only, srep.as_of, srep.filter_now > 0, name, meta=meta,
+                    scans=load_scans(root / "scans"), profiles=profiles, progress=progress)
 
 
 def parse_market_date(text: str, tz: str) -> "pd.Timestamp":
@@ -262,10 +299,24 @@ def main(argv: list[str] | None = None) -> int:
             safe = label.replace(" ", "_").replace("/", "_").replace("\\", "_").replace(":", "")
             if args.daily_signal:
                 paper_dir = Path(args.paper_dir) if args.paper_dir else Path(__file__).with_name("paper")
-                srep = run_daily_signal(cfg, syms, lambda sym: _load_data(args, cfg, sym), paper_dir, label,
-                                        progress=progress)
+                loaded: dict[str, object] = {}
+
+                def load_once(sym: str):
+                    # the paper book and the desk scan share downloads (each symbol fetched once per run)
+                    if sym not in loaded:
+                        try:
+                            loaded[sym] = _load_data(args, cfg, sym)
+                        except Exception as exc:  # cached so a failing symbol is not retried
+                            loaded[sym] = exc
+                    if isinstance(loaded[sym], Exception):
+                        raise loaded[sym]
+                    return loaded[sym]
+
+                srep = run_daily_signal(cfg, syms, load_once, paper_dir, label, progress=progress)
                 print(reporting.format_signal(srep, label))
-                site = build_dashboard(srep, paper_dir, Path(args.site_dir) if args.site_dir else Path(__file__).with_name("site"), label)
+                desk = _run_desk(args, cfg, srep, load_once, syms, label, progress)
+                site = build_dashboard(srep, paper_dir, Path(args.site_dir) if args.site_dir else Path(__file__).with_name("site"),
+                                       label, desk=desk)
                 print(f"\nJournal: {paper_dir / 'journal.csv'}")
                 print(f"Dashboard: {site}")
                 if srep.orders:

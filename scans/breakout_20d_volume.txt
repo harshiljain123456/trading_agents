@@ -1,0 +1,3 @@
+# name: 20-day high breakout with volume
+# note: close above the highest high of the previous 20 sessions, volume 1.5x its 20-day average
+( {cash} ( latest close > 1 day ago max( 20 , latest high ) and latest volume > latest sma( latest volume , 20 ) * 1.5 ) )
