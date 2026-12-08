@@ -8825,3 +8825,309 @@ as_of,symbol,close,agent,signal,confidence,available,summary
 2026-12-04,ULTRACEMCO,11869.0,market_mood,BUY,0.234,True,market mood +0.23 (3/3 inputs)
 2026-12-04,ULTRACEMCO,11869.0,regime_detector,BUY,1.0,True,"regime trend_up (ADX 41, EMA gap +5.5%)"
 2026-12-04,ULTRACEMCO,11869.0,boss,HOLD,0.336,True,min_confidence
+2026-12-07,NIFTY50,25921.19921875,market_intel,BUY,0.17,True,proxy flow +0.15 and momentum +0.44 (no real order-flow data)
+2026-12-07,NIFTY50,25921.19921875,risk_engine,HOLD,0.905,True,risk_score 0.09 (low)
+2026-12-07,NIFTY50,25921.19921875,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,NIFTY50,25921.19921875,market_mood,BUY,0.355,True,market mood +0.36 (3/3 inputs)
+2026-12-07,NIFTY50,25921.19921875,regime_detector,BUY,1.0,True,"regime trend_up (ADX 45, EMA gap +4.6%)"
+2026-12-07,NIFTY50,25921.19921875,boss,HOLD,0.345,True,min_confidence
+2026-12-07,ADANIENT,2613.89990234375,market_intel,SELL,0.157,True,proxy flow -0.26 and momentum -0.34 (no real order-flow data)
+2026-12-07,ADANIENT,2613.89990234375,risk_engine,HOLD,0.537,True,risk_score 0.46 (moderate)
+2026-12-07,ADANIENT,2613.89990234375,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,ADANIENT,2613.89990234375,market_mood,HOLD,0.024,True,market mood -0.02 (3/3 inputs)
+2026-12-07,ADANIENT,2613.89990234375,regime_detector,HOLD,0.0,True,"regime range (ADX 12, EMA gap -3.7%)"
+2026-12-07,ADANIENT,2613.89990234375,boss,HOLD,0.063,True,directional_score_floor;min_confidence
+2026-12-07,ADANIPORTS,1922.5,market_intel,HOLD,0.064,True,proxy flow +0.12 and momentum +0.13 (no real order-flow data)
+2026-12-07,ADANIPORTS,1922.5,risk_engine,HOLD,0.725,True,risk_score 0.27 (moderate)
+2026-12-07,ADANIPORTS,1922.5,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,ADANIPORTS,1922.5,market_mood,BUY,0.585,True,market mood +0.58 (3/3 inputs)
+2026-12-07,ADANIPORTS,1922.5,regime_detector,HOLD,0.0,True,"regime range (ADX 17, EMA gap +5.3%)"
+2026-12-07,ADANIPORTS,1922.5,boss,HOLD,0.248,True,directional_score_floor;min_confidence
+2026-12-07,APOLLOHOSP,9348.0,market_intel,BUY,0.123,True,proxy flow +0.01 and momentum +0.36 (no real order-flow data)
+2026-12-07,APOLLOHOSP,9348.0,risk_engine,HOLD,0.749,True,risk_score 0.25 (moderate)
+2026-12-07,APOLLOHOSP,9348.0,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,APOLLOHOSP,9348.0,market_mood,BUY,0.308,True,market mood +0.31 (3/3 inputs)
+2026-12-07,APOLLOHOSP,9348.0,regime_detector,BUY,0.855,True,"regime trend_up (ADX 37, EMA gap +4.8%)"
+2026-12-07,APOLLOHOSP,9348.0,boss,HOLD,0.288,True,min_confidence
+2026-12-07,ASIANPAINT,2553.0,market_intel,HOLD,0.068,True,proxy flow +0.22 and momentum +0.09 (no real order-flow data)
+2026-12-07,ASIANPAINT,2553.0,risk_engine,HOLD,0.681,True,risk_score 0.32 (moderate)
+2026-12-07,ASIANPAINT,2553.0,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,ASIANPAINT,2553.0,market_mood,HOLD,0.11,True,market mood +0.11 (3/3 inputs)
+2026-12-07,ASIANPAINT,2553.0,regime_detector,BUY,0.1,True,"regime trend_up (ADX 22, EMA gap +1.3%)"
+2026-12-07,ASIANPAINT,2553.0,boss,HOLD,0.039,True,directional_score_floor;min_confidence
+2026-12-07,AXISBANK,1454.0,market_intel,BUY,0.226,True,proxy flow +0.27 and momentum +0.54 (no real order-flow data)
+2026-12-07,AXISBANK,1454.0,risk_engine,HOLD,0.717,True,risk_score 0.28 (moderate)
+2026-12-07,AXISBANK,1454.0,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,AXISBANK,1454.0,market_mood,BUY,0.611,True,market mood +0.61 (3/3 inputs)
+2026-12-07,AXISBANK,1454.0,regime_detector,BUY,1.0,True,"regime trend_up (ADX 48, EMA gap +6.3%)"
+2026-12-07,AXISBANK,1454.0,boss,BUY,0.432,True,"score +0.33, agreement 100%"
+2026-12-07,BAJAJ-AUTO,10150.0,market_intel,SELL,0.163,True,proxy flow -0.04 and momentum -0.47 (no real order-flow data)
+2026-12-07,BAJAJ-AUTO,10150.0,risk_engine,HOLD,0.574,True,risk_score 0.43 (moderate)
+2026-12-07,BAJAJ-AUTO,10150.0,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,BAJAJ-AUTO,10150.0,market_mood,HOLD,0.039,True,market mood -0.04 (3/3 inputs)
+2026-12-07,BAJAJ-AUTO,10150.0,regime_detector,SELL,0.339,True,"regime trend_down (ADX 27, EMA gap -1.7%)"
+2026-12-07,BAJAJ-AUTO,10150.0,boss,HOLD,0.145,True,directional_score_floor;min_confidence
+2026-12-07,BAJFINANCE,1087.9000244140625,market_intel,HOLD,0.051,True,proxy flow +0.14 and momentum +0.08 (no real order-flow data)
+2026-12-07,BAJFINANCE,1087.9000244140625,risk_engine,HOLD,0.568,True,risk_score 0.43 (moderate)
+2026-12-07,BAJFINANCE,1087.9000244140625,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,BAJFINANCE,1087.9000244140625,market_mood,HOLD,0.159,True,market mood +0.16 (3/3 inputs)
+2026-12-07,BAJFINANCE,1087.9000244140625,regime_detector,BUY,0.643,True,"regime trend_up (ADX 33, EMA gap +4.7%)"
+2026-12-07,BAJFINANCE,1087.9000244140625,boss,HOLD,0.252,True,min_confidence
+2026-12-07,BAJAJFINSV,1799.199951171875,market_intel,HOLD,0.014,True,proxy flow +0.18 and momentum -0.13 (no real order-flow data)
+2026-12-07,BAJAJFINSV,1799.199951171875,risk_engine,HOLD,0.574,True,risk_score 0.43 (moderate)
+2026-12-07,BAJAJFINSV,1799.199951171875,liquidity_engine,BUY,0.6,True,"a sweep below 1,772.10 with no clear absorption (1 flow confirmations)"
+2026-12-07,BAJAJFINSV,1799.199951171875,market_mood,HOLD,0.023,True,market mood -0.02 (3/3 inputs)
+2026-12-07,BAJAJFINSV,1799.199951171875,regime_detector,SELL,0.752,True,"regime trend_down (ADX 35, EMA gap -0.2%)"
+2026-12-07,BAJAJFINSV,1799.199951171875,boss,HOLD,0.194,True,directional_score_floor;min_confidence
+2026-12-07,BEL,420.8999938964844,market_intel,BUY,0.154,True,proxy flow +0.14 and momentum +0.39 (no real order-flow data)
+2026-12-07,BEL,420.8999938964844,risk_engine,HOLD,0.782,True,risk_score 0.22 (low)
+2026-12-07,BEL,420.8999938964844,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,BEL,420.8999938964844,market_mood,HOLD,0.181,True,market mood +0.18 (3/3 inputs)
+2026-12-07,BEL,420.8999938964844,regime_detector,BUY,0.412,True,"regime trend_up (ADX 28, EMA gap +1.9%)"
+2026-12-07,BEL,420.8999938964844,boss,HOLD,0.161,True,directional_score_floor;min_confidence
+2026-12-07,BHARTIARTL,2055.0,market_intel,HOLD,0.032,True,proxy flow +0.20 and momentum -0.00 (no real order-flow data)
+2026-12-07,BHARTIARTL,2055.0,risk_engine,HOLD,0.71,True,risk_score 0.29 (moderate)
+2026-12-07,BHARTIARTL,2055.0,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,BHARTIARTL,2055.0,market_mood,BUY,0.431,True,market mood +0.43 (3/3 inputs)
+2026-12-07,BHARTIARTL,2055.0,regime_detector,BUY,0.745,True,"regime trend_up (ADX 35, EMA gap +6.0%)"
+2026-12-07,BHARTIARTL,2055.0,boss,HOLD,0.341,True,min_confidence
+2026-12-07,BSE,4078.89990234375,market_intel,BUY,0.166,True,proxy flow +0.34 and momentum +0.33 (no real order-flow data)
+2026-12-07,BSE,4078.89990234375,risk_engine,HOLD,0.602,True,risk_score 0.40 (moderate)
+2026-12-07,BSE,4078.89990234375,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,BSE,4078.89990234375,market_mood,BUY,0.742,True,market mood +0.74 (3/3 inputs)
+2026-12-07,BSE,4078.89990234375,regime_detector,BUY,1.0,True,"regime trend_up (ADX 44, EMA gap +8.7%)"
+2026-12-07,BSE,4078.89990234375,boss,BUY,0.446,True,"score +0.36, agreement 100%"
+2026-12-07,CIPLA,1488.0,market_intel,BUY,0.253,True,proxy flow +0.24 and momentum +0.64 (no real order-flow data)
+2026-12-07,CIPLA,1488.0,risk_engine,HOLD,0.853,True,risk_score 0.15 (low)
+2026-12-07,CIPLA,1488.0,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,CIPLA,1488.0,market_mood,BUY,0.236,True,market mood +0.24 (3/3 inputs)
+2026-12-07,CIPLA,1488.0,regime_detector,BUY,0.663,True,"regime trend_up (ADX 33, EMA gap +2.5%)"
+2026-12-07,CIPLA,1488.0,boss,HOLD,0.276,True,min_confidence
+2026-12-07,COALINDIA,390.5,market_intel,HOLD,0.058,True,proxy flow -0.09 and momentum -0.13 (no real order-flow data)
+2026-12-07,COALINDIA,390.5,risk_engine,HOLD,0.738,True,risk_score 0.26 (moderate)
+2026-12-07,COALINDIA,390.5,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,COALINDIA,390.5,market_mood,HOLD,0.031,True,market mood +0.03 (3/3 inputs)
+2026-12-07,COALINDIA,390.5,regime_detector,HOLD,0.0,True,"regime range (ADX 19, EMA gap -2.1%)"
+2026-12-07,COALINDIA,390.5,boss,HOLD,0.0,True,directional_score_floor;min_confidence
+2026-12-07,DRREDDY,1437.0,market_intel,BUY,0.131,True,proxy flow +0.21 and momentum +0.29 (no real order-flow data)
+2026-12-07,DRREDDY,1437.0,risk_engine,HOLD,0.764,True,risk_score 0.24 (low)
+2026-12-07,DRREDDY,1437.0,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,DRREDDY,1437.0,market_mood,BUY,0.723,True,market mood +0.72 (3/3 inputs)
+2026-12-07,DRREDDY,1437.0,regime_detector,BUY,0.987,True,"regime trend_up (ADX 40, EMA gap +7.1%)"
+2026-12-07,DRREDDY,1437.0,boss,BUY,0.427,True,"score +0.30, agreement 100%"
+2026-12-07,EICHERMOT,8110.0,market_intel,BUY,0.17,True,proxy flow +0.08 and momentum +0.47 (no real order-flow data)
+2026-12-07,EICHERMOT,8110.0,risk_engine,HOLD,0.715,True,risk_score 0.28 (moderate)
+2026-12-07,EICHERMOT,8110.0,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,EICHERMOT,8110.0,market_mood,BUY,0.231,True,market mood +0.23 (3/3 inputs)
+2026-12-07,EICHERMOT,8110.0,regime_detector,BUY,1.0,True,"regime trend_up (ADX 41, EMA gap +4.6%)"
+2026-12-07,EICHERMOT,8110.0,boss,HOLD,0.312,True,min_confidence
+2026-12-07,ETERNAL,379.0,market_intel,BUY,0.077,True,proxy flow +0.02 and momentum +0.22 (no real order-flow data)
+2026-12-07,ETERNAL,379.0,risk_engine,HOLD,0.671,True,risk_score 0.33 (moderate)
+2026-12-07,ETERNAL,379.0,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,ETERNAL,379.0,market_mood,BUY,0.607,True,market mood +0.61 (3/3 inputs)
+2026-12-07,ETERNAL,379.0,regime_detector,BUY,0.557,True,"regime trend_up (ADX 31, EMA gap +10.8%)"
+2026-12-07,ETERNAL,379.0,boss,HOLD,0.295,True,min_confidence
+2026-12-07,GRASIM,3075.0,market_intel,SELL,0.191,True,proxy flow -0.13 and momentum -0.51 (no real order-flow data)
+2026-12-07,GRASIM,3075.0,risk_engine,HOLD,0.641,True,risk_score 0.36 (moderate)
+2026-12-07,GRASIM,3075.0,liquidity_engine,HOLD,0.0,True,"sweep below 3,009.00 with CVD divergence"
+2026-12-07,GRASIM,3075.0,market_mood,HOLD,0.007,True,market mood -0.01 (3/3 inputs)
+2026-12-07,GRASIM,3075.0,regime_detector,BUY,0.1,True,"regime trend_up (ADX 21, EMA gap +0.4%)"
+2026-12-07,GRASIM,3075.0,boss,HOLD,0.024,True,directional_score_floor;min_confidence
+2026-12-07,HCLTECH,1512.0,market_intel,BUY,0.111,True,proxy flow +0.34 and momentum +0.16 (no real order-flow data)
+2026-12-07,HCLTECH,1512.0,risk_engine,HOLD,0.613,True,risk_score 0.39 (moderate)
+2026-12-07,HCLTECH,1512.0,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,HCLTECH,1512.0,market_mood,BUY,0.575,True,market mood +0.57 (3/3 inputs)
+2026-12-07,HCLTECH,1512.0,regime_detector,BUY,0.1,True,"regime trend_up (ADX 20, EMA gap +5.9%)"
+2026-12-07,HCLTECH,1512.0,boss,HOLD,0.209,True,directional_score_floor;min_confidence
+2026-12-07,HDFCBANK,869.0,market_intel,BUY,0.229,True,proxy flow +0.17 and momentum +0.60 (no real order-flow data)
+2026-12-07,HDFCBANK,869.0,risk_engine,HOLD,0.746,True,risk_score 0.25 (moderate)
+2026-12-07,HDFCBANK,869.0,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,HDFCBANK,869.0,market_mood,BUY,0.721,True,market mood +0.72 (3/3 inputs)
+2026-12-07,HDFCBANK,869.0,regime_detector,BUY,1.0,True,"regime trend_up (ADX 50, EMA gap +7.8%)"
+2026-12-07,HDFCBANK,869.0,boss,BUY,0.462,True,"score +0.36, agreement 100%"
+2026-12-07,HDFCLIFE,586.1500244140625,market_intel,BUY,0.191,True,proxy flow +0.14 and momentum +0.50 (no real order-flow data)
+2026-12-07,HDFCLIFE,586.1500244140625,risk_engine,HOLD,0.651,True,risk_score 0.35 (moderate)
+2026-12-07,HDFCLIFE,586.1500244140625,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,HDFCLIFE,586.1500244140625,market_mood,BUY,0.418,True,market mood +0.42 (3/3 inputs)
+2026-12-07,HDFCLIFE,586.1500244140625,regime_detector,BUY,0.394,True,"regime trend_up (ADX 28, EMA gap +2.5%)"
+2026-12-07,HDFCLIFE,586.1500244140625,boss,HOLD,0.251,True,min_confidence
+2026-12-07,HINDALCO,925.9000244140625,market_intel,HOLD,0.031,True,proxy flow +0.14 and momentum -0.16 (no real order-flow data)
+2026-12-07,HINDALCO,925.9000244140625,risk_engine,HOLD,0.597,True,risk_score 0.40 (moderate)
+2026-12-07,HINDALCO,925.9000244140625,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,HINDALCO,925.9000244140625,market_mood,HOLD,0.017,True,market mood -0.02 (3/3 inputs)
+2026-12-07,HINDALCO,925.9000244140625,regime_detector,HOLD,0.0,True,"regime range (ADX 19, EMA gap -3.1%)"
+2026-12-07,HINDALCO,925.9000244140625,boss,HOLD,0.0,True,directional_score_floor;min_confidence
+2026-12-07,HINDUNILVR,2227.89990234375,market_intel,BUY,0.216,True,proxy flow +0.19 and momentum +0.55 (no real order-flow data)
+2026-12-07,HINDUNILVR,2227.89990234375,risk_engine,HOLD,0.748,True,risk_score 0.25 (moderate)
+2026-12-07,HINDUNILVR,2227.89990234375,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,HINDUNILVR,2227.89990234375,market_mood,BUY,0.555,True,market mood +0.55 (3/3 inputs)
+2026-12-07,HINDUNILVR,2227.89990234375,regime_detector,BUY,0.892,True,"regime trend_up (ADX 38, EMA gap +3.8%)"
+2026-12-07,HINDUNILVR,2227.89990234375,boss,BUY,0.393,True,"score +0.28, agreement 100%"
+2026-12-07,ICICIBANK,1652.199951171875,market_intel,BUY,0.191,True,proxy flow +0.19 and momentum +0.47 (no real order-flow data)
+2026-12-07,ICICIBANK,1652.199951171875,risk_engine,HOLD,0.675,True,risk_score 0.33 (moderate)
+2026-12-07,ICICIBANK,1652.199951171875,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,ICICIBANK,1652.199951171875,market_mood,BUY,0.608,True,market mood +0.61 (3/3 inputs)
+2026-12-07,ICICIBANK,1652.199951171875,regime_detector,BUY,1.0,True,"regime trend_up (ADX 52, EMA gap +9.9%)"
+2026-12-07,ICICIBANK,1652.199951171875,boss,BUY,0.419,True,"score +0.34, agreement 100%"
+2026-12-07,INDIGO,5580.0,market_intel,HOLD,0.07,True,proxy flow +0.04 and momentum +0.19 (no real order-flow data)
+2026-12-07,INDIGO,5580.0,risk_engine,HOLD,0.663,True,risk_score 0.34 (moderate)
+2026-12-07,INDIGO,5580.0,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,INDIGO,5580.0,market_mood,BUY,0.463,True,market mood +0.46 (3/3 inputs)
+2026-12-07,INDIGO,5580.0,regime_detector,BUY,0.158,True,"regime trend_up (ADX 23, EMA gap +6.6%)"
+2026-12-07,INDIGO,5580.0,boss,HOLD,0.202,True,min_confidence
+2026-12-07,INFY,1221.9000244140625,market_intel,BUY,0.091,True,proxy flow +0.26 and momentum +0.15 (no real order-flow data)
+2026-12-07,INFY,1221.9000244140625,risk_engine,HOLD,0.622,True,risk_score 0.38 (moderate)
+2026-12-07,INFY,1221.9000244140625,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,INFY,1221.9000244140625,market_mood,BUY,0.405,True,market mood +0.40 (3/3 inputs)
+2026-12-07,INFY,1221.9000244140625,regime_detector,HOLD,0.0,True,"regime range (ADX 17, EMA gap +3.3%)"
+2026-12-07,INFY,1221.9000244140625,boss,HOLD,0.15,True,directional_score_floor;min_confidence
+2026-12-07,ITC,304.5,market_intel,BUY,0.15,True,proxy flow +0.09 and momentum +0.41 (no real order-flow data)
+2026-12-07,ITC,304.5,risk_engine,HOLD,0.782,True,risk_score 0.22 (low)
+2026-12-07,ITC,304.5,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,ITC,304.5,market_mood,BUY,0.569,True,market mood +0.57 (3/3 inputs)
+2026-12-07,ITC,304.5,regime_detector,BUY,0.773,True,"regime trend_up (ADX 35, EMA gap +5.1%)"
+2026-12-07,ITC,304.5,boss,BUY,0.351,True,"score +0.30, agreement 100%"
+2026-12-07,JIOFIN,217.39999389648438,market_intel,SELL,0.106,True,proxy flow -0.03 and momentum -0.30 (no real order-flow data)
+2026-12-07,JIOFIN,217.39999389648438,risk_engine,HOLD,0.591,True,risk_score 0.41 (moderate)
+2026-12-07,JIOFIN,217.39999389648438,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,JIOFIN,217.39999389648438,market_mood,HOLD,0.017,True,market mood -0.02 (3/3 inputs)
+2026-12-07,JIOFIN,217.39999389648438,regime_detector,SELL,0.1,True,"regime trend_down (ADX 20, EMA gap -2.9%)"
+2026-12-07,JIOFIN,217.39999389648438,boss,HOLD,0.065,True,directional_score_floor;min_confidence
+2026-12-07,JSWSTEEL,1346.9000244140625,market_intel,HOLD,0.002,True,proxy flow +0.11 and momentum -0.06 (no real order-flow data)
+2026-12-07,JSWSTEEL,1346.9000244140625,risk_engine,HOLD,0.716,True,risk_score 0.28 (moderate)
+2026-12-07,JSWSTEEL,1346.9000244140625,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,JSWSTEEL,1346.9000244140625,market_mood,HOLD,0.162,True,market mood +0.16 (3/3 inputs)
+2026-12-07,JSWSTEEL,1346.9000244140625,regime_detector,HOLD,0.0,True,"regime range (ADX 15, EMA gap +2.9%)"
+2026-12-07,JSWSTEEL,1346.9000244140625,boss,HOLD,0.0,True,directional_score_floor;min_confidence
+2026-12-07,KOTAKBANK,522.4000244140625,market_intel,BUY,0.166,True,proxy flow +0.27 and momentum +0.36 (no real order-flow data)
+2026-12-07,KOTAKBANK,522.4000244140625,risk_engine,HOLD,0.741,True,risk_score 0.26 (moderate)
+2026-12-07,KOTAKBANK,522.4000244140625,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,KOTAKBANK,522.4000244140625,market_mood,BUY,0.717,True,market mood +0.72 (3/3 inputs)
+2026-12-07,KOTAKBANK,522.4000244140625,regime_detector,BUY,1.0,True,"regime trend_up (ADX 65, EMA gap +12.5%)"
+2026-12-07,KOTAKBANK,522.4000244140625,boss,BUY,0.44,True,"score +0.35, agreement 100%"
+2026-12-07,LT,4150.0,market_intel,BUY,0.089,True,proxy flow +0.19 and momentum +0.18 (no real order-flow data)
+2026-12-07,LT,4150.0,risk_engine,HOLD,0.831,True,risk_score 0.17 (low)
+2026-12-07,LT,4150.0,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,LT,4150.0,market_mood,HOLD,0.198,True,market mood +0.20 (3/3 inputs)
+2026-12-07,LT,4150.0,regime_detector,BUY,0.984,True,"regime trend_up (ADX 40, EMA gap +3.4%)"
+2026-12-07,LT,4150.0,boss,HOLD,0.27,True,min_confidence
+2026-12-07,M&M,3370.0,market_intel,BUY,0.128,True,proxy flow +0.09 and momentum +0.34 (no real order-flow data)
+2026-12-07,M&M,3370.0,risk_engine,HOLD,0.616,True,risk_score 0.38 (moderate)
+2026-12-07,M&M,3370.0,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,M&M,3370.0,market_mood,BUY,0.248,True,market mood +0.25 (3/3 inputs)
+2026-12-07,M&M,3370.0,regime_detector,BUY,1.0,True,"regime trend_up (ADX 41, EMA gap +5.3%)"
+2026-12-07,M&M,3370.0,boss,HOLD,0.302,True,min_confidence
+2026-12-07,MARUTI,13591.0,market_intel,BUY,0.169,True,proxy flow +0.13 and momentum +0.44 (no real order-flow data)
+2026-12-07,MARUTI,13591.0,risk_engine,HOLD,0.631,True,risk_score 0.37 (moderate)
+2026-12-07,MARUTI,13591.0,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,MARUTI,13591.0,market_mood,BUY,0.253,True,market mood +0.25 (3/3 inputs)
+2026-12-07,MARUTI,13591.0,regime_detector,BUY,0.96,True,"regime trend_up (ADX 39, EMA gap +3.5%)"
+2026-12-07,MARUTI,13591.0,boss,HOLD,0.31,True,min_confidence
+2026-12-07,MAXHEALTH,1088.699951171875,market_intel,BUY,0.145,True,proxy flow +0.12 and momentum +0.37 (no real order-flow data)
+2026-12-07,MAXHEALTH,1088.699951171875,risk_engine,HOLD,0.579,True,risk_score 0.42 (moderate)
+2026-12-07,MAXHEALTH,1088.699951171875,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,MAXHEALTH,1088.699951171875,market_mood,BUY,0.4,True,market mood +0.40 (3/3 inputs)
+2026-12-07,MAXHEALTH,1088.699951171875,regime_detector,BUY,1.0,True,"regime trend_up (ADX 40, EMA gap +3.9%)"
+2026-12-07,MAXHEALTH,1088.699951171875,boss,HOLD,0.348,True,min_confidence
+2026-12-07,NESTLEIND,1310.0,market_intel,HOLD,0.032,True,proxy flow -0.10 and momentum +0.15 (no real order-flow data)
+2026-12-07,NESTLEIND,1310.0,risk_engine,HOLD,0.61,True,risk_score 0.39 (moderate)
+2026-12-07,NESTLEIND,1310.0,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,NESTLEIND,1310.0,market_mood,HOLD,0.016,True,market mood -0.02 (3/3 inputs)
+2026-12-07,NESTLEIND,1310.0,regime_detector,SELL,0.332,True,"regime trend_down (ADX 27, EMA gap -2.7%)"
+2026-12-07,NESTLEIND,1310.0,boss,HOLD,0.129,True,directional_score_floor;min_confidence
+2026-12-07,NTPC,328.75,market_intel,BUY,0.107,True,proxy flow +0.08 and momentum +0.28 (no real order-flow data)
+2026-12-07,NTPC,328.75,risk_engine,HOLD,0.676,True,risk_score 0.32 (moderate)
+2026-12-07,NTPC,328.75,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,NTPC,328.75,market_mood,HOLD,0.094,True,market mood +0.09 (3/3 inputs)
+2026-12-07,NTPC,328.75,regime_detector,HOLD,0.0,True,"regime range (ADX 19, EMA gap -1.2%)"
+2026-12-07,NTPC,328.75,boss,HOLD,0.043,True,directional_score_floor;min_confidence
+2026-12-07,ONGC,225.97999572753906,market_intel,BUY,0.093,True,proxy flow -0.07 and momentum +0.31 (no real order-flow data)
+2026-12-07,ONGC,225.97999572753906,risk_engine,HOLD,0.805,True,risk_score 0.19 (low)
+2026-12-07,ONGC,225.97999572753906,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,ONGC,225.97999572753906,market_mood,HOLD,0.06,True,market mood +0.06 (3/3 inputs)
+2026-12-07,ONGC,225.97999572753906,regime_detector,HOLD,0.0,True,"regime range (ADX 13, EMA gap -1.9%)"
+2026-12-07,ONGC,225.97999572753906,boss,HOLD,0.037,True,directional_score_floor;min_confidence
+2026-12-07,POWERGRID,265.29998779296875,market_intel,HOLD,0.06,True,proxy flow -0.00 and momentum +0.18 (no real order-flow data)
+2026-12-07,POWERGRID,265.29998779296875,risk_engine,HOLD,0.636,True,risk_score 0.36 (moderate)
+2026-12-07,POWERGRID,265.29998779296875,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,POWERGRID,265.29998779296875,market_mood,HOLD,0.094,True,market mood +0.09 (3/3 inputs)
+2026-12-07,POWERGRID,265.29998779296875,regime_detector,SELL,0.105,True,"regime trend_down (ADX 22, EMA gap -0.2%)"
+2026-12-07,POWERGRID,265.29998779296875,boss,HOLD,0.041,True,directional_score_floor;min_confidence
+2026-12-07,RELIANCE,1339.0,market_intel,BUY,0.094,True,proxy flow +0.24 and momentum +0.16 (no real order-flow data)
+2026-12-07,RELIANCE,1339.0,risk_engine,HOLD,0.64,True,risk_score 0.36 (moderate)
+2026-12-07,RELIANCE,1339.0,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,RELIANCE,1339.0,market_mood,HOLD,0.129,True,market mood +0.13 (3/3 inputs)
+2026-12-07,RELIANCE,1339.0,regime_detector,BUY,0.623,True,"regime trend_up (ADX 32, EMA gap +3.4%)"
+2026-12-07,RELIANCE,1339.0,boss,HOLD,0.186,True,min_confidence
+2026-12-07,SBILIFE,1832.0,market_intel,BUY,0.105,True,proxy flow +0.07 and momentum +0.28 (no real order-flow data)
+2026-12-07,SBILIFE,1832.0,risk_engine,HOLD,0.747,True,risk_score 0.25 (moderate)
+2026-12-07,SBILIFE,1832.0,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,SBILIFE,1832.0,market_mood,BUY,0.281,True,market mood +0.28 (3/3 inputs)
+2026-12-07,SBILIFE,1832.0,regime_detector,BUY,0.865,True,"regime trend_up (ADX 37, EMA gap +2.1%)"
+2026-12-07,SBILIFE,1832.0,boss,HOLD,0.277,True,min_confidence
+2026-12-07,SBIN,1129.800048828125,market_intel,BUY,0.275,True,proxy flow +0.31 and momentum +0.67 (no real order-flow data)
+2026-12-07,SBIN,1129.800048828125,risk_engine,HOLD,0.721,True,risk_score 0.28 (moderate)
+2026-12-07,SBIN,1129.800048828125,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,SBIN,1129.800048828125,market_mood,BUY,0.445,True,market mood +0.44 (3/3 inputs)
+2026-12-07,SBIN,1129.800048828125,regime_detector,BUY,1.0,True,"regime trend_up (ADX 51, EMA gap +6.5%)"
+2026-12-07,SBIN,1129.800048828125,boss,BUY,0.404,True,"score +0.33, agreement 100%"
+2026-12-07,SHRIRAMFIN,899.9500122070312,market_intel,SELL,0.16,True,proxy flow -0.15 and momentum -0.40 (no real order-flow data)
+2026-12-07,SHRIRAMFIN,899.9500122070312,risk_engine,HOLD,0.36,True,risk_score 0.64 (elevated)
+2026-12-07,SHRIRAMFIN,899.9500122070312,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,SHRIRAMFIN,899.9500122070312,market_mood,HOLD,0.035,True,market mood -0.03 (3/3 inputs)
+2026-12-07,SHRIRAMFIN,899.9500122070312,regime_detector,SELL,0.1,True,"regime trend_down (ADX 21, EMA gap -3.1%)"
+2026-12-07,SHRIRAMFIN,899.9500122070312,boss,HOLD,0.086,True,directional_score_floor;min_confidence
+2026-12-07,SUNPHARMA,1915.0,market_intel,BUY,0.118,True,proxy flow +0.13 and momentum +0.29 (no real order-flow data)
+2026-12-07,SUNPHARMA,1915.0,risk_engine,HOLD,0.74,True,risk_score 0.26 (moderate)
+2026-12-07,SUNPHARMA,1915.0,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,SUNPHARMA,1915.0,market_mood,HOLD,0.064,True,market mood +0.06 (3/3 inputs)
+2026-12-07,SUNPHARMA,1915.0,regime_detector,BUY,0.629,True,"regime trend_up (ADX 33, EMA gap +1.7%)"
+2026-12-07,SUNPHARMA,1915.0,boss,HOLD,0.197,True,directional_score_floor;min_confidence
+2026-12-07,TATACONSUM,1137.4000244140625,market_intel,BUY,0.118,True,proxy flow +0.29 and momentum +0.21 (no real order-flow data)
+2026-12-07,TATACONSUM,1137.4000244140625,risk_engine,HOLD,0.629,True,risk_score 0.37 (moderate)
+2026-12-07,TATACONSUM,1137.4000244140625,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,TATACONSUM,1137.4000244140625,market_mood,BUY,0.507,True,market mood +0.51 (3/3 inputs)
+2026-12-07,TATACONSUM,1137.4000244140625,regime_detector,BUY,0.817,True,"regime trend_up (ADX 36, EMA gap +4.4%)"
+2026-12-07,TATACONSUM,1137.4000244140625,boss,HOLD,0.332,True,min_confidence
+2026-12-07,TATASTEEL,162.5,market_intel,SELL,0.301,True,proxy flow -0.28 and momentum -0.76 (no real order-flow data)
+2026-12-07,TATASTEEL,162.5,risk_engine,HOLD,0.428,True,risk_score 0.57 (elevated)
+2026-12-07,TATASTEEL,162.5,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,TATASTEEL,162.5,market_mood,HOLD,0.03,True,market mood -0.03 (3/3 inputs)
+2026-12-07,TATASTEEL,162.5,regime_detector,SELL,0.485,True,"regime trend_down (ADX 30, EMA gap -6.0%)"
+2026-12-07,TATASTEEL,162.5,boss,HOLD,0.233,True,directional_score_floor;min_confidence
+2026-12-07,TCS,2664.60009765625,market_intel,BUY,0.103,True,proxy flow +0.28 and momentum +0.17 (no real order-flow data)
+2026-12-07,TCS,2664.60009765625,risk_engine,HOLD,0.631,True,risk_score 0.37 (moderate)
+2026-12-07,TCS,2664.60009765625,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,TCS,2664.60009765625,market_mood,BUY,0.561,True,market mood +0.56 (3/3 inputs)
+2026-12-07,TCS,2664.60009765625,regime_detector,BUY,0.261,True,"regime trend_up (ADX 25, EMA gap +5.8%)"
+2026-12-07,TCS,2664.60009765625,boss,HOLD,0.234,True,min_confidence
+2026-12-07,TECHM,963.0499877929688,market_intel,BUY,0.087,True,proxy flow +0.25 and momentum +0.14 (no real order-flow data)
+2026-12-07,TECHM,963.0499877929688,risk_engine,HOLD,0.641,True,risk_score 0.36 (moderate)
+2026-12-07,TECHM,963.0499877929688,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,TECHM,963.0499877929688,market_mood,BUY,0.679,True,market mood +0.68 (3/3 inputs)
+2026-12-07,TECHM,963.0499877929688,regime_detector,BUY,0.461,True,"regime trend_up (ADX 29, EMA gap +9.1%)"
+2026-12-07,TECHM,963.0499877929688,boss,HOLD,0.299,True,min_confidence
+2026-12-07,TITAN,4668.39990234375,market_intel,SELL,0.113,True,proxy flow -0.02 and momentum -0.33 (no real order-flow data)
+2026-12-07,TITAN,4668.39990234375,risk_engine,HOLD,0.615,True,risk_score 0.38 (moderate)
+2026-12-07,TITAN,4668.39990234375,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,TITAN,4668.39990234375,market_mood,HOLD,0.016,True,market mood -0.02 (3/3 inputs)
+2026-12-07,TITAN,4668.39990234375,regime_detector,HOLD,0.0,True,"regime range (ADX 19, EMA gap +0.4%)"
+2026-12-07,TITAN,4668.39990234375,boss,HOLD,0.0,True,directional_score_floor;min_confidence
+2026-12-07,TMPV,260.6499938964844,market_intel,SELL,0.229,True,proxy flow -0.18 and momentum -0.60 (no real order-flow data)
+2026-12-07,TMPV,260.6499938964844,risk_engine,HOLD,0.258,True,risk_score 0.74 (elevated)
+2026-12-07,TMPV,260.6499938964844,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,TMPV,260.6499938964844,market_mood,HOLD,0.04,True,market mood -0.04 (3/3 inputs)
+2026-12-07,TMPV,260.6499938964844,regime_detector,SELL,0.1,True,"regime trend_down (ADX 20, EMA gap -10.1%)"
+2026-12-07,TMPV,260.6499938964844,boss,HOLD,0.113,True,directional_score_floor;min_confidence
+2026-12-07,TRENT,3321.10009765625,market_intel,BUY,0.157,True,proxy flow +0.19 and momentum +0.38 (no real order-flow data)
+2026-12-07,TRENT,3321.10009765625,risk_engine,HOLD,0.642,True,risk_score 0.36 (moderate)
+2026-12-07,TRENT,3321.10009765625,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-07,TRENT,3321.10009765625,market_mood,BUY,0.622,True,market mood +0.62 (3/3 inputs)
+2026-12-07,TRENT,3321.10009765625,regime_detector,BUY,1.0,True,"regime trend_up (ADX 44, EMA gap +7.6%)"
+2026-12-07,TRENT,3321.10009765625,boss,BUY,0.411,True,"score +0.33, agreement 100%"
+2026-12-07,ULTRACEMCO,12070.0,market_intel,HOLD,0.018,True,proxy flow +0.07 and momentum -0.09 (no real order-flow data)
+2026-12-07,ULTRACEMCO,12070.0,risk_engine,HOLD,0.677,True,risk_score 0.32 (moderate)
+2026-12-07,ULTRACEMCO,12070.0,liquidity_engine,HOLD,0.0,True,"sweep below 11,869.00 with CVD divergence"
+2026-12-07,ULTRACEMCO,12070.0,market_mood,BUY,0.259,True,market mood +0.26 (3/3 inputs)
+2026-12-07,ULTRACEMCO,12070.0,regime_detector,BUY,0.959,True,"regime trend_up (ADX 39, EMA gap +5.3%)"
+2026-12-07,ULTRACEMCO,12070.0,boss,HOLD,0.335,True,min_confidence
