@@ -28,3 +28,4 @@ run_time,as_of_close,nifty_close,ema_fast,ema_slow,adx,regime,filter,action_next
 2026-12-01 05:25,2026-11-27,25607.2,24933.84,24005.88,48.8,"regime trend_up (ADX 49, EMA gap +3.9%)",INVESTED,NO TRADE (hold current positions),0,1010435.39,1.0017,2026-10-15
 2026-12-02 14:01,2026-12-01,25893.25,25130.05,24084.89,49.8,"regime trend_up (ADX 50, EMA gap +4.3%)",INVESTED,NO TRADE (hold current positions),8,1017244.13,1.1627,2026-10-15
 2026-12-03 18:37,2026-12-03,25648.5,25225.95,24146.62,47.3,"regime trend_up (ADX 47, EMA gap +4.5%)",INVESTED,NO TRADE (hold current positions),0,1010000.84,1.0005,2026-10-15
+2026-12-08 05:51,2026-12-04,25698.9,25271.0,24177.35,46.0,"regime trend_up (ADX 46, EMA gap +4.5%)",INVESTED,NO TRADE (hold current positions),0,1007997.18,1.0005,2026-10-15
