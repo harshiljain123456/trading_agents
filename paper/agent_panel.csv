@@ -9671,3 +9671,9 @@ as_of,symbol,close,agent,signal,confidence,available,summary
 2026-12-10,TRENT,3245.699951171875,market_mood,BUY,0.574,True,market mood +0.57 (3/3 inputs)
 2026-12-10,TRENT,3245.699951171875,regime_detector,BUY,1.0,True,"regime trend_up (ADX 41, EMA gap +7.4%)"
 2026-12-10,TRENT,3245.699951171875,boss,BUY,0.456,True,"score +0.31, agreement 100%"
+2026-12-11,NIFTY50,25921.80078125,market_intel,BUY,0.109,True,proxy flow +0.19 and momentum +0.23 (no real order-flow data)
+2026-12-11,NIFTY50,25921.80078125,risk_engine,HOLD,0.908,True,risk_score 0.09 (low)
+2026-12-11,NIFTY50,25921.80078125,liquidity_engine,HOLD,0.0,True,no liquidity sweep
+2026-12-11,NIFTY50,25921.80078125,market_mood,BUY,0.345,True,market mood +0.34 (3/3 inputs)
+2026-12-11,NIFTY50,25921.80078125,regime_detector,BUY,1.0,True,"regime trend_up (ADX 41, EMA gap +4.8%)"
+2026-12-11,NIFTY50,25921.80078125,boss,HOLD,0.321,True,min_confidence
