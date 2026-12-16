@@ -1,30 +1,20 @@
 {
  "universe": "nifty50",
- "updated": "16-Dec-2026 10:29 IST",
- "as_of": "Mon 14-Dec-2026",
- "next_session": "Tue 15-Dec",
+ "updated": "17-Dec-2026 01:44 IST",
+ "as_of": "Tue 15-Dec-2026",
+ "next_session": "Wed 16-Dec",
  "filter": "INVESTED",
  "filter_changed": false,
  "action": "NO TRADE (hold current positions)",
  "nifty": {
-  "close": 25931.5,
-  "ema_fast": 25553.718938266076,
-  "ema_slow": 24371.9748563661,
-  "adx": 39.83270337653632,
-  "regime": "regime trend_up (ADX 40, EMA gap +4.8%)"
+  "close": 25900.599609375,
+  "ema_fast": 25586.7551926574,
+  "ema_slow": 24402.24465345539,
+  "adx": 38.56768347677593,
+  "regime": "regime trend_up (ADX 39, EMA gap +4.9%)"
  },
- "warnings": [
-  "Yahoo has no Nifty 50 bar after 2026-12-14 yet; the stock scan uses the 2026-12-15 close, the Nifty trend and Nifty agent views use 2026-12-14",
-  "201 of 497 stocks could not be scanned today (download or too little history)"
- ],
+ "warnings": [],
  "nifty_hist": [
-  {
-   "d": "2025-11-24",
-   "c": 25959.5,
-   "f": 25836.7,
-   "s": 25231.05,
-   "m": 1
-  },
   {
    "d": "2025-11-25",
    "c": 25884.8,
@@ -1837,6 +1827,13 @@
    "f": 25553.72,
    "s": 24371.97,
    "m": 1
+  },
+  {
+   "d": "2026-12-15",
+   "c": 25900.6,
+   "f": 25586.76,
+   "s": 24402.24,
+   "m": 1
   }
  ],
  "agent_labels": {
@@ -1851,50 +1848,50 @@
  },
  "panel_nifty": [
   {
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-15",
    "symbol": "NIFTY50",
-   "close": 25931.5,
+   "close": 25900.599609375,
    "agent": "market_intel",
    "signal": "BUY",
-   "confidence": 0.135,
+   "confidence": 0.118,
    "available": true,
-   "summary": "proxy flow +0.24 and momentum +0.29 (no real order-flow data)",
-   "why": "Bullish: recent momentum is positive (+0.29) and buying-vs-selling pressure (estimated from price ticks) is +0.24; combined score +0.27 is beyond +/-0.15. (NSE has no real order-flow data, so this is an estimate.)",
+   "summary": "proxy flow +0.25 and momentum +0.23 (no real order-flow data)",
+   "why": "Bullish: recent momentum is positive (+0.23) and buying-vs-selling pressure (estimated from price ticks) is +0.25; combined score +0.24 is beyond +/-0.15. (NSE has no real order-flow data, so this is an estimate.)",
    "inputs": {
-    "cvd_norm": 0.2388,
-    "inst_momentum": 0.2858,
-    "score": 0.2702,
+    "cvd_norm": 0.2464,
+    "inst_momentum": 0.2315,
+    "score": 0.2365,
     "cvd_is_proxy": true,
     "proxy_mode": true
    }
   },
   {
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-15",
    "symbol": "NIFTY50",
-   "close": 25931.5,
+   "close": 25900.599609375,
    "agent": "risk_engine",
    "signal": "HOLD",
-   "confidence": 0.911,
+   "confidence": 0.912,
    "available": true,
    "summary": "risk_score 0.09 (low)",
-   "why": "Risk is low (score 0.09; volatility 16%, fall from recent high 0.8%). This agent never votes buy/sell; above 0.80 it blocks new trades.",
+   "why": "Risk is low (score 0.09; volatility 16%, fall from recent high 1.0%). This agent never votes buy/sell; above 0.80 it blocks new trades.",
    "inputs": {
-    "realized_vol": 0.1638,
-    "atr_pct": 0.0128,
-    "market_drawdown": -0.0084,
-    "vol_score": 0.0913,
-    "atr_score": 0.15,
-    "drawdown_score": 0.0239,
-    "risk_score": 0.0887,
+    "realized_vol": 0.1645,
+    "atr_pct": 0.0125,
+    "market_drawdown": -0.0096,
+    "vol_score": 0.0927,
+    "atr_score": 0.1421,
+    "drawdown_score": 0.0273,
+    "risk_score": 0.0879,
     "risk_veto": false,
     "parkinson_vol": 0.1244,
-    "garman_klass_vol": 0.1168
+    "garman_klass_vol": 0.1166
    }
   },
   {
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-15",
    "symbol": "NIFTY50",
-   "close": 25931.5,
+   "close": 25900.599609375,
    "agent": "liquidity_engine",
    "signal": "HOLD",
    "confidence": 0.0,
@@ -1904,78 +1901,78 @@
    "inputs": {
     "bullish_sweep": false,
     "bearish_sweep": false,
-    "prior_low": 25054.4004,
+    "prior_low": 25104.8008,
     "prior_high": 26150.5508,
-    "cvd_norm_short": 0.2688,
-    "absorption_ratio": 0.8437,
+    "cvd_norm_short": 0.3299,
+    "absorption_ratio": 1.019,
     "cvd_is_proxy": true
    }
   },
   {
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-15",
    "symbol": "NIFTY50",
-   "close": 25931.5,
+   "close": 25900.599609375,
    "agent": "market_mood",
    "signal": "BUY",
-   "confidence": 0.343,
+   "confidence": 0.337,
    "available": true,
    "summary": "market mood +0.34 (3/3 inputs)",
-   "why": "Positive mood: the Nifty is above its 100-day average; the stock is lagging the Nifty over 3 months; India VIX is 15.0 (60% of the past year's readings were lower) (score +0.34).",
+   "why": "Positive mood: the Nifty is above its 100-day average; the stock is lagging the Nifty over 3 months; India VIX is 14.2 (54% of the past year's readings were lower) (score +0.34).",
    "inputs": {
-    "index_trend": 0.8564,
+    "index_trend": 0.842,
     "rel_strength": 0.0,
     "vix_term": 0.0,
-    "india_vix": 14.97,
-    "vix_pct": 0.6,
-    "score": 0.3426,
+    "india_vix": 14.25,
+    "vix_pct": 0.536,
+    "score": 0.3368,
     "coverage": 1.0
    }
   },
   {
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-15",
    "symbol": "NIFTY50",
-   "close": 25931.5,
+   "close": 25900.599609375,
    "agent": "regime_detector",
    "signal": "BUY",
-   "confidence": 0.992,
+   "confidence": 0.928,
    "available": true,
-   "summary": "regime trend_up (ADX 40, EMA gap +4.8%)",
-   "why": "Bullish: the 20-day average (25,553.72) is 4.8% above the 100-day average (24,371.97) and the trend is strong (ADX 40 >= 20).",
+   "summary": "regime trend_up (ADX 39, EMA gap +4.9%)",
+   "why": "Bullish: the 20-day average (25,586.76) is 4.9% above the 100-day average (24,402.24) and the trend is strong (ADX 39 >= 20).",
    "inputs": {
     "regime": "trend_up",
-    "ema_fast": 25553.7189,
-    "ema_slow": 24371.9749,
-    "adx": 39.8327,
-    "realized_vol": 0.1638,
-    "plus_di": 25.4027,
-    "minus_di": 16.2555
+    "ema_fast": 25586.7552,
+    "ema_slow": 24402.2447,
+    "adx": 38.5677,
+    "realized_vol": 0.1645,
+    "plus_di": 24.1744,
+    "minus_di": 15.416
    }
   },
   {
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-15",
    "symbol": "NIFTY50",
-   "close": 25931.5,
+   "close": 25900.599609375,
    "agent": "boss",
    "signal": "HOLD",
-   "confidence": 0.328,
+   "confidence": 0.309,
    "available": true,
    "summary": "min_confidence",
-   "why": "HOLD: the vote leans up (+0.26) but it is held back by: strength 0.33 below 0.35.",
+   "why": "HOLD: the vote leans up (+0.26) but it is held back by: strength 0.31 below 0.35.",
    "math": {
     "rows": [
      {
       "agent": "market_intel",
       "signal": "BUY",
-      "confidence": 0.135,
-      "input": 0.129,
+      "confidence": 0.118,
+      "input": 0.125,
       "weight": 1.4,
-      "contribution": 0.035,
+      "contribution": 0.034,
       "eligible": true
      },
      {
       "agent": "risk_engine",
       "signal": "HOLD",
-      "confidence": 0.911,
+      "confidence": 0.912,
       "input": 0.0,
       "weight": 1.0,
       "contribution": 0.0,
@@ -1993,32 +1990,32 @@
      {
       "agent": "market_mood",
       "signal": "BUY",
-      "confidence": 0.343,
-      "input": 0.343,
+      "confidence": 0.337,
+      "input": 0.341,
       "weight": 1.1,
-      "contribution": 0.073,
+      "contribution": 0.072,
       "eligible": true
      },
      {
       "agent": "regime_detector",
       "signal": "BUY",
-      "confidence": 0.992,
-      "input": 0.997,
+      "confidence": 0.928,
+      "input": 0.972,
       "weight": 0.8,
-      "contribution": 0.153,
+      "contribution": 0.15,
       "eligible": true
      }
     ],
-    "S": 0.261,
+    "S": 0.255,
     "agreement": 1.0,
     "coverage": 0.635,
-    "strength": 0.328,
+    "strength": 0.309,
     "min_confidence": 0.35,
     "score_floor": 0.15,
     "raw": "HOLD",
     "action": "HOLD",
     "forced": "min_confidence",
-    "risk_score": 0.089,
+    "risk_score": 0.088,
     "risk_veto": false,
     "regime": "trend_up"
    }
@@ -2027,15 +2024,15 @@
  "scorecard": {
   "horizon": 20,
   "matured_days": 18,
-  "baseline": 0.8169790518191842,
+  "baseline": 0.8159041394335512,
   "scores": [
    {
     "agent": "market_intel",
-    "calls": 723,
-    "buys": 386,
+    "calls": 733,
+    "buys": 396,
     "sells": 337,
-    "hit_rate": 0.43015214384508993,
-    "avg_signed_return": -0.026837874748238687
+    "hit_rate": 0.43519781718963163,
+    "avg_signed_return": -0.026201561319238304
    },
    {
     "agent": "risk_engine",
@@ -2055,36 +2052,70 @@
    },
    {
     "agent": "market_mood",
-    "calls": 543,
-    "buys": 180,
+    "calls": 549,
+    "buys": 186,
     "sells": 363,
-    "hit_rate": 0.283609576427256,
-    "avg_signed_return": -0.06506690182412807
+    "hit_rate": 0.2877959927140255,
+    "avg_signed_return": -0.06421872201940734
    },
    {
     "agent": "regime_detector",
-    "calls": 779,
-    "buys": 169,
-    "sells": 610,
-    "hit_rate": 0.2901155327342747,
-    "avg_signed_return": -0.05236354680023262
+    "calls": 790,
+    "buys": 174,
+    "sells": 616,
+    "hit_rate": 0.2936708860759494,
+    "avg_signed_return": -0.051666247300299215
    },
    {
     "agent": "boss",
-    "calls": 154,
-    "buys": 42,
+    "calls": 156,
+    "buys": 44,
     "sells": 112,
-    "hit_rate": 0.22077922077922077,
-    "avg_signed_return": -0.08802244886348935
+    "hit_rate": 0.23076923076923078,
+    "avg_signed_return": -0.08671388561886603
    }
   ]
  },
  "desk": {
   "universe": "nifty500",
   "as_of": "2026-12-15",
-  "scanned": 296,
-  "skipped": 201,
+  "scanned": 497,
+  "skipped": 0,
   "shortlist": [
+   {
+    "s": "EIHOTEL",
+    "n": "EIH Ltd.",
+    "i": "Consumer Services",
+    "t": "BUY",
+    "k": 1.0,
+    "c": 369.95,
+    "d": 0.0002703963819528088,
+    "conf": 0.53,
+    "S": 0.412,
+    "why": "BUY: the weighted vote is +0.41 and strength 0.53 clears the 0.35 bar.",
+    "plan": {
+     "entry": 369.95,
+     "stop": 342.37,
+     "target": 425.11,
+     "risk": 27.58,
+     "stop_pct": 0.0746,
+     "rr": 2.0,
+     "atr": 13.79
+    },
+    "chk": "PASS",
+    "chk_why": "passes; warnings: Results date",
+    "rp": {
+     "setups": 39,
+     "target_pct": 0.3076923076923077,
+     "stop_pct": 0.358974358974359,
+     "avg_r": 0.30563772857459415
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
+     "Strong uptrend (ADX)"
+    ]
+   },
    {
     "s": "ITCHOTELS",
     "n": "ITC Hotels Ltd.",
@@ -2093,7 +2124,7 @@
     "k": 1.0,
     "c": 201.17,
     "d": -0.008184211640899441,
-    "conf": 0.526,
+    "conf": 0.525,
     "S": 0.418,
     "why": "BUY: the weighted vote is +0.42 and strength 0.53 clears the 0.35 bar.",
     "plan": {
@@ -2127,7 +2158,7 @@
     "k": 1.0,
     "c": 402.0,
     "d": -0.009852216748768461,
-    "conf": 0.511,
+    "conf": 0.51,
     "S": 0.407,
     "why": "BUY: the weighted vote is +0.41 and strength 0.51 clears the 0.35 bar.",
     "plan": {
@@ -2145,11 +2176,81 @@
      "setups": 28,
      "target_pct": 0.2857142857142857,
      "stop_pct": 0.5714285714285714,
-     "avg_r": -0.01214074356582546
+     "avg_r": -0.012140694821360836
     },
     "agree": 3,
     "against": 0,
     "scans": [
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "FORCEMOT",
+    "n": "Force Motors Ltd.",
+    "i": "Automobile and Auto Components",
+    "t": "BUY",
+    "k": 1.0,
+    "c": 25745.0,
+    "d": 0.0037037037037037646,
+    "conf": 0.495,
+    "S": 0.391,
+    "why": "BUY: the weighted vote is +0.39 and strength 0.49 clears the 0.35 bar.",
+    "plan": {
+     "entry": 25745.0,
+     "stop": 23996.83,
+     "target": 29241.34,
+     "risk": 1748.17,
+     "stop_pct": 0.0679,
+     "rr": 2.0,
+     "atr": 874.08
+    },
+    "chk": "PASS",
+    "chk_why": "passes; warnings: Results date",
+    "rp": {
+     "setups": 26,
+     "target_pct": 0.2692307692307692,
+     "stop_pct": 0.38461538461538464,
+     "avg_r": 0.17666585501764007
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
+     "Golden cross (50 / 200 day)",
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "BANKINDIA",
+    "n": "Bank of India",
+    "i": "Financial Services",
+    "t": "BUY",
+    "k": 1.0,
+    "c": 174.39,
+    "d": 0.007394135375101696,
+    "conf": 0.469,
+    "S": 0.38,
+    "why": "BUY: the weighted vote is +0.38 and strength 0.47 clears the 0.35 bar.",
+    "plan": {
+     "entry": 174.39,
+     "stop": 163.04,
+     "target": 197.09,
+     "risk": 11.35,
+     "stop_pct": 0.0651,
+     "rr": 2.0,
+     "atr": 5.67
+    },
+    "chk": "PASS",
+    "chk_why": "passes; warnings: Results date",
+    "rp": {
+     "setups": 36,
+     "target_pct": 0.3055555555555556,
+     "stop_pct": 0.3611111111111111,
+     "avg_r": 0.456153860545602
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
+     "NR7 in an uptrend (tight day)",
      "Strong uptrend (ADX)"
     ]
    },
@@ -2179,12 +2280,46 @@
      "setups": 54,
      "target_pct": 0.18518518518518517,
      "stop_pct": 0.3888888888888889,
-     "avg_r": 0.18790902606756277
+     "avg_r": 0.18790890781367753
     },
     "agree": 3,
     "against": 0,
     "scans": [
      "NR7 in an uptrend (tight day)",
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "SHYAMMETL",
+    "n": "Shyam Metalics and Energy Ltd.",
+    "i": "Capital Goods",
+    "t": "BUY",
+    "k": 1.0,
+    "c": 1288.0,
+    "d": -0.024168515663316015,
+    "conf": 0.467,
+    "S": 0.304,
+    "why": "BUY: the weighted vote is +0.30 and strength 0.47 clears the 0.35 bar.",
+    "plan": {
+     "entry": 1288.0,
+     "stop": 1202.56,
+     "target": 1458.87,
+     "risk": 85.44,
+     "stop_pct": 0.0663,
+     "rr": 2.0,
+     "atr": 42.72
+    },
+    "chk": "PASS",
+    "chk_why": "passes; warnings: Results date",
+    "rp": {
+     "setups": 34,
+     "target_pct": 0.17647058823529413,
+     "stop_pct": 0.35294117647058826,
+     "avg_r": 0.24420700504907977
+    },
+    "agree": 2,
+    "against": 0,
+    "scans": [
      "Strong uptrend (ADX)"
     ]
    },
@@ -2214,7 +2349,7 @@
      "setups": 41,
      "target_pct": 0.36585365853658536,
      "stop_pct": 0.4878048780487805,
-     "avg_r": 0.2982407049090078
+     "avg_r": 0.2982407647200717
     },
     "agree": 3,
     "against": 0,
@@ -2231,8 +2366,8 @@
     "k": 1.0,
     "c": 1410.4,
     "d": -0.04547912309299207,
-    "conf": 0.454,
-    "S": 0.344,
+    "conf": 0.453,
+    "S": 0.343,
     "why": "BUY: the weighted vote is +0.34 and strength 0.45 clears the 0.35 bar.",
     "plan": {
      "entry": 1410.4,
@@ -2249,7 +2384,7 @@
      "setups": 29,
      "target_pct": 0.20689655172413793,
      "stop_pct": 0.41379310344827586,
-     "avg_r": 0.0982598605440964
+     "avg_r": 0.0982597748329061
     },
     "agree": 3,
     "against": 0,
@@ -2265,7 +2400,7 @@
     "k": 1.0,
     "c": 296.45,
     "d": 0.006621433640173979,
-    "conf": 0.451,
+    "conf": 0.45,
     "S": 0.362,
     "why": "BUY: the weighted vote is +0.36 and strength 0.45 clears the 0.35 bar.",
     "plan": {
@@ -2283,7 +2418,7 @@
      "setups": 45,
      "target_pct": 0.28888888888888886,
      "stop_pct": 0.4666666666666667,
-     "avg_r": 0.3027605494741454
+     "avg_r": 0.3027604001701437
     },
     "agree": 3,
     "against": 0,
@@ -2293,37 +2428,70 @@
     ]
    },
    {
-    "s": "DIVISLAB",
-    "n": "Divi's Laboratories Ltd.",
-    "i": "Healthcare",
+    "s": "NAVINFLUOR",
+    "n": "Navin Fluorine International Ltd.",
+    "i": "Chemicals",
     "t": "BUY",
     "k": 1.0,
-    "c": 12920.0,
-    "d": 0.0019387359441644936,
-    "conf": 0.443,
-    "S": 0.354,
-    "why": "BUY: the weighted vote is +0.35 and strength 0.44 clears the 0.35 bar.",
+    "c": 11776.0,
+    "d": 0.004264028654272556,
+    "conf": 0.45,
+    "S": 0.364,
+    "why": "BUY: the weighted vote is +0.36 and strength 0.45 clears the 0.35 bar.",
     "plan": {
-     "entry": 12920.0,
-     "stop": 12315.22,
-     "target": 14129.56,
-     "risk": 604.78,
-     "stop_pct": 0.0468,
+     "entry": 11776.0,
+     "stop": 11134.01,
+     "target": 13059.99,
+     "risk": 641.99,
+     "stop_pct": 0.0545,
      "rr": 2.0,
-     "atr": 302.39
+     "atr": 321.0
     },
     "chk": "PASS",
     "chk_why": "all checks pass",
     "rp": {
      "setups": 39,
-     "target_pct": 0.28205128205128205,
-     "stop_pct": 0.3076923076923077,
-     "avg_r": 0.29197848454405917
+     "target_pct": 0.20512820512820512,
+     "stop_pct": 0.38461538461538464,
+     "avg_r": 0.13990303832591874
     },
     "agree": 3,
     "against": 0,
     "scans": [
-     "NR7 in an uptrend (tight day)",
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "MOTILALOFS",
+    "n": "Motilal Oswal Financial Services Ltd.",
+    "i": "Financial Services",
+    "t": "BUY",
+    "k": 1.0,
+    "c": 1304.8,
+    "d": -0.0035891188788659267,
+    "conf": 0.444,
+    "S": 0.355,
+    "why": "BUY: the weighted vote is +0.35 and strength 0.44 clears the 0.35 bar.",
+    "plan": {
+     "entry": 1304.8,
+     "stop": 1219.5,
+     "target": 1475.41,
+     "risk": 85.3,
+     "stop_pct": 0.0654,
+     "rr": 2.0,
+     "atr": 42.65
+    },
+    "chk": "PASS",
+    "chk_why": "passes; warnings: Results date",
+    "rp": {
+     "setups": 32,
+     "target_pct": 0.21875,
+     "stop_pct": 0.46875,
+     "avg_r": 0.13612127215628828
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
      "Strong uptrend (ADX)"
     ]
    },
@@ -2353,11 +2521,46 @@
      "setups": 30,
      "target_pct": 0.2,
      "stop_pct": 0.5333333333333333,
-     "avg_r": 0.05289456677332879
+     "avg_r": 0.05289469287990419
     },
     "agree": 2,
     "against": 0,
     "scans": [
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "DIVISLAB",
+    "n": "Divi's Laboratories Ltd.",
+    "i": "Healthcare",
+    "t": "BUY",
+    "k": 1.0,
+    "c": 12920.0,
+    "d": 0.0019387359441644936,
+    "conf": 0.442,
+    "S": 0.353,
+    "why": "BUY: the weighted vote is +0.35 and strength 0.44 clears the 0.35 bar.",
+    "plan": {
+     "entry": 12920.0,
+     "stop": 12315.22,
+     "target": 14129.56,
+     "risk": 604.78,
+     "stop_pct": 0.0468,
+     "rr": 2.0,
+     "atr": 302.39
+    },
+    "chk": "PASS",
+    "chk_why": "all checks pass",
+    "rp": {
+     "setups": 39,
+     "target_pct": 0.28205128205128205,
+     "stop_pct": 0.3076923076923077,
+     "avg_r": 0.29197837385964065
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
+     "NR7 in an uptrend (tight day)",
      "Strong uptrend (ADX)"
     ]
    },
@@ -2370,7 +2573,7 @@
     "c": 3083.1,
     "d": 0.043738853577938386,
     "conf": 0.441,
-    "S": 0.321,
+    "S": 0.32,
     "why": "BUY: the weighted vote is +0.32 and strength 0.44 clears the 0.35 bar.",
     "plan": {
      "entry": 3083.1,
@@ -2387,7 +2590,7 @@
      "setups": 46,
      "target_pct": 0.30434782608695654,
      "stop_pct": 0.43478260869565216,
-     "avg_r": 0.2741932042712966
+     "avg_r": 0.27419324205103485
     },
     "agree": 3,
     "against": 0,
@@ -2405,7 +2608,7 @@
     "k": 1.0,
     "c": 1329.2,
     "d": -0.005387663207612081,
-    "conf": 0.428,
+    "conf": 0.429,
     "S": 0.354,
     "why": "BUY: the weighted vote is +0.35 and strength 0.43 clears the 0.35 bar.",
     "plan": {
@@ -2423,7 +2626,7 @@
      "setups": 29,
      "target_pct": 0.3103448275862069,
      "stop_pct": 0.3793103448275862,
-     "avg_r": 0.3904481296914377
+     "avg_r": 0.39044831166048405
     },
     "agree": 3,
     "against": 0,
@@ -2492,7 +2695,7 @@
      "setups": 42,
      "target_pct": 0.19047619047619047,
      "stop_pct": 0.4523809523809524,
-     "avg_r": 0.06588282531397434
+     "avg_r": 0.06588285691784043
     },
     "agree": 3,
     "against": 0,
@@ -2508,7 +2711,7 @@
     "k": 1.0,
     "c": 1224.9,
     "d": 0.013402890623500863,
-    "conf": 0.425,
+    "conf": 0.424,
     "S": 0.352,
     "why": "BUY: the weighted vote is +0.35 and strength 0.42 clears the 0.35 bar.",
     "plan": {
@@ -2526,7 +2729,75 @@
      "setups": 38,
      "target_pct": 0.21052631578947367,
      "stop_pct": 0.4473684210526316,
-     "avg_r": 0.021187063169345308
+     "avg_r": 0.021187062670269784
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "LTTS",
+    "n": "L&T Technology Services Ltd.",
+    "i": "Information Technology",
+    "t": "BUY",
+    "k": 1.0,
+    "c": 4476.1,
+    "d": 0.01882373495487677,
+    "conf": 0.42,
+    "S": 0.334,
+    "why": "BUY: the weighted vote is +0.33 and strength 0.42 clears the 0.35 bar.",
+    "plan": {
+     "entry": 4476.1,
+     "stop": 4229.28,
+     "target": 4969.73,
+     "risk": 246.82,
+     "stop_pct": 0.0551,
+     "rr": 2.0,
+     "atr": 123.41
+    },
+    "chk": "PASS",
+    "chk_why": "all checks pass",
+    "rp": {
+     "setups": 39,
+     "target_pct": 0.10256410256410256,
+     "stop_pct": 0.6153846153846154,
+     "avg_r": -0.28234376331480254
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "PVRINOX",
+    "n": "PVR INOX Ltd.",
+    "i": "Media Entertainment & Publication",
+    "t": "BUY",
+    "k": 1.0,
+    "c": 1672.8,
+    "d": -0.009943138613023761,
+    "conf": 0.42,
+    "S": 0.337,
+    "why": "BUY: the weighted vote is +0.34 and strength 0.42 clears the 0.35 bar.",
+    "plan": {
+     "entry": 1672.8,
+     "stop": 1565.29,
+     "target": 1887.82,
+     "risk": 107.51,
+     "stop_pct": 0.0643,
+     "rr": 2.0,
+     "atr": 53.76
+    },
+    "chk": "PASS",
+    "chk_why": "all checks pass",
+    "rp": {
+     "setups": 38,
+     "target_pct": 0.10526315789473684,
+     "stop_pct": 0.5526315789473685,
+     "avg_r": -0.24637724954330106
     },
     "agree": 3,
     "against": 0,
@@ -2560,7 +2831,7 @@
      "setups": 47,
      "target_pct": 0.19148936170212766,
      "stop_pct": 0.3829787234042553,
-     "avg_r": 0.1354742171381168
+     "avg_r": 0.13547431551219022
     },
     "agree": 3,
     "against": 0,
@@ -2594,7 +2865,7 @@
      "setups": 32,
      "target_pct": 0.40625,
      "stop_pct": 0.34375,
-     "avg_r": 0.4482828761541002
+     "avg_r": 0.44828297163860037
     },
     "agree": 3,
     "against": 0,
@@ -2610,7 +2881,7 @@
     "k": 1.0,
     "c": 2822.1,
     "d": 0.006096291499554374,
-    "conf": 0.414,
+    "conf": 0.413,
     "S": 0.317,
     "why": "BUY: the weighted vote is +0.32 and strength 0.41 clears the 0.35 bar.",
     "plan": {
@@ -2663,7 +2934,7 @@
      "setups": 50,
      "target_pct": 0.24,
      "stop_pct": 0.42,
-     "avg_r": 0.2413625014345871
+     "avg_r": 0.2413625236564698
     },
     "agree": 3,
     "against": 0,
@@ -2697,7 +2968,41 @@
      "setups": 34,
      "target_pct": 0.20588235294117646,
      "stop_pct": 0.5,
-     "avg_r": -0.0694514384391488
+     "avg_r": -0.06945186025800834
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "ANURAS",
+    "n": "Anupam Rasayan India Ltd.",
+    "i": "Chemicals",
+    "t": "BUY",
+    "k": 1.0,
+    "c": 1425.8,
+    "d": 0.002179024223411652,
+    "conf": 0.409,
+    "S": 0.332,
+    "why": "BUY: the weighted vote is +0.33 and strength 0.41 clears the 0.35 bar.",
+    "plan": {
+     "entry": 1425.8,
+     "stop": 1368.06,
+     "target": 1541.28,
+     "risk": 57.74,
+     "stop_pct": 0.0405,
+     "rr": 2.0,
+     "atr": 28.87
+    },
+    "chk": "PASS",
+    "chk_why": "passes; warnings: Results date",
+    "rp": {
+     "setups": 36,
+     "target_pct": 0.2222222222222222,
+     "stop_pct": 0.4444444444444444,
+     "avg_r": 0.1927338802267142
     },
     "agree": 3,
     "against": 0,
@@ -2731,7 +3036,7 @@
      "setups": 47,
      "target_pct": 0.2127659574468085,
      "stop_pct": 0.425531914893617,
-     "avg_r": 0.15807599422444368
+     "avg_r": 0.15807595367852434
     },
     "agree": 3,
     "against": 0,
@@ -2765,7 +3070,7 @@
      "setups": 40,
      "target_pct": 0.125,
      "stop_pct": 0.35,
-     "avg_r": 0.14298185190896598
+     "avg_r": 0.14298184749337026
     },
     "agree": 3,
     "against": 0,
@@ -2799,11 +3104,80 @@
      "setups": 43,
      "target_pct": 0.23255813953488372,
      "stop_pct": 0.4186046511627907,
-     "avg_r": 0.2902695075687796
+     "avg_r": 0.29026945250142017
     },
     "agree": 3,
     "against": 0,
     "scans": [
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "FLUOROCHEM",
+    "n": "Gujarat Fluorochemicals Ltd.",
+    "i": "Chemicals",
+    "t": "BUY",
+    "k": 1.0,
+    "c": 5565.2,
+    "d": -0.0038840336162362377,
+    "conf": 0.401,
+    "S": 0.298,
+    "why": "BUY: the weighted vote is +0.30 and strength 0.40 clears the 0.35 bar.",
+    "plan": {
+     "entry": 5565.2,
+     "stop": 5191.02,
+     "target": 6313.55,
+     "risk": 374.18,
+     "stop_pct": 0.0672,
+     "rr": 2.0,
+     "atr": 187.09
+    },
+    "chk": "PASS",
+    "chk_why": "all checks pass",
+    "rp": {
+     "setups": 42,
+     "target_pct": 0.16666666666666666,
+     "stop_pct": 0.5476190476190477,
+     "avg_r": -0.13665450828489634
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "GROWW",
+    "n": "Billionbrains Garage Ventures Ltd.",
+    "i": "Financial Services",
+    "t": "BUY",
+    "k": 1.0,
+    "c": 234.18,
+    "d": 0.0011970875870170872,
+    "conf": 0.4,
+    "S": 0.327,
+    "why": "BUY: the weighted vote is +0.33 and strength 0.40 clears the 0.35 bar.",
+    "plan": {
+     "entry": 234.18,
+     "stop": 219.47,
+     "target": 263.61,
+     "risk": 14.71,
+     "stop_pct": 0.0628,
+     "rr": 2.0,
+     "atr": 7.36
+    },
+    "chk": "PASS",
+    "chk_why": "passes; warnings: Results date",
+    "rp": {
+     "setups": 1,
+     "target_pct": 0.0,
+     "stop_pct": 0.0,
+     "avg_r": 1.1932503684658922
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
+     "NR7 in an uptrend (tight day)",
      "Strong uptrend (ADX)"
     ]
    },
@@ -2815,7 +3189,7 @@
     "k": 1.0,
     "c": 1667.5,
     "d": -0.006494294718488058,
-    "conf": 0.4,
+    "conf": 0.399,
     "S": 0.32,
     "why": "BUY: the weighted vote is +0.32 and strength 0.40 clears the 0.35 bar.",
     "plan": {
@@ -2833,7 +3207,41 @@
      "setups": 42,
      "target_pct": 0.16666666666666666,
      "stop_pct": 0.3333333333333333,
-     "avg_r": 0.22468427828675222
+     "avg_r": 0.22468439164797807
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "MARICO",
+    "n": "Marico Ltd.",
+    "i": "Fast Moving Consumer Goods",
+    "t": "BUY",
+    "k": 1.0,
+    "c": 955.0,
+    "d": 0.015957446808510634,
+    "conf": 0.396,
+    "S": 0.301,
+    "why": "BUY: the weighted vote is +0.30 and strength 0.40 clears the 0.35 bar.",
+    "plan": {
+     "entry": 955.0,
+     "stop": 917.63,
+     "target": 1029.75,
+     "risk": 37.37,
+     "stop_pct": 0.0391,
+     "rr": 2.0,
+     "atr": 18.69
+    },
+    "chk": "PASS",
+    "chk_why": "all checks pass",
+    "rp": {
+     "setups": 36,
+     "target_pct": 0.05555555555555555,
+     "stop_pct": 0.4166666666666667,
+     "avg_r": -0.18096573171651795
     },
     "agree": 3,
     "against": 0,
@@ -2849,7 +3257,7 @@
     "k": 1.0,
     "c": 571.25,
     "d": -0.007471093535172613,
-    "conf": 0.395,
+    "conf": 0.394,
     "S": 0.309,
     "why": "BUY: the weighted vote is +0.31 and strength 0.39 clears the 0.35 bar.",
     "plan": {
@@ -2867,7 +3275,7 @@
      "setups": 30,
      "target_pct": 0.23333333333333334,
      "stop_pct": 0.3333333333333333,
-     "avg_r": 0.324281040973937
+     "avg_r": 0.32428107890816893
     },
     "agree": 3,
     "against": 0,
@@ -2875,6 +3283,73 @@
      "NR7 in an uptrend (tight day)",
      "Strong uptrend (ADX)"
     ]
+   },
+   {
+    "s": "SYNGENE",
+    "n": "Syngene International Ltd.",
+    "i": "Healthcare",
+    "t": "BUY",
+    "k": 1.0,
+    "c": 453.6,
+    "d": -0.005699267939378472,
+    "conf": 0.387,
+    "S": 0.301,
+    "why": "BUY: the weighted vote is +0.30 and strength 0.39 clears the 0.35 bar.",
+    "plan": {
+     "entry": 453.6,
+     "stop": 426.13,
+     "target": 508.54,
+     "risk": 27.47,
+     "stop_pct": 0.0606,
+     "rr": 2.0,
+     "atr": 13.73
+    },
+    "chk": "PASS",
+    "chk_why": "all checks pass",
+    "rp": {
+     "setups": 26,
+     "target_pct": 0.11538461538461539,
+     "stop_pct": 0.5,
+     "avg_r": -0.10086104371617545
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
+     "NR7 in an uptrend (tight day)",
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "DRREDDY",
+    "n": "Dr. Reddy's Laboratories Ltd.",
+    "i": "Healthcare",
+    "t": "BUY",
+    "k": 1.0,
+    "c": 1383.4,
+    "d": 0.007868314891608996,
+    "conf": 0.383,
+    "S": 0.263,
+    "why": "BUY: the weighted vote is +0.26 and strength 0.38 clears the 0.35 bar.",
+    "plan": {
+     "entry": 1383.4,
+     "stop": 1321.58,
+     "target": 1507.03,
+     "risk": 61.82,
+     "stop_pct": 0.0447,
+     "rr": 2.0,
+     "atr": 30.91
+    },
+    "chk": "PASS",
+    "chk_why": "all checks pass",
+    "rp": {
+     "setups": 41,
+     "target_pct": 0.17073170731707318,
+     "stop_pct": 0.4878048780487805,
+     "avg_r": 0.04358983301347896
+    },
+    "agree": 2,
+    "against": 0,
+    "scans": []
    },
    {
     "s": "AUROPHARMA",
@@ -2902,7 +3377,7 @@
      "setups": 34,
      "target_pct": 0.2647058823529412,
      "stop_pct": 0.20588235294117646,
-     "avg_r": 0.6455102966184182
+     "avg_r": 0.6455102922785515
     },
     "agree": 3,
     "against": 0,
@@ -2938,48 +3413,12 @@
      "setups": 31,
      "target_pct": 0.12903225806451613,
      "stop_pct": 0.45161290322580644,
-     "avg_r": -0.08654952023641885
+     "avg_r": -0.08654925949774914
     },
     "agree": 3,
     "against": 0,
     "scans": [
      "NR7 in an uptrend (tight day)",
-     "Strong uptrend (ADX)"
-    ]
-   },
-   {
-    "s": "PPLPHARMA",
-    "n": "Piramal Pharma Ltd.",
-    "i": "Healthcare",
-    "t": "BUY",
-    "k": 1.0,
-    "c": 272.76,
-    "d": 0.027344669550376732,
-    "conf": 0.38,
-    "S": 0.248,
-    "why": "BUY: the weighted vote is +0.25 and strength 0.38 clears the 0.35 bar.",
-    "plan": {
-     "entry": 272.76,
-     "stop": 255.33,
-     "target": 307.61,
-     "risk": 17.43,
-     "stop_pct": 0.0639,
-     "rr": 2.0,
-     "atr": 8.71
-    },
-    "chk": "PASS",
-    "chk_why": "all checks pass",
-    "rp": {
-     "setups": 27,
-     "target_pct": 0.2962962962962963,
-     "stop_pct": 0.4074074074074074,
-     "avg_r": 0.35459939717678174
-    },
-    "agree": 3,
-    "against": 0,
-    "scans": [
-     "20-day high breakout with volume",
-     "52-week high breakout",
      "Strong uptrend (ADX)"
     ]
    },
@@ -3009,11 +3448,47 @@
      "setups": 39,
      "target_pct": 0.20512820512820512,
      "stop_pct": 0.41025641025641024,
-     "avg_r": 0.11416503429358578
+     "avg_r": 0.11416503381431878
     },
     "agree": 3,
     "against": 0,
     "scans": [
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "PPLPHARMA",
+    "n": "Piramal Pharma Ltd.",
+    "i": "Healthcare",
+    "t": "BUY",
+    "k": 1.0,
+    "c": 272.76,
+    "d": 0.027344669550376732,
+    "conf": 0.379,
+    "S": 0.248,
+    "why": "BUY: the weighted vote is +0.25 and strength 0.38 clears the 0.35 bar.",
+    "plan": {
+     "entry": 272.76,
+     "stop": 255.33,
+     "target": 307.61,
+     "risk": 17.43,
+     "stop_pct": 0.0639,
+     "rr": 2.0,
+     "atr": 8.71
+    },
+    "chk": "PASS",
+    "chk_why": "all checks pass",
+    "rp": {
+     "setups": 27,
+     "target_pct": 0.2962962962962963,
+     "stop_pct": 0.4074074074074074,
+     "avg_r": 0.35459951375171433
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
+     "20-day high breakout with volume",
+     "52-week high breakout",
      "Strong uptrend (ADX)"
     ]
    },
@@ -3025,7 +3500,7 @@
     "k": 1.0,
     "c": 958.35,
     "d": 0.009852450564739268,
-    "conf": 0.379,
+    "conf": 0.378,
     "S": 0.279,
     "why": "BUY: the weighted vote is +0.28 and strength 0.38 clears the 0.35 bar.",
     "plan": {
@@ -3043,7 +3518,7 @@
      "setups": 46,
      "target_pct": 0.2391304347826087,
      "stop_pct": 0.5,
-     "avg_r": 0.15064075110853417
+     "avg_r": 0.15064086822264963
     },
     "agree": 3,
     "against": 0,
@@ -3060,7 +3535,7 @@
     "c": 205.6,
     "d": 0.01500794125968774,
     "conf": 0.378,
-    "S": 0.259,
+    "S": 0.26,
     "why": "BUY: the weighted vote is +0.26 and strength 0.38 clears the 0.35 bar.",
     "plan": {
      "entry": 205.6,
@@ -3077,7 +3552,7 @@
      "setups": 45,
      "target_pct": 0.4,
      "stop_pct": 0.4444444444444444,
-     "avg_r": 0.4263349729374567
+     "avg_r": 0.4263350708239496
     },
     "agree": 2,
     "against": 0,
@@ -3086,34 +3561,34 @@
     ]
    },
    {
-    "s": "SANSERA",
-    "n": "Sansera Engineering Ltd.",
-    "i": "Automobile and Auto Components",
+    "s": "LEMONTREE",
+    "n": "Lemon Tree Hotels Ltd.",
+    "i": "Consumer Services",
     "t": "BUY",
     "k": 1.0,
-    "c": 5413.1,
-    "d": 0.015171955174314133,
-    "conf": 0.374,
-    "S": 0.272,
+    "c": 123.29,
+    "d": -0.006126578940214733,
+    "conf": 0.373,
+    "S": 0.266,
     "why": "BUY: the weighted vote is +0.27 and strength 0.37 clears the 0.35 bar.",
     "plan": {
-     "entry": 5413.1,
-     "stop": 5040.19,
-     "target": 6158.92,
-     "risk": 372.91,
-     "stop_pct": 0.0689,
+     "entry": 123.29,
+     "stop": 117.26,
+     "target": 135.34,
+     "risk": 6.03,
+     "stop_pct": 0.0489,
      "rr": 2.0,
-     "atr": 186.46
+     "atr": 3.01
     },
     "chk": "PASS",
-    "chk_why": "passes; warnings: Results date",
+    "chk_why": "all checks pass",
     "rp": {
-     "setups": 52,
-     "target_pct": 0.2692307692307692,
-     "stop_pct": 0.4230769230769231,
-     "avg_r": 0.18395331281596602
+     "setups": 34,
+     "target_pct": 0.23529411764705882,
+     "stop_pct": 0.4411764705882353,
+     "avg_r": 0.16793585437503972
     },
-    "agree": 3,
+    "agree": 2,
     "against": 0,
     "scans": [
      "Strong uptrend (ADX)"
@@ -3145,12 +3620,80 @@
      "setups": 44,
      "target_pct": 0.29545454545454547,
      "stop_pct": 0.4090909090909091,
-     "avg_r": 0.3630984296406225
+     "avg_r": 0.36309832175534423
     },
     "agree": 3,
     "against": 0,
     "scans": [
      "NR7 in an uptrend (tight day)",
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "SANSERA",
+    "n": "Sansera Engineering Ltd.",
+    "i": "Automobile and Auto Components",
+    "t": "BUY",
+    "k": 1.0,
+    "c": 5413.1,
+    "d": 0.015171955174314133,
+    "conf": 0.373,
+    "S": 0.272,
+    "why": "BUY: the weighted vote is +0.27 and strength 0.37 clears the 0.35 bar.",
+    "plan": {
+     "entry": 5413.1,
+     "stop": 5040.19,
+     "target": 6158.92,
+     "risk": 372.91,
+     "stop_pct": 0.0689,
+     "rr": 2.0,
+     "atr": 186.46
+    },
+    "chk": "PASS",
+    "chk_why": "passes; warnings: Results date",
+    "rp": {
+     "setups": 52,
+     "target_pct": 0.2692307692307692,
+     "stop_pct": 0.4230769230769231,
+     "avg_r": 0.1839533361921958
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "INOXINDIA",
+    "n": "INOX India Ltd.",
+    "i": "Capital Goods",
+    "t": "BUY",
+    "k": 1.0,
+    "c": 2391.3,
+    "d": 0.004579124068036844,
+    "conf": 0.372,
+    "S": 0.242,
+    "why": "BUY: the weighted vote is +0.24 and strength 0.37 clears the 0.35 bar.",
+    "plan": {
+     "entry": 2391.3,
+     "stop": 2211.57,
+     "target": 2750.76,
+     "risk": 179.73,
+     "stop_pct": 0.0752,
+     "rr": 2.0,
+     "atr": 89.86
+    },
+    "chk": "PASS",
+    "chk_why": "passes; warnings: Results date",
+    "rp": {
+     "setups": 18,
+     "target_pct": 0.2222222222222222,
+     "stop_pct": 0.4444444444444444,
+     "avg_r": 0.13460930508721355
+    },
+    "agree": 2,
+    "against": 0,
+    "scans": [
      "Strong uptrend (ADX)"
     ]
    },
@@ -3162,7 +3705,7 @@
     "k": 1.0,
     "c": 2061.0,
     "d": 0.015270935960591148,
-    "conf": 0.37,
+    "conf": 0.369,
     "S": 0.286,
     "why": "BUY: the weighted vote is +0.29 and strength 0.37 clears the 0.35 bar.",
     "plan": {
@@ -3196,7 +3739,7 @@
     "k": 1.0,
     "c": 797.55,
     "d": 0.021714082420138725,
-    "conf": 0.362,
+    "conf": 0.363,
     "S": 0.188,
     "why": "BUY: the weighted vote is +0.19 and strength 0.36 clears the 0.35 bar.",
     "plan": {
@@ -3214,7 +3757,7 @@
      "setups": 36,
      "target_pct": 0.1111111111111111,
      "stop_pct": 0.4722222222222222,
-     "avg_r": -0.029438463275932057
+     "avg_r": -0.029438326185451606
     },
     "agree": 3,
     "against": 0,
@@ -3230,8 +3773,8 @@
     "k": 1.0,
     "c": 1036.7,
     "d": 0.01279794441030413,
-    "conf": 0.353,
-    "S": 0.276,
+    "conf": 0.354,
+    "S": 0.277,
     "why": "BUY: the weighted vote is +0.28 and strength 0.35 clears the 0.35 bar.",
     "plan": {
      "entry": 1036.7,
@@ -3264,7 +3807,7 @@
     "k": 1.0,
     "c": 545.75,
     "d": 0.004786846118146171,
-    "conf": 0.441,
+    "conf": 0.44,
     "S": 0.287,
     "why": "BUY: the weighted vote is +0.29 and strength 0.44 clears the 0.35 bar.",
     "plan": {
@@ -3282,7 +3825,7 @@
      "setups": 36,
      "target_pct": 0.25,
      "stop_pct": 0.3611111111111111,
-     "avg_r": 0.22902379974492096
+     "avg_r": 0.22902379974492065
     },
     "agree": 3,
     "against": 0,
@@ -3298,7 +3841,7 @@
     "k": 1.0,
     "c": 798.4,
     "d": -0.02180836501685046,
-    "conf": 0.422,
+    "conf": 0.421,
     "S": 0.364,
     "why": "BUY: the weighted vote is +0.36 and strength 0.42 clears the 0.35 bar.",
     "plan": {
@@ -3316,7 +3859,7 @@
      "setups": 23,
      "target_pct": 0.2608695652173913,
      "stop_pct": 0.4782608695652174,
-     "avg_r": 0.07340856491900778
+     "avg_r": 0.07340856488780685
     },
     "agree": 3,
     "against": 0,
@@ -3332,7 +3875,7 @@
     "k": 1.0,
     "c": 26.2,
     "d": -0.007575714336391148,
-    "conf": 0.401,
+    "conf": 0.402,
     "S": 0.287,
     "why": "BUY: the weighted vote is +0.29 and strength 0.40 clears the 0.35 bar.",
     "plan": {
@@ -3350,7 +3893,7 @@
      "setups": 17,
      "target_pct": 0.17647058823529413,
      "stop_pct": 0.35294117647058826,
-     "avg_r": 0.04921404828077392
+     "avg_r": 0.049214112836272986
     },
     "agree": 3,
     "against": 0,
@@ -3397,10 +3940,10 @@
     "n": "Laurus Labs Ltd.",
     "i": "Healthcare",
     "t": "NEAR",
-    "k": 0.997,
+    "k": 0.994,
     "c": 2826.5,
     "d": 0.01855855855855859,
-    "conf": 0.349,
+    "conf": 0.348,
     "S": 0.226,
     "why": "HOLD: the vote leans up (+0.23) but it is held back by: strength 0.35 below 0.35.",
     "plan": {
@@ -3418,7 +3961,7 @@
      "setups": 47,
      "target_pct": 0.2553191489361702,
      "stop_pct": 0.44680851063829785,
-     "avg_r": 0.2532023054927583
+     "avg_r": 0.25320236378300026
     },
     "agree": 3,
     "against": 0,
@@ -3432,10 +3975,10 @@
     "n": "Trent Ltd.",
     "i": "Consumer Services",
     "t": "NEAR",
-    "k": 0.989,
+    "k": 0.991,
     "c": 3204.2,
     "d": 0.012705420724359984,
-    "conf": 0.346,
+    "conf": 0.347,
     "S": 0.245,
     "why": "HOLD: the vote leans up (+0.24) but it is held back by: strength 0.35 below 0.35.",
     "plan": {
@@ -3453,23 +3996,57 @@
      "setups": 49,
      "target_pct": 0.20408163265306123,
      "stop_pct": 0.4489795918367347,
-     "avg_r": 0.21011282221039454
+     "avg_r": 0.210112701839517
     },
     "agree": 2,
     "against": 0,
     "scans": []
    },
    {
+    "s": "APOLLOTYRE",
+    "n": "Apollo Tyres Ltd.",
+    "i": "Automobile and Auto Components",
+    "t": "NEAR",
+    "k": 0.986,
+    "c": 455.35,
+    "d": -0.01545944626266893,
+    "conf": 0.345,
+    "S": 0.238,
+    "why": "HOLD: the vote leans up (+0.24) but it is held back by: strength 0.34 below 0.35.",
+    "plan": {
+     "entry": 455.35,
+     "stop": 430.79,
+     "target": 504.47,
+     "risk": 24.56,
+     "stop_pct": 0.0539,
+     "rr": 2.0,
+     "atr": 12.28
+    },
+    "chk": "PASS",
+    "chk_why": "all checks pass",
+    "rp": {
+     "setups": 43,
+     "target_pct": 0.18604651162790697,
+     "stop_pct": 0.4883720930232558,
+     "avg_r": 0.020239397390068928
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
     "s": "ASTERDM",
     "n": "Aster DM Quality Care Ltd.",
     "i": "Healthcare",
     "t": "NEAR",
-    "k": 0.983,
+    "k": 0.986,
     "c": 856.1,
     "d": 0.03675443607137452,
-    "conf": 0.344,
+    "conf": 0.345,
     "S": 0.195,
-    "why": "HOLD: the vote leans up (+0.20) but it is held back by: strength 0.34 below 0.35.",
+    "why": "HOLD: the vote leans up (+0.20) but it is held back by: strength 0.35 below 0.35.",
     "plan": {
      "entry": 856.1,
      "stop": 803.08,
@@ -3485,7 +4062,7 @@
      "setups": 49,
      "target_pct": 0.22448979591836735,
      "stop_pct": 0.30612244897959184,
-     "avg_r": 0.2778316405740878
+     "avg_r": 0.27783172704585773
     },
     "agree": 3,
     "against": 0,
@@ -3520,7 +4097,7 @@
      "setups": 52,
      "target_pct": 0.17307692307692307,
      "stop_pct": 0.4807692307692308,
-     "avg_r": 0.0246693742917217
+     "avg_r": 0.024669481696660608
     },
     "agree": 3,
     "against": 0,
@@ -3531,14 +4108,48 @@
     ]
    },
    {
+    "s": "GLAND",
+    "n": "Gland Pharma Ltd.",
+    "i": "Healthcare",
+    "t": "NEAR",
+    "k": 0.977,
+    "c": 3355.4,
+    "d": 0.004430283258952006,
+    "conf": 0.342,
+    "S": 0.236,
+    "why": "HOLD: the vote leans up (+0.24) but it is held back by: strength 0.34 below 0.35.",
+    "plan": {
+     "entry": 3355.4,
+     "stop": 3159.77,
+     "target": 3746.66,
+     "risk": 195.63,
+     "stop_pct": 0.0583,
+     "rr": 2.0,
+     "atr": 97.81
+    },
+    "chk": "PASS",
+    "chk_why": "all checks pass",
+    "rp": {
+     "setups": 33,
+     "target_pct": 0.30303030303030304,
+     "stop_pct": 0.3939393939393939,
+     "avg_r": 0.30479061058158213
+    },
+    "agree": 2,
+    "against": 0,
+    "scans": [
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
     "s": "NH",
     "n": "Narayana Hrudayalaya Ltd.",
     "i": "Healthcare",
     "t": "NEAR",
-    "k": 0.969,
+    "k": 0.971,
     "c": 2066.8,
     "d": -0.009441625292056055,
-    "conf": 0.339,
+    "conf": 0.34,
     "S": 0.274,
     "why": "HOLD: the vote leans up (+0.27) but it is held back by: strength 0.34 below 0.35.",
     "plan": {
@@ -3556,12 +4167,150 @@
      "setups": 43,
      "target_pct": 0.23255813953488372,
      "stop_pct": 0.4186046511627907,
-     "avg_r": 0.13157091033966467
+     "avg_r": 0.1315709387639594
     },
     "agree": 3,
     "against": 0,
     "scans": [
      "Golden cross (50 / 200 day)",
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "DOMS",
+    "n": "DOMS Industries Ltd.",
+    "i": "Fast Moving Consumer Goods",
+    "t": "NEAR",
+    "k": 0.963,
+    "c": 2365.4,
+    "d": -0.008966040743497605,
+    "conf": 0.337,
+    "S": 0.234,
+    "why": "HOLD: the vote leans up (+0.23) but it is held back by: strength 0.34 below 0.35.",
+    "plan": {
+     "entry": 2365.4,
+     "stop": 2206.64,
+     "target": 2682.93,
+     "risk": 158.76,
+     "stop_pct": 0.0671,
+     "rr": 2.0,
+     "atr": 79.38
+    },
+    "chk": "PASS",
+    "chk_why": "passes; warnings: Results date",
+    "rp": {
+     "setups": 15,
+     "target_pct": 0.26666666666666666,
+     "stop_pct": 0.26666666666666666,
+     "avg_r": 0.3298533655695207
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
+     "NR7 in an uptrend (tight day)",
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "360ONE",
+    "n": "360 ONE WAM Ltd.",
+    "i": "Financial Services",
+    "t": "NEAR",
+    "k": 0.96,
+    "c": 1268.0,
+    "d": -0.01322957198443575,
+    "conf": 0.336,
+    "S": 0.232,
+    "why": "HOLD: the vote leans up (+0.23) but it is held back by: strength 0.34 below 0.35.",
+    "plan": {
+     "entry": 1268.0,
+     "stop": 1200.26,
+     "target": 1403.48,
+     "risk": 67.74,
+     "stop_pct": 0.0534,
+     "rr": 2.0,
+     "atr": 33.87
+    },
+    "chk": "PASS",
+    "chk_why": "all checks pass",
+    "rp": {
+     "setups": 51,
+     "target_pct": 0.17647058823529413,
+     "stop_pct": 0.45098039215686275,
+     "avg_r": 0.03267806845564514
+    },
+    "agree": 3,
+    "against": 1,
+    "scans": [
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "RUBICON",
+    "n": "Rubicon Research Ltd.",
+    "i": "Healthcare",
+    "t": "NEAR",
+    "k": 0.954,
+    "c": 2051.2,
+    "d": 0.026010404796938502,
+    "conf": 0.334,
+    "S": 0.214,
+    "why": "HOLD: the vote leans up (+0.21) but it is held back by: strength 0.33 below 0.35.",
+    "plan": {
+     "entry": 2051.2,
+     "stop": 1910.45,
+     "target": 2332.7,
+     "risk": 140.75,
+     "stop_pct": 0.0686,
+     "rr": 2.0,
+     "atr": 70.37
+    },
+    "chk": "PASS",
+    "chk_why": "passes; warnings: Results date",
+    "rp": {
+     "setups": 8,
+     "target_pct": 0.25,
+     "stop_pct": 0.125,
+     "avg_r": 0.9160197594842486
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
+     "52-week high breakout",
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "CENTRALBK",
+    "n": "Central Bank of India",
+    "i": "Financial Services",
+    "t": "NEAR",
+    "k": 0.951,
+    "c": 33.99,
+    "d": -0.006721202046514829,
+    "conf": 0.333,
+    "S": 0.291,
+    "why": "HOLD: the vote leans up (+0.29) but it is held back by: strength 0.33 below 0.35.",
+    "plan": {
+     "entry": 33.99,
+     "stop": 31.6,
+     "target": 38.77,
+     "risk": 2.39,
+     "stop_pct": 0.0703,
+     "rr": 2.0,
+     "atr": 1.19
+    },
+    "chk": "PASS",
+    "chk_why": "passes; warnings: Results date",
+    "rp": {
+     "setups": 22,
+     "target_pct": 0.4090909090909091,
+     "stop_pct": 0.3181818181818182,
+     "avg_r": 0.5418469492609435
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
      "Strong uptrend (ADX)"
     ]
    },
@@ -3591,7 +4340,7 @@
      "setups": 49,
      "target_pct": 0.24489795918367346,
      "stop_pct": 0.40816326530612246,
-     "avg_r": 0.2871049787323787
+     "avg_r": 0.2871051908837562
     },
     "agree": 3,
     "against": 0,
@@ -3600,36 +4349,38 @@
     ]
    },
    {
-    "s": "CENTRALBK",
-    "n": "Central Bank of India",
-    "i": "Financial Services",
+    "s": "PRIVISCL",
+    "n": "Privi Speciality Chemicals Ltd.",
+    "i": "Chemicals",
     "t": "NEAR",
-    "k": 0.949,
-    "c": 33.99,
-    "d": -0.006721202046514829,
-    "conf": 0.332,
-    "S": 0.291,
-    "why": "HOLD: the vote leans up (+0.29) but it is held back by: strength 0.33 below 0.35.",
+    "k": 0.929,
+    "c": 3957.0,
+    "d": 0.009850984743329017,
+    "conf": 0.325,
+    "S": 0.237,
+    "why": "HOLD: the vote leans up (+0.24) but it is held back by: strength 0.33 below 0.35.",
     "plan": {
-     "entry": 33.99,
-     "stop": 31.6,
-     "target": 38.77,
-     "risk": 2.39,
-     "stop_pct": 0.0703,
+     "entry": 3957.0,
+     "stop": 3759.72,
+     "target": 4351.56,
+     "risk": 197.28,
+     "stop_pct": 0.0499,
      "rr": 2.0,
-     "atr": 1.19
+     "atr": 98.64
     },
     "chk": "PASS",
     "chk_why": "passes; warnings: Results date",
     "rp": {
-     "setups": 22,
-     "target_pct": 0.4090909090909091,
-     "stop_pct": 0.3181818181818182,
-     "avg_r": 0.5418471206564172
+     "setups": 44,
+     "target_pct": 0.1590909090909091,
+     "stop_pct": 0.5,
+     "avg_r": -0.08069244668634286
     },
     "agree": 3,
     "against": 0,
     "scans": [
+     "20-day high breakout with volume",
+     "52-week high breakout",
      "Strong uptrend (ADX)"
     ]
    },
@@ -3638,12 +4389,12 @@
     "n": "HCL Technologies Ltd.",
     "i": "Information Technology",
     "t": "NEAR",
-    "k": 0.929,
+    "k": 0.926,
     "c": 1528.8,
     "d": 0.005128237230851429,
-    "conf": 0.325,
+    "conf": 0.324,
     "S": 0.238,
-    "why": "HOLD: the vote leans up (+0.24) but it is held back by: strength 0.33 below 0.35.",
+    "why": "HOLD: the vote leans up (+0.24) but it is held back by: strength 0.32 below 0.35.",
     "plan": {
      "entry": 1528.8,
      "stop": 1434.97,
@@ -3659,7 +4410,7 @@
      "setups": 46,
      "target_pct": 0.1956521739130435,
      "stop_pct": 0.41304347826086957,
-     "avg_r": 0.13343426551770282
+     "avg_r": 0.133434141585487
     },
     "agree": 3,
     "against": 0,
@@ -3672,11 +4423,11 @@
     "n": "State Bank of India",
     "i": "Financial Services",
     "t": "NEAR",
-    "k": 0.914,
+    "k": 0.917,
     "c": 1119.4,
     "d": -0.006831648778868993,
-    "conf": 0.32,
-    "S": 0.281,
+    "conf": 0.321,
+    "S": 0.282,
     "why": "HOLD: the vote leans up (+0.28) but it is held back by: strength 0.32 below 0.35.",
     "plan": {
      "entry": 1119.4,
@@ -3693,7 +4444,7 @@
      "setups": 51,
      "target_pct": 0.27450980392156865,
      "stop_pct": 0.43137254901960786,
-     "avg_r": 0.3156898241004865
+     "avg_r": 0.3156897541573349
     },
     "agree": 3,
     "against": 0,
@@ -3712,7 +4463,7 @@
     "d": -0.021555302355791728,
     "conf": 0.315,
     "S": 0.252,
-    "why": "HOLD: the vote leans up (+0.25) but it is held back by: strength 0.32 below 0.35.",
+    "why": "HOLD: the vote leans up (+0.25) but it is held back by: strength 0.31 below 0.35.",
     "plan": {
      "entry": 4189.7,
      "stop": 3923.43,
@@ -3728,7 +4479,7 @@
      "setups": 33,
      "target_pct": 0.30303030303030304,
      "stop_pct": 0.3333333333333333,
-     "avg_r": 0.32807014901384157
+     "avg_r": 0.32807018578484176
     },
     "agree": 3,
     "against": 0,
@@ -3741,10 +4492,10 @@
     "n": "ITC Ltd.",
     "i": "Fast Moving Consumer Goods",
     "t": "NEAR",
-    "k": 0.889,
+    "k": 0.891,
     "c": 299.1,
     "d": -0.004990019858760242,
-    "conf": 0.311,
+    "conf": 0.312,
     "S": 0.227,
     "why": "HOLD: the vote leans up (+0.23) but it is held back by: strength 0.31 below 0.35.",
     "plan": {
@@ -3762,7 +4513,7 @@
      "setups": 36,
      "target_pct": 0.25,
      "stop_pct": 0.3611111111111111,
-     "avg_r": 0.37334450869682567
+     "avg_r": 0.37334472417622366
     },
     "agree": 2,
     "against": 0,
@@ -3771,48 +4522,14 @@
     ]
    },
    {
-    "s": "COFORGE",
-    "n": "Coforge Ltd.",
-    "i": "Information Technology",
-    "t": "NEAR",
-    "k": 0.883,
-    "c": 2286.5,
-    "d": 0.0,
-    "conf": 0.309,
-    "S": 0.164,
-    "why": "HOLD: the vote leans up (+0.16) but it is held back by: strength 0.31 below 0.35.",
-    "plan": {
-     "entry": 2286.5,
-     "stop": 2146.86,
-     "target": 2565.77,
-     "risk": 139.64,
-     "stop_pct": 0.0611,
-     "rr": 2.0,
-     "atr": 69.82
-    },
-    "chk": "PASS",
-    "chk_why": "all checks pass",
-    "rp": {
-     "setups": 43,
-     "target_pct": 0.18604651162790697,
-     "stop_pct": 0.5116279069767442,
-     "avg_r": 0.049361013366008864
-    },
-    "agree": 2,
-    "against": 0,
-    "scans": [
-     "NR7 in an uptrend (tight day)"
-    ]
-   },
-   {
     "s": "HAL",
     "n": "Hindustan Aeronautics Ltd.",
     "i": "Capital Goods",
     "t": "NEAR",
-    "k": 0.883,
+    "k": 0.886,
     "c": 5509.5,
     "d": 0.0034605227210635636,
-    "conf": 0.309,
+    "conf": 0.31,
     "S": 0.224,
     "why": "HOLD: the vote leans up (+0.22) but it is held back by: strength 0.31 below 0.35.",
     "plan": {
@@ -3830,12 +4547,46 @@
      "setups": 65,
      "target_pct": 0.26153846153846155,
      "stop_pct": 0.4,
-     "avg_r": 0.2509242751577904
+     "avg_r": 0.250924304481175
     },
     "agree": 3,
     "against": 0,
     "scans": [
      "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "COFORGE",
+    "n": "Coforge Ltd.",
+    "i": "Information Technology",
+    "t": "NEAR",
+    "k": 0.88,
+    "c": 2286.5,
+    "d": 0.0,
+    "conf": 0.308,
+    "S": 0.164,
+    "why": "HOLD: the vote leans up (+0.16) but it is held back by: strength 0.31 below 0.35.",
+    "plan": {
+     "entry": 2286.5,
+     "stop": 2146.86,
+     "target": 2565.77,
+     "risk": 139.64,
+     "stop_pct": 0.0611,
+     "rr": 2.0,
+     "atr": 69.82
+    },
+    "chk": "PASS",
+    "chk_why": "all checks pass",
+    "rp": {
+     "setups": 43,
+     "target_pct": 0.18604651162790697,
+     "stop_pct": 0.5116279069767442,
+     "avg_r": 0.049361025045139575
+    },
+    "agree": 2,
+    "against": 0,
+    "scans": [
+     "NR7 in an uptrend (tight day)"
     ]
    },
    {
@@ -3861,10 +4612,10 @@
     "chk": "PASS",
     "chk_why": "all checks pass",
     "rp": {
-     "setups": 33,
-     "target_pct": 0.18181818181818182,
-     "stop_pct": 0.5151515151515151,
-     "avg_r": -0.0861199524336629
+     "setups": 32,
+     "target_pct": 0.1875,
+     "stop_pct": 0.5,
+     "avg_r": -0.0637062455631099
     },
     "agree": 3,
     "against": 0,
@@ -3898,7 +4649,7 @@
      "setups": 33,
      "target_pct": 0.18181818181818182,
      "stop_pct": 0.3333333333333333,
-     "avg_r": 0.2125730842198966
+     "avg_r": 0.21257308303048025
     },
     "agree": 3,
     "against": 0,
@@ -3933,7 +4684,7 @@
      "setups": 46,
      "target_pct": 0.15217391304347827,
      "stop_pct": 0.5217391304347826,
-     "avg_r": -0.0940055934282286
+     "avg_r": -0.09400545234854664
     },
     "agree": 3,
     "against": 0,
@@ -3969,7 +4720,7 @@
      "setups": 40,
      "target_pct": 0.2,
      "stop_pct": 0.325,
-     "avg_r": 0.18063568331550883
+     "avg_r": 0.180635618720496
     },
     "agree": 3,
     "against": 0,
@@ -3982,10 +4733,10 @@
     "n": "Sun Pharmaceutical Industries Ltd.",
     "i": "Healthcare",
     "t": "NEAR",
-    "k": 0.863,
+    "k": 0.866,
     "c": 2042.6,
     "d": 0.02591661254944122,
-    "conf": 0.302,
+    "conf": 0.303,
     "S": 0.167,
     "why": "HOLD: the vote leans up (+0.17) but it is held back by: strength 0.30 below 0.35.",
     "plan": {
@@ -4003,7 +4754,7 @@
      "setups": 56,
      "target_pct": 0.23214285714285715,
      "stop_pct": 0.4642857142857143,
-     "avg_r": 0.13921890468649328
+     "avg_r": 0.13921888803875568
     },
     "agree": 3,
     "against": 0,
@@ -4014,14 +4765,48 @@
     ]
    },
    {
+    "s": "ANANDRATHI",
+    "n": "Anand Rathi Wealth Ltd.",
+    "i": "Financial Services",
+    "t": "NEAR",
+    "k": 0.857,
+    "c": 2414.4,
+    "d": -0.010491843301741799,
+    "conf": 0.3,
+    "S": 0.261,
+    "why": "HOLD: the vote leans up (+0.26) but it is held back by: strength 0.30 below 0.35.",
+    "plan": {
+     "entry": 2414.4,
+     "stop": 2349.35,
+     "target": 2544.5,
+     "risk": 65.05,
+     "stop_pct": 0.0269,
+     "rr": 2.0,
+     "atr": 32.52
+    },
+    "chk": "PASS",
+    "chk_why": "passes; warnings: Results date",
+    "rp": {
+     "setups": 63,
+     "target_pct": 0.31746031746031744,
+     "stop_pct": 0.25396825396825395,
+     "avg_r": 0.5036023931137215
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
     "s": "SONACOMS",
     "n": "Sona BLW Precision Forgings Ltd.",
     "i": "Automobile and Auto Components",
     "t": "NEAR",
-    "k": 0.851,
+    "k": 0.849,
     "c": 999.0,
     "d": 0.019387755102040716,
-    "conf": 0.298,
+    "conf": 0.297,
     "S": 0.194,
     "why": "HOLD: the vote leans up (+0.19) but it is held back by: strength 0.30 below 0.35.",
     "plan": {
@@ -4039,7 +4824,75 @@
      "setups": 36,
      "target_pct": 0.1388888888888889,
      "stop_pct": 0.4722222222222222,
-     "avg_r": -0.011317813728557138
+     "avg_r": -0.011317765245438281
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "BLUESTARCO",
+    "n": "Blue Star Ltd.",
+    "i": "Consumer Durables",
+    "t": "NEAR",
+    "k": 0.834,
+    "c": 1738.0,
+    "d": -0.0034403669724770714,
+    "conf": 0.292,
+    "S": 0.26,
+    "why": "HOLD: the vote leans up (+0.26) but it is held back by: strength 0.29 below 0.35.",
+    "plan": {
+     "entry": 1738.0,
+     "stop": 1633.48,
+     "target": 1947.03,
+     "risk": 104.52,
+     "stop_pct": 0.0601,
+     "rr": 2.0,
+     "atr": 52.26
+    },
+    "chk": "PASS",
+    "chk_why": "all checks pass",
+    "rp": {
+     "setups": 56,
+     "target_pct": 0.21428571428571427,
+     "stop_pct": 0.4107142857142857,
+     "avg_r": 0.2032237228147539
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "TATACONSUM",
+    "n": "Tata Consumer Products Ltd.",
+    "i": "Fast Moving Consumer Goods",
+    "t": "NEAR",
+    "k": 0.834,
+    "c": 1144.4,
+    "d": 0.0004371011358759169,
+    "conf": 0.292,
+    "S": 0.243,
+    "why": "HOLD: the vote leans up (+0.24) but it is held back by: strength 0.29 below 0.35.",
+    "plan": {
+     "entry": 1144.4,
+     "stop": 1091.21,
+     "target": 1250.78,
+     "risk": 53.19,
+     "stop_pct": 0.0465,
+     "rr": 2.0,
+     "atr": 26.6
+    },
+    "chk": "PASS",
+    "chk_why": "all checks pass",
+    "rp": {
+     "setups": 42,
+     "target_pct": 0.23809523809523808,
+     "stop_pct": 0.5,
+     "avg_r": 0.03314831044610304
     },
     "agree": 3,
     "against": 0,
@@ -4073,7 +4926,7 @@
      "setups": 34,
      "target_pct": 0.17647058823529413,
      "stop_pct": 0.5588235294117647,
-     "avg_r": -0.14478108543747242
+     "avg_r": -0.1447816379865542
     },
     "agree": 3,
     "against": 0,
@@ -4091,7 +4944,7 @@
     "d": -0.012644376891941533,
     "conf": 0.285,
     "S": 0.243,
-    "why": "HOLD: the vote leans up (+0.24) but it is held back by: strength 0.28 below 0.35.",
+    "why": "HOLD: the vote leans up (+0.24) but it is held back by: strength 0.29 below 0.35.",
     "plan": {
      "entry": 1889.7,
      "stop": 1747.46,
@@ -4108,6 +4961,40 @@
      "target_pct": 0.16129032258064516,
      "stop_pct": 0.3548387096774194,
      "avg_r": 0.08364971788466784
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "PRESTIGE",
+    "n": "Prestige Estates Projects Ltd.",
+    "i": "Realty",
+    "t": "NEAR",
+    "k": 0.811,
+    "c": 1739.4,
+    "d": -0.030974916760967974,
+    "conf": 0.284,
+    "S": 0.256,
+    "why": "HOLD: the vote leans up (+0.26) but it is held back by: strength 0.28 below 0.35.",
+    "plan": {
+     "entry": 1739.4,
+     "stop": 1614.11,
+     "target": 1989.97,
+     "risk": 125.29,
+     "stop_pct": 0.072,
+     "rr": 2.0,
+     "atr": 62.64
+    },
+    "chk": "PASS",
+    "chk_why": "all checks pass",
+    "rp": {
+     "setups": 40,
+     "target_pct": 0.25,
+     "stop_pct": 0.375,
+     "avg_r": 0.1961637909571756
     },
     "agree": 3,
     "against": 0,
@@ -4155,10 +5042,10 @@
     "n": "FSN E-Commerce Ventures Ltd.",
     "i": "Consumer Services",
     "t": "NEAR",
-    "k": 0.783,
+    "k": 0.786,
     "c": 376.8,
     "d": 0.01865367399388318,
-    "conf": 0.274,
+    "conf": 0.275,
     "S": 0.204,
     "why": "HOLD: the vote leans up (+0.20) but it is held back by: strength 0.27 below 0.35.",
     "plan": {
@@ -4182,6 +5069,40 @@
     "against": 0,
     "scans": [
      "NR7 in an uptrend (tight day)",
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "KFINTECH",
+    "n": "Kfin Technologies Ltd.",
+    "i": "Financial Services",
+    "t": "NEAR",
+    "k": 0.786,
+    "c": 984.1,
+    "d": -0.0313976618248647,
+    "conf": 0.275,
+    "S": 0.206,
+    "why": "HOLD: the vote leans up (+0.21) but it is held back by: strength 0.28 below 0.35.",
+    "plan": {
+     "entry": 984.1,
+     "stop": 920.72,
+     "target": 1110.87,
+     "risk": 63.38,
+     "stop_pct": 0.0644,
+     "rr": 2.0,
+     "atr": 31.69
+    },
+    "chk": "PASS",
+    "chk_why": "passes; warnings: Results date",
+    "rp": {
+     "setups": 23,
+     "target_pct": 0.30434782608695654,
+     "stop_pct": 0.30434782608695654,
+     "avg_r": 0.3403383502134694
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
      "Strong uptrend (ADX)"
     ]
    },
@@ -4214,6 +5135,106 @@
      "avg_r": -0.29945203110806434
     },
     "agree": 1,
+    "against": 0,
+    "scans": []
+   },
+   {
+    "s": "MAXHEALTH",
+    "n": "Max Healthcare Institute Ltd.",
+    "i": "Healthcare",
+    "t": "NEAR",
+    "k": 0.78,
+    "c": 1096.4,
+    "d": 0.0019190126037063049,
+    "conf": 0.273,
+    "S": 0.209,
+    "why": "HOLD: the vote leans up (+0.21) but it is held back by: strength 0.27 below 0.35.",
+    "plan": {
+     "entry": 1096.4,
+     "stop": 1036.06,
+     "target": 1217.08,
+     "risk": 60.34,
+     "stop_pct": 0.055,
+     "rr": 2.0,
+     "atr": 30.17
+    },
+    "chk": "PASS",
+    "chk_why": "all checks pass",
+    "rp": {
+     "setups": 49,
+     "target_pct": 0.16326530612244897,
+     "stop_pct": 0.46938775510204084,
+     "avg_r": 0.016958815142299584
+    },
+    "agree": 2,
+    "against": 0,
+    "scans": [
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "CRAFTSMAN",
+    "n": "Craftsman Automation Ltd.",
+    "i": "Automobile and Auto Components",
+    "t": "NEAR",
+    "k": 0.774,
+    "c": 12957.0,
+    "d": -0.020264650283553842,
+    "conf": 0.271,
+    "S": 0.217,
+    "why": "HOLD: the vote leans up (+0.22) but it is held back by: strength 0.27 below 0.35.",
+    "plan": {
+     "entry": 12957.0,
+     "stop": 11978.11,
+     "target": 14914.77,
+     "risk": 978.89,
+     "stop_pct": 0.0755,
+     "rr": 2.0,
+     "atr": 489.44
+    },
+    "chk": "PASS",
+    "chk_why": "passes; warnings: Results date",
+    "rp": {
+     "setups": 56,
+     "target_pct": 0.21428571428571427,
+     "stop_pct": 0.375,
+     "avg_r": 0.23370455296799486
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "PWL",
+    "n": "Physicswallah Ltd.",
+    "i": "Consumer Services",
+    "t": "NEAR",
+    "k": 0.766,
+    "c": 145.32,
+    "d": -0.0007562769518093537,
+    "conf": 0.268,
+    "S": 0.21,
+    "why": "HOLD: the vote leans up (+0.21) but it is held back by: strength 0.27 below 0.35.",
+    "plan": {
+     "entry": 145.32,
+     "stop": 134.83,
+     "target": 166.31,
+     "risk": 10.49,
+     "stop_pct": 0.0722,
+     "rr": 2.0,
+     "atr": 5.25
+    },
+    "chk": "PASS",
+    "chk_why": "passes; warnings: Results date",
+    "rp": {
+     "setups": 1,
+     "target_pct": 0.0,
+     "stop_pct": 1.0,
+     "avg_r": -1.0
+    },
+    "agree": 3,
     "against": 0,
     "scans": []
    },
@@ -4288,16 +5309,50 @@
     ]
    },
    {
+    "s": "BALKRISIND",
+    "n": "Balkrishna Industries Ltd.",
+    "i": "Automobile and Auto Components",
+    "t": "NEAR",
+    "k": 0.76,
+    "c": 2402.3,
+    "d": 0.0038863555487358425,
+    "conf": 0.266,
+    "S": 0.129,
+    "why": "HOLD: the vote leans up (+0.13) but it is held back by: vote smaller than 0.15, strength 0.27 below 0.35.",
+    "plan": {
+     "entry": 2402.3,
+     "stop": 2271.63,
+     "target": 2663.64,
+     "risk": 130.67,
+     "stop_pct": 0.0544,
+     "rr": 2.0,
+     "atr": 65.34
+    },
+    "chk": "PASS",
+    "chk_why": "all checks pass",
+    "rp": {
+     "setups": 33,
+     "target_pct": 0.06060606060606061,
+     "stop_pct": 0.6666666666666666,
+     "avg_r": -0.37117974876074405
+    },
+    "agree": 2,
+    "against": 0,
+    "scans": [
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
     "s": "LT",
     "n": "Larsen & Toubro Ltd.",
     "i": "Construction",
     "t": "NEAR",
-    "k": 0.729,
+    "k": 0.731,
     "c": 4261.0,
     "d": 0.020476589629984332,
-    "conf": 0.255,
+    "conf": 0.256,
     "S": 0.165,
-    "why": "HOLD: the vote leans up (+0.16) but it is held back by: strength 0.26 below 0.35.",
+    "why": "HOLD: the vote leans up (+0.17) but it is held back by: strength 0.26 below 0.35.",
     "plan": {
      "entry": 4261.0,
      "stop": 4116.6,
@@ -4313,7 +5368,7 @@
      "setups": 56,
      "target_pct": 0.26785714285714285,
      "stop_pct": 0.44642857142857145,
-     "avg_r": 0.24016162735289504
+     "avg_r": 0.24016152887195621
     },
     "agree": 3,
     "against": 0,
@@ -4333,7 +5388,7 @@
     "d": -0.0001464664957890882,
     "conf": 0.255,
     "S": 0.213,
-    "why": "HOLD: the vote leans up (+0.21) but it is held back by: strength 0.25 below 0.35.",
+    "why": "HOLD: the vote leans up (+0.21) but it is held back by: strength 0.26 below 0.35.",
     "plan": {
      "entry": 13653.0,
      "stop": 13026.48,
@@ -4349,7 +5404,7 @@
      "setups": 50,
      "target_pct": 0.16,
      "stop_pct": 0.46,
-     "avg_r": 0.024429547492050688
+     "avg_r": 0.024429531309712028
     },
     "agree": 3,
     "against": 0,
@@ -4383,11 +5438,45 @@
      "setups": 36,
      "target_pct": 0.19444444444444445,
      "stop_pct": 0.6111111111111112,
-     "avg_r": -0.09416450955179505
+     "avg_r": -0.09416447727675371
     },
     "agree": 2,
     "against": 0,
     "scans": []
+   },
+   {
+    "s": "BRIGADE",
+    "n": "Brigade Enterprises Ltd.",
+    "i": "Realty",
+    "t": "NEAR",
+    "k": 0.723,
+    "c": 593.75,
+    "d": -0.003858716282312269,
+    "conf": 0.253,
+    "S": 0.172,
+    "why": "HOLD: the vote leans up (+0.17) but it is held back by: strength 0.25 below 0.35.",
+    "plan": {
+     "entry": 593.75,
+     "stop": 549.49,
+     "target": 682.27,
+     "risk": 44.26,
+     "stop_pct": 0.0745,
+     "rr": 2.0,
+     "atr": 22.13
+    },
+    "chk": "PASS",
+    "chk_why": "all checks pass",
+    "rp": {
+     "setups": 39,
+     "target_pct": 0.23076923076923078,
+     "stop_pct": 0.48717948717948717,
+     "avg_r": 0.12290618533155741
+    },
+    "agree": 2,
+    "against": 0,
+    "scans": [
+     "Strong uptrend (ADX)"
+    ]
    },
    {
     "s": "GAIL",
@@ -4415,43 +5504,44 @@
      "setups": 37,
      "target_pct": 0.2702702702702703,
      "stop_pct": 0.5135135135135135,
-     "avg_r": 0.11667942501204728
+     "avg_r": 0.11667945517264587
     },
     "agree": 2,
     "against": 0,
     "scans": []
    },
    {
-    "s": "WELSPUNLIV",
-    "n": "Welspun Living Ltd.",
-    "i": "Textiles",
+    "s": "HONASA",
+    "n": "Honasa Consumer Ltd.",
+    "i": "Fast Moving Consumer Goods",
     "t": "NEAR",
-    "k": 0.7,
-    "c": 291.1,
-    "d": 0.022839071892485574,
-    "conf": 0.245,
-    "S": 0.127,
-    "why": "HOLD: the vote leans up (+0.13) but it is held back by: vote smaller than 0.15, strength 0.24 below 0.35.",
+    "k": 0.711,
+    "c": 525.05,
+    "d": -0.008685049389325794,
+    "conf": 0.249,
+    "S": 0.239,
+    "why": "HOLD: the vote leans up (+0.24) but it is held back by: strength 0.25 below 0.35.",
     "plan": {
-     "entry": 291.1,
-     "stop": 267.97,
-     "target": 337.36,
-     "risk": 23.13,
-     "stop_pct": 0.0795,
+     "entry": 525.05,
+     "stop": 488.39,
+     "target": 598.37,
+     "risk": 36.66,
+     "stop_pct": 0.0698,
      "rr": 2.0,
-     "atr": 11.56
+     "atr": 18.33
     },
     "chk": "PASS",
     "chk_why": "passes; warnings: Results date",
     "rp": {
-     "setups": 26,
-     "target_pct": 0.3076923076923077,
-     "stop_pct": 0.4230769230769231,
-     "avg_r": 0.3710528822258125
+     "setups": 22,
+     "target_pct": 0.22727272727272727,
+     "stop_pct": 0.5,
+     "avg_r": 0.017063234420989445
     },
-    "agree": 2,
+    "agree": 3,
     "against": 0,
     "scans": [
+     "NR7 in an uptrend (tight day)",
      "Strong uptrend (ADX)"
     ]
    },
@@ -4460,10 +5550,10 @@
     "n": "Tata Chemicals Ltd.",
     "i": "Chemicals",
     "t": "NEAR",
-    "k": 0.983,
+    "k": 0.986,
     "c": 672.1,
     "d": -0.046599100719564635,
-    "conf": 0.344,
+    "conf": 0.345,
     "S": 0.303,
     "why": "HOLD: the vote leans up (+0.30) but it is held back by: strength 0.34 below 0.35.",
     "plan": {
@@ -4481,7 +5571,7 @@
      "setups": 31,
      "target_pct": 0.12903225806451613,
      "stop_pct": 0.4838709677419355,
-     "avg_r": -0.176590153244859
+     "avg_r": -0.17659025284127697
     },
     "agree": 3,
     "against": 0,
@@ -4494,10 +5584,10 @@
     "n": "Black Box Ltd.",
     "i": "Information Technology",
     "t": "NEAR",
-    "k": 0.749,
+    "k": 0.746,
     "c": 1021.35,
     "d": -0.04139094054810599,
-    "conf": 0.262,
+    "conf": 0.261,
     "S": 0.144,
     "why": "HOLD: the vote leans up (+0.14) but it is held back by: vote smaller than 0.15, strength 0.26 below 0.35.",
     "plan": {
@@ -4528,12 +5618,12 @@
     "n": "Cupid Ltd.",
     "i": "Fast Moving Consumer Goods",
     "t": "NEAR",
-    "k": 0.703,
+    "k": 0.7,
     "c": 442.25,
     "d": 0.010279840091376391,
-    "conf": 0.246,
+    "conf": 0.245,
     "S": 0.201,
-    "why": "HOLD: the vote leans up (+0.20) but it is held back by: strength 0.25 below 0.35.",
+    "why": "HOLD: the vote leans up (+0.20) but it is held back by: strength 0.24 below 0.35.",
     "plan": {
      "entry": 442.25,
      "stop": 402.18,
@@ -4549,7 +5639,7 @@
      "setups": 26,
      "target_pct": 0.38461538461538464,
      "stop_pct": 0.38461538461538464,
-     "avg_r": 0.3591669612262951
+     "avg_r": 0.3591669612262948
     },
     "agree": 2,
     "against": 0,
@@ -4559,6 +5649,26 @@
    }
   ],
   "index": [
+   {
+    "s": "360ONE",
+    "n": "360 ONE WAM Ltd.",
+    "i": "Financial Services",
+    "c": 1268.0,
+    "d": -0.0132,
+    "b": "HOLD",
+    "t": "NEAR",
+    "k": 0.96
+   },
+   {
+    "s": "ABB",
+    "n": "ABB India Ltd.",
+    "i": "Capital Goods",
+    "c": 7434.0,
+    "d": 0.0018,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.209
+   },
    {
     "s": "ACC",
     "n": "ACC Ltd.",
@@ -4590,10 +5700,40 @@
     "k": 0.0
    },
    {
+    "s": "APLAPOLLO",
+    "n": "APL Apollo Tubes Ltd.",
+    "i": "Capital Goods",
+    "c": 1590.5,
+    "d": -0.0096,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "AUBANK",
+    "n": "AU Small Finance Bank Ltd.",
+    "i": "Financial Services",
+    "c": 956.7,
+    "d": -0.0135,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "AWL",
     "n": "AWL Agri Business Ltd.",
     "i": "Fast Moving Consumer Goods",
     "c": 157.94,
+    "d": -0.0184,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "AADHARHFC",
+    "n": "Aadhar Housing Finance Ltd.",
+    "i": "Financial Services",
+    "c": 407.35,
     "d": -0.0184,
     "b": "HOLD",
     "t": null,
@@ -4608,6 +5748,26 @@
     "b": "HOLD",
     "t": null,
     "k": 0.0
+   },
+   {
+    "s": "AAVAS",
+    "n": "Aavas Financiers Ltd.",
+    "i": "Financial Services",
+    "c": 1079.4,
+    "d": -0.0071,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "ABBOTINDIA",
+    "n": "Abbott India Ltd.",
+    "i": "Healthcare",
+    "c": 27005.0,
+    "d": -0.0133,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.411
    },
    {
     "s": "ACE",
@@ -4628,6 +5788,16 @@
     "b": "HOLD",
     "t": "NEAR",
     "k": 0.9
+   },
+   {
+    "s": "ADANIENSOL",
+    "n": "Adani Energy Solutions Ltd.",
+    "i": "Power",
+    "c": 1340.4,
+    "d": 0.0065,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
    },
    {
     "s": "ADANIENT",
@@ -4670,6 +5840,26 @@
     "k": 0.0
    },
    {
+    "s": "ATGL",
+    "n": "Adani Total Gas Ltd.",
+    "i": "Oil Gas & Consumable Fuels",
+    "c": 528.1,
+    "d": -0.0103,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "ABCAPITAL",
+    "n": "Aditya Birla Capital Ltd.",
+    "i": "Financial Services",
+    "c": 411.35,
+    "d": -0.005,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "ABREL",
     "n": "Aditya Birla Real Estate Ltd.",
     "i": "Realty",
@@ -4688,6 +5878,26 @@
     "b": "HOLD",
     "t": null,
     "k": 0.0
+   },
+   {
+    "s": "CPPLUS",
+    "n": "Aditya Infotech Ltd.",
+    "i": "Capital Goods",
+    "c": 4428.0,
+    "d": 0.0041,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.634
+   },
+   {
+    "s": "AEGISLOG",
+    "n": "Aegis Logistics Ltd.",
+    "i": "Oil Gas & Consumable Fuels",
+    "c": 1379.8,
+    "d": 0.0111,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.12
    },
    {
     "s": "AEGISVOPAK",
@@ -4730,6 +5940,26 @@
     "k": 0.363
    },
    {
+    "s": "AJANTPHARM",
+    "n": "Ajanta Pharmaceuticals Ltd.",
+    "i": "Healthcare",
+    "c": 3342.2,
+    "d": 0.0013,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "ALKEM",
+    "n": "Alkem Laboratories Ltd.",
+    "i": "Healthcare",
+    "c": 5170.0,
+    "d": -0.0063,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "ABDL",
     "n": "Allied Blenders and Distillers Ltd.",
     "i": "Fast Moving Consumer Goods",
@@ -4770,6 +6000,26 @@
     "k": 0.0
    },
    {
+    "s": "ANANDRATHI",
+    "n": "Anand Rathi Wealth Ltd.",
+    "i": "Financial Services",
+    "c": 2414.4,
+    "d": -0.0105,
+    "b": "HOLD",
+    "t": "NEAR",
+    "k": 0.857
+   },
+   {
+    "s": "ANANTRAJ",
+    "n": "Anant Raj Ltd.",
+    "i": "Realty",
+    "c": 422.1,
+    "d": -0.018,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "ANGELONE",
     "n": "Angel One Ltd.",
     "i": "Financial Services",
@@ -4785,6 +6035,16 @@
     "i": "Healthcare",
     "c": 1036.7,
     "d": 0.0128,
+    "b": "BUY",
+    "t": "BUY",
+    "k": 1.0
+   },
+   {
+    "s": "ANURAS",
+    "n": "Anupam Rasayan India Ltd.",
+    "i": "Chemicals",
+    "c": 1425.8,
+    "d": 0.0022,
     "b": "BUY",
     "t": "BUY",
     "k": 1.0
@@ -4808,6 +6068,16 @@
     "b": "HOLD",
     "t": "NEAR",
     "k": 0.866
+   },
+   {
+    "s": "APOLLOTYRE",
+    "n": "Apollo Tyres Ltd.",
+    "i": "Automobile and Auto Components",
+    "c": 455.35,
+    "d": -0.0155,
+    "b": "HOLD",
+    "t": "NEAR",
+    "k": 0.986
    },
    {
     "s": "APTUS",
@@ -4840,6 +6110,16 @@
     "k": 0.0
    },
    {
+    "s": "ASIANPAINT",
+    "n": "Asian Paints Ltd.",
+    "i": "Consumer Durables",
+    "c": 2611.2,
+    "d": -0.0067,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.2
+   },
+   {
     "s": "ASTERDM",
     "n": "Aster DM Quality Care Ltd.",
     "i": "Healthcare",
@@ -4847,7 +6127,17 @@
     "d": 0.0368,
     "b": "HOLD",
     "t": "NEAR",
-    "k": 0.983
+    "k": 0.986
+   },
+   {
+    "s": "ASTRAL",
+    "n": "Astral Ltd.",
+    "i": "Capital Goods",
+    "c": 1227.0,
+    "d": -0.0024,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
    },
    {
     "s": "ATHERENERG",
@@ -4860,6 +6150,16 @@
     "k": 1.0
    },
    {
+    "s": "ATUL",
+    "n": "Atul Ltd.",
+    "i": "Chemicals",
+    "c": 4995.5,
+    "d": -0.0037,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "AUROPHARMA",
     "n": "Aurobindo Pharma Ltd.",
     "i": "Healthcare",
@@ -4868,6 +6168,26 @@
     "b": "BUY",
     "t": "BUY",
     "k": 1.0
+   },
+   {
+    "s": "AIIL",
+    "n": "Authum Investment & Infrastructure Ltd.",
+    "i": "Financial Services",
+    "c": 528.3,
+    "d": 0.0026,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "AVANTIFEED",
+    "n": "Avanti Feeds Ltd.",
+    "i": "Fast Moving Consumer Goods",
+    "c": 843.25,
+    "d": 0.0558,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.213
    },
    {
     "s": "DMART",
@@ -4930,6 +6250,26 @@
     "k": 1.0
    },
    {
+    "s": "BAJAJ-AUTO",
+    "n": "Bajaj Auto Ltd.",
+    "i": "Automobile and Auto Components",
+    "c": 10763.0,
+    "d": 0.0122,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "BAJFINANCE",
+    "n": "Bajaj Finance Ltd.",
+    "i": "Financial Services",
+    "c": 1094.7,
+    "d": -0.008,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.397
+   },
+   {
     "s": "BAJAJFINSV",
     "n": "Bajaj Finserv Ltd.",
     "i": "Financial Services",
@@ -4940,6 +6280,16 @@
     "k": 0.24
    },
    {
+    "s": "BAJAJHLDNG",
+    "n": "Bajaj Holdings & Investment Ltd.",
+    "i": "Financial Services",
+    "c": 11972.0,
+    "d": -0.0098,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.469
+   },
+   {
     "s": "BAJAJHFL",
     "n": "Bajaj Housing Finance Ltd.",
     "i": "Financial Services",
@@ -4948,6 +6298,16 @@
     "b": "HOLD",
     "t": null,
     "k": 0.0
+   },
+   {
+    "s": "BALKRISIND",
+    "n": "Balkrishna Industries Ltd.",
+    "i": "Automobile and Auto Components",
+    "c": 2402.3,
+    "d": 0.0039,
+    "b": "HOLD",
+    "t": "NEAR",
+    "k": 0.76
    },
    {
     "s": "BALRAMCHIN",
@@ -4975,6 +6335,16 @@
     "i": "Financial Services",
     "c": 296.45,
     "d": 0.0066,
+    "b": "BUY",
+    "t": "BUY",
+    "k": 1.0
+   },
+   {
+    "s": "BANKINDIA",
+    "n": "Bank of India",
+    "i": "Financial Services",
+    "c": 174.39,
+    "d": 0.0074,
     "b": "BUY",
     "t": "BUY",
     "k": 1.0
@@ -5008,6 +6378,16 @@
     "b": "HOLD",
     "t": null,
     "k": 0.183
+   },
+   {
+    "s": "BERGEPAINT",
+    "n": "Berger Paints India Ltd.",
+    "i": "Consumer Durables",
+    "c": 437.05,
+    "d": 0.0048,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
    },
    {
     "s": "BHARATCOAL",
@@ -5077,7 +6457,37 @@
     "d": 0.0024,
     "b": "HOLD",
     "t": null,
-    "k": 0.543
+    "k": 0.546
+   },
+   {
+    "s": "BHARTIHEXA",
+    "n": "Bharti Hexacom Ltd.",
+    "i": "Telecommunication",
+    "c": 1492.4,
+    "d": -0.0073,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "GROWW",
+    "n": "Billionbrains Garage Ventures Ltd.",
+    "i": "Financial Services",
+    "c": 234.18,
+    "d": 0.0012,
+    "b": "BUY",
+    "t": "BUY",
+    "k": 1.0
+   },
+   {
+    "s": "BIOCON",
+    "n": "Biocon Ltd.",
+    "i": "Healthcare",
+    "c": 421.0,
+    "d": 0.0243,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.643
    },
    {
     "s": "BSOFT",
@@ -5097,7 +6507,17 @@
     "d": -0.0414,
     "b": "HOLD",
     "t": "NEAR",
-    "k": 0.749
+    "k": 0.746
+   },
+   {
+    "s": "BLUESTARCO",
+    "n": "Blue Star Ltd.",
+    "i": "Consumer Durables",
+    "c": 1738.0,
+    "d": -0.0034,
+    "b": "HOLD",
+    "t": "NEAR",
+    "k": 0.834
    },
    {
     "s": "BOSCHLTD",
@@ -5120,11 +6540,61 @@
     "k": 0.067
    },
    {
+    "s": "BRIGADE",
+    "n": "Brigade Enterprises Ltd.",
+    "i": "Realty",
+    "c": 593.75,
+    "d": -0.0039,
+    "b": "HOLD",
+    "t": "NEAR",
+    "k": 0.723
+   },
+   {
+    "s": "BRITANNIA",
+    "n": "Britannia Industries Ltd.",
+    "i": "Fast Moving Consumer Goods",
+    "c": 4858.8,
+    "d": -0.008,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "CCL",
+    "n": "CCL Products (I) Ltd.",
+    "i": "Fast Moving Consumer Goods",
+    "c": 972.6,
+    "d": -0.011,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "CESC",
+    "n": "CESC Ltd.",
+    "i": "Power",
+    "c": 128.08,
+    "d": 0.0201,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "CGPOWER",
     "n": "CG Power and Industrial Solutions Ltd.",
     "i": "Capital Goods",
     "c": 790.0,
     "d": 0.0064,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "CIEINDIA",
+    "n": "CIE Automotive India Ltd.",
+    "i": "Automobile and Auto Components",
+    "c": 391.9,
+    "d": -0.0086,
     "b": "HOLD",
     "t": null,
     "k": 0.0
@@ -5140,6 +6610,16 @@
     "k": 0.0
    },
    {
+    "s": "CANFINHOME",
+    "n": "Can Fin Homes Ltd.",
+    "i": "Financial Services",
+    "c": 762.65,
+    "d": -0.0044,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "CANBK",
     "n": "Canara Bank",
     "i": "Financial Services",
@@ -5148,6 +6628,56 @@
     "b": "HOLD",
     "t": null,
     "k": 0.403
+   },
+   {
+    "s": "CANHLIFE",
+    "n": "Canara HSBC Life Insurance Company Ltd.",
+    "i": "Financial Services",
+    "c": 127.59,
+    "d": 0.0133,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "CAPLIPOINT",
+    "n": "Caplin Point Laboratories Ltd.",
+    "i": "Healthcare",
+    "c": 2040.3,
+    "d": -0.005,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "CGCL",
+    "n": "Capri Global Capital Ltd.",
+    "i": "Financial Services",
+    "c": 251.84,
+    "d": 0.0026,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "CARBORUNIV",
+    "n": "Carborundum Universal Ltd.",
+    "i": "Capital Goods",
+    "c": 1100.5,
+    "d": 0.0061,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.113
+   },
+   {
+    "s": "CARTRADE",
+    "n": "Cartrade Tech Ltd.",
+    "i": "Consumer Services",
+    "c": 2552.6,
+    "d": 0.0005,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
    },
    {
     "s": "CASTROLIND",
@@ -5160,6 +6690,26 @@
     "k": 0.0
    },
    {
+    "s": "CEATLTD",
+    "n": "Ceat Ltd.",
+    "i": "Automobile and Auto Components",
+    "c": 3691.8,
+    "d": -0.0038,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.583
+   },
+   {
+    "s": "CEMPRO",
+    "n": "Cemindia Projects Ltd.",
+    "i": "Construction",
+    "c": 1316.0,
+    "d": 0.023,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.111
+   },
+   {
     "s": "CENTRALBK",
     "n": "Central Bank of India",
     "i": "Financial Services",
@@ -5167,7 +6717,7 @@
     "d": -0.0067,
     "b": "HOLD",
     "t": "NEAR",
-    "k": 0.949
+    "k": 0.951
    },
    {
     "s": "CDSL",
@@ -5185,6 +6735,16 @@
     "i": "Services",
     "c": 208.23,
     "d": 0.0835,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "CHAMBLFERT",
+    "n": "Chambal Fertilizers & Chemicals Ltd.",
+    "i": "Chemicals",
+    "c": 347.1,
+    "d": 0.0052,
     "b": "HOLD",
     "t": null,
     "k": 0.0
@@ -5220,6 +6780,16 @@
     "k": 0.0
    },
    {
+    "s": "CHOLAFIN",
+    "n": "Cholamandalam Investment and Finance Company Ltd.",
+    "i": "Financial Services",
+    "c": 1757.0,
+    "d": -0.012,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.069
+   },
+   {
     "s": "CIPLA",
     "n": "Cipla Ltd.",
     "i": "Healthcare",
@@ -5235,6 +6805,16 @@
     "i": "Financial Services",
     "c": 202.12,
     "d": -0.0222,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "CLEANMAX",
+    "n": "Clean Max Enviro Energy Solutions Ltd.",
+    "i": "Power",
+    "c": 1270.9,
+    "d": -0.0043,
     "b": "HOLD",
     "t": null,
     "k": 0.0
@@ -5277,7 +6857,7 @@
     "d": 0.0,
     "b": "HOLD",
     "t": "NEAR",
-    "k": 0.883
+    "k": 0.88
    },
    {
     "s": "COHANCE",
@@ -5288,6 +6868,16 @@
     "b": "BUY",
     "t": "BUY",
     "k": 1.0
+   },
+   {
+    "s": "COLPAL",
+    "n": "Colgate Palmolive (India) Ltd.",
+    "i": "Fast Moving Consumer Goods",
+    "c": 1716.1,
+    "d": 0.0154,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
    },
    {
     "s": "CAMS",
@@ -5330,11 +6920,41 @@
     "k": 0.443
    },
    {
+    "s": "CRAFTSMAN",
+    "n": "Craftsman Automation Ltd.",
+    "i": "Automobile and Auto Components",
+    "c": 12957.0,
+    "d": -0.0203,
+    "b": "HOLD",
+    "t": "NEAR",
+    "k": 0.774
+   },
+   {
     "s": "CREDITACC",
     "n": "CreditAccess Grameen Ltd.",
     "i": "Financial Services",
     "c": 986.05,
     "d": 0.0224,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "CROMPTON",
+    "n": "Crompton Greaves Consumer Electricals Ltd.",
+    "i": "Consumer Durables",
+    "c": 211.22,
+    "d": 0.0168,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "CUMMINSIND",
+    "n": "Cummins India Ltd.",
+    "i": "Capital Goods",
+    "c": 4313.0,
+    "d": 0.017,
     "b": "HOLD",
     "t": null,
     "k": 0.0
@@ -5347,7 +6967,7 @@
     "d": 0.0103,
     "b": "HOLD",
     "t": "NEAR",
-    "k": 0.703
+    "k": 0.7
    },
    {
     "s": "CYIENT",
@@ -5370,6 +6990,16 @@
     "k": 1.0
    },
    {
+    "s": "DOMS",
+    "n": "DOMS Industries Ltd.",
+    "i": "Fast Moving Consumer Goods",
+    "c": 2365.4,
+    "d": -0.009,
+    "b": "HOLD",
+    "t": "NEAR",
+    "k": 0.963
+   },
+   {
     "s": "DABUR",
     "n": "Dabur India Ltd.",
     "i": "Fast Moving Consumer Goods",
@@ -5378,6 +7008,46 @@
     "b": "HOLD",
     "t": null,
     "k": 0.634
+   },
+   {
+    "s": "DALBHARAT",
+    "n": "Dalmia Bharat Ltd.",
+    "i": "Construction Materials",
+    "c": 1370.0,
+    "d": -0.0022,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "DATAPATTNS",
+    "n": "Data Patterns (India) Ltd.",
+    "i": "Capital Goods",
+    "c": 4645.0,
+    "d": -0.0032,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.193
+   },
+   {
+    "s": "DEEPAKFERT",
+    "n": "Deepak Fertilisers & Petrochemicals Corp. Ltd.",
+    "i": "Chemicals",
+    "c": 1407.9,
+    "d": -0.0266,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.469
+   },
+   {
+    "s": "DEEPAKNTR",
+    "n": "Deepak Nitrite Ltd.",
+    "i": "Chemicals",
+    "c": 1620.2,
+    "d": 0.0101,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
    },
    {
     "s": "DELHIVERY",
@@ -5420,6 +7090,26 @@
     "k": 0.0
    },
    {
+    "s": "LALPATHLAB",
+    "n": "Dr. Lal Path Labs Ltd.",
+    "i": "Healthcare",
+    "c": 2042.4,
+    "d": 0.0214,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.517
+   },
+   {
+    "s": "DRREDDY",
+    "n": "Dr. Reddy's Laboratories Ltd.",
+    "i": "Healthcare",
+    "c": 1383.4,
+    "d": 0.0079,
+    "b": "BUY",
+    "t": "BUY",
+    "k": 1.0
+   },
+   {
     "s": "EIDPARRY",
     "n": "E.I.D. Parry (India) Ltd.",
     "i": "Fast Moving Consumer Goods",
@@ -5428,6 +7118,16 @@
     "b": "HOLD",
     "t": null,
     "k": 0.0
+   },
+   {
+    "s": "EIHOTEL",
+    "n": "EIH Ltd.",
+    "i": "Consumer Services",
+    "c": 369.95,
+    "d": 0.0003,
+    "b": "BUY",
+    "t": "BUY",
+    "k": 1.0
    },
    {
     "s": "EICHERMOT",
@@ -5450,6 +7150,16 @@
     "k": 0.0
    },
    {
+    "s": "ELGIEQUIP",
+    "n": "Elgi Equipments Ltd.",
+    "i": "Capital Goods",
+    "c": 579.65,
+    "d": 0.0205,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "EMAMILTD",
     "n": "Emami Ltd.",
     "i": "Fast Moving Consumer Goods",
@@ -5457,7 +7167,27 @@
     "d": 0.0011,
     "b": "HOLD",
     "t": null,
-    "k": 0.434
+    "k": 0.437
+   },
+   {
+    "s": "EMCURE",
+    "n": "Emcure Pharmaceuticals Ltd.",
+    "i": "Healthcare",
+    "c": 2222.3,
+    "d": -0.0039,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.58
+   },
+   {
+    "s": "EMMVEE",
+    "n": "Emmvee Photovoltaic Power Ltd.",
+    "i": "Capital Goods",
+    "c": 242.9,
+    "d": -0.0166,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
    },
    {
     "s": "ENDURANCE",
@@ -5468,6 +7198,26 @@
     "b": "HOLD",
     "t": "NEAR",
     "k": 0.866
+   },
+   {
+    "s": "ENGINERSIN",
+    "n": "Engineers India Ltd.",
+    "i": "Construction",
+    "c": 299.75,
+    "d": -0.0254,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.411
+   },
+   {
+    "s": "ESCORTS",
+    "n": "Escorts Kubota Ltd.",
+    "i": "Capital Goods",
+    "c": 2470.4,
+    "d": -0.0183,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
    },
    {
     "s": "ETERNAL",
@@ -5497,7 +7247,7 @@
     "d": 0.0187,
     "b": "HOLD",
     "t": "NEAR",
-    "k": 0.783
+    "k": 0.786
    },
    {
     "s": "FEDERALBNK",
@@ -5510,6 +7260,26 @@
     "k": 0.111
    },
    {
+    "s": "FACT",
+    "n": "Fertilisers and Chemicals Travancore Ltd.",
+    "i": "Chemicals",
+    "c": 803.65,
+    "d": 0.0122,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "FINCABLES",
+    "n": "Finolex Cables Ltd.",
+    "i": "Capital Goods",
+    "c": 1130.2,
+    "d": -0.0419,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "FSL",
     "n": "Firstsource Solutions Ltd.",
     "i": "Services",
@@ -5518,6 +7288,46 @@
     "b": "HOLD",
     "t": null,
     "k": 0.554
+   },
+   {
+    "s": "FIVESTAR",
+    "n": "Five-Star Business Finance Ltd.",
+    "i": "Financial Services",
+    "c": 353.0,
+    "d": -0.0079,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "FORCEMOT",
+    "n": "Force Motors Ltd.",
+    "i": "Automobile and Auto Components",
+    "c": 25745.0,
+    "d": 0.0037,
+    "b": "BUY",
+    "t": "BUY",
+    "k": 1.0
+   },
+   {
+    "s": "FORTIS",
+    "n": "Fortis Healthcare Ltd.",
+    "i": "Healthcare",
+    "c": 882.0,
+    "d": -0.0121,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.333
+   },
+   {
+    "s": "FRACTAL",
+    "n": "Fractal Analytics Ltd.",
+    "i": "Information Technology",
+    "c": 835.95,
+    "d": 0.0107,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.227
    },
    {
     "s": "GAIL",
@@ -5545,6 +7355,26 @@
     "i": "Services",
     "c": 93.85,
     "d": 0.0099,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "GABRIEL",
+    "n": "Gabriel India Ltd.",
+    "i": "Automobile and Auto Components",
+    "c": 1469.1,
+    "d": -0.0024,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.273
+   },
+   {
+    "s": "GALLANTT",
+    "n": "Gallantt Ispat Ltd.",
+    "i": "Capital Goods",
+    "c": 545.8,
+    "d": -0.0116,
     "b": "HOLD",
     "t": null,
     "k": 0.0
@@ -5580,6 +7410,26 @@
     "k": 0.16
    },
    {
+    "s": "GLAND",
+    "n": "Gland Pharma Ltd.",
+    "i": "Healthcare",
+    "c": 3355.4,
+    "d": 0.0044,
+    "b": "HOLD",
+    "t": "NEAR",
+    "k": 0.977
+   },
+   {
+    "s": "GLAXO",
+    "n": "Glaxosmithkline Pharmaceuticals Ltd.",
+    "i": "Healthcare",
+    "c": 2857.8,
+    "d": -0.005,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.526
+   },
+   {
     "s": "GLENMARK",
     "n": "Glenmark Pharmaceuticals Ltd.",
     "i": "Healthcare",
@@ -5590,6 +7440,16 @@
     "k": 1.0
    },
    {
+    "s": "MEDANTA",
+    "n": "Global Health Ltd.",
+    "i": "Healthcare",
+    "c": 1522.0,
+    "d": -0.0119,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.4
+   },
+   {
     "s": "GPIL",
     "n": "Godawari Power & Ispat Ltd.",
     "i": "Capital Goods",
@@ -5598,6 +7458,16 @@
     "b": "HOLD",
     "t": null,
     "k": 0.0
+   },
+   {
+    "s": "GODFRYPHLP",
+    "n": "Godfrey Phillips India Ltd.",
+    "i": "Fast Moving Consumer Goods",
+    "c": 1717.0,
+    "d": 0.0018,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.533
    },
    {
     "s": "GODREJCP",
@@ -5620,6 +7490,26 @@
     "k": 0.027
    },
    {
+    "s": "GODREJPROP",
+    "n": "Godrej Properties Ltd.",
+    "i": "Realty",
+    "c": 1908.1,
+    "d": -0.0015,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.389
+   },
+   {
+    "s": "GRANULES",
+    "n": "Granules India Ltd.",
+    "i": "Healthcare",
+    "c": 864.9,
+    "d": 0.0278,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.133
+   },
+   {
     "s": "GRAPHITE",
     "n": "Graphite India Ltd.",
     "i": "Capital Goods",
@@ -5628,6 +7518,46 @@
     "b": "HOLD",
     "t": null,
     "k": 0.0
+   },
+   {
+    "s": "GRASIM",
+    "n": "Grasim Industries Ltd.",
+    "i": "Construction Materials",
+    "c": 3144.7,
+    "d": 0.007,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.08
+   },
+   {
+    "s": "GRAVITA",
+    "n": "Gravita India Ltd.",
+    "i": "Metals & Mining",
+    "c": 1459.9,
+    "d": -0.0269,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "GESHIP",
+    "n": "Great Eastern Shipping Co. Ltd.",
+    "i": "Services",
+    "c": 1553.0,
+    "d": -0.053,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.429
+   },
+   {
+    "s": "FLUOROCHEM",
+    "n": "Gujarat Fluorochemicals Ltd.",
+    "i": "Chemicals",
+    "c": 5565.2,
+    "d": -0.0039,
+    "b": "BUY",
+    "t": "BUY",
+    "k": 1.0
    },
    {
     "s": "GMDCLTD",
@@ -5640,6 +7570,16 @@
     "k": 0.0
    },
    {
+    "s": "HBLENGINE",
+    "n": "HBL Engineering Ltd.",
+    "i": "Capital Goods",
+    "c": 735.15,
+    "d": -0.0151,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "HCLTECH",
     "n": "HCL Technologies Ltd.",
     "i": "Information Technology",
@@ -5647,7 +7587,7 @@
     "d": 0.0051,
     "b": "HOLD",
     "t": "NEAR",
-    "k": 0.929
+    "k": 0.926
    },
    {
     "s": "HDBFS",
@@ -5658,6 +7598,16 @@
     "b": "HOLD",
     "t": null,
     "k": 0.0
+   },
+   {
+    "s": "HDFCAMC",
+    "n": "HDFC Asset Management Company Ltd.",
+    "i": "Financial Services",
+    "c": 2716.0,
+    "d": -0.0152,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.606
    },
    {
     "s": "HDFCBANK",
@@ -5677,7 +7627,17 @@
     "d": 0.0118,
     "b": "HOLD",
     "t": null,
-    "k": 0.623
+    "k": 0.626
+   },
+   {
+    "s": "HEGAM",
+    "n": "HEG Advanced Materials Ltd.",
+    "i": "Capital Goods",
+    "c": 336.6,
+    "d": -0.0483,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.777
    },
    {
     "s": "HFCL",
@@ -5710,6 +7670,16 @@
     "k": 0.0
    },
    {
+    "s": "HEXT",
+    "n": "Hexaware Technologies Ltd.",
+    "i": "Information Technology",
+    "c": 506.8,
+    "d": 0.0307,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.14
+   },
+   {
     "s": "HSCL",
     "n": "Himadri Speciality Chemical Ltd.",
     "i": "Chemicals",
@@ -5737,7 +7707,7 @@
     "d": 0.0035,
     "b": "HOLD",
     "t": "NEAR",
-    "k": 0.883
+    "k": 0.886
    },
    {
     "s": "HINDCOPPER",
@@ -5757,7 +7727,7 @@
     "d": 0.0115,
     "b": "HOLD",
     "t": null,
-    "k": 0.666
+    "k": 0.669
    },
    {
     "s": "HINDUNILVR",
@@ -5800,6 +7770,46 @@
     "k": 0.0
    },
    {
+    "s": "HONASA",
+    "n": "Honasa Consumer Ltd.",
+    "i": "Fast Moving Consumer Goods",
+    "c": 525.05,
+    "d": -0.0087,
+    "b": "HOLD",
+    "t": "NEAR",
+    "k": 0.711
+   },
+   {
+    "s": "HONAUT",
+    "n": "Honeywell Automation India Ltd.",
+    "i": "Capital Goods",
+    "c": 28400.0,
+    "d": -0.0105,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "HUDCO",
+    "n": "Housing & Urban Development Corporation Ltd.",
+    "i": "Financial Services",
+    "c": 153.57,
+    "d": 0.0216,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "HYUNDAI",
+    "n": "Hyundai Motor India Ltd.",
+    "i": "Automobile and Auto Components",
+    "c": 1968.2,
+    "d": 0.002,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "ICICIBANK",
     "n": "ICICI Bank Ltd.",
     "i": "Financial Services",
@@ -5808,6 +7818,26 @@
     "b": "BUY",
     "t": "BUY",
     "k": 1.0
+   },
+   {
+    "s": "ICICILIFE",
+    "n": "ICICI Life Insurance Ltd.",
+    "i": "Financial Services",
+    "c": 463.5,
+    "d": -0.0011,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "ICICIGI",
+    "n": "ICICI Lombard General Insurance Company Ltd.",
+    "i": "Financial Services",
+    "c": 1659.5,
+    "d": -0.0087,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.414
    },
    {
     "s": "ICICIAMC",
@@ -5840,11 +7870,41 @@
     "k": 0.486
    },
    {
+    "s": "IFCI",
+    "n": "IFCI Ltd.",
+    "i": "Financial Services",
+    "c": 53.06,
+    "d": -0.0218,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "IIFL",
     "n": "IIFL Finance Ltd.",
     "i": "Financial Services",
     "c": 525.8,
     "d": -0.0123,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "INOXINDIA",
+    "n": "INOX India Ltd.",
+    "i": "Capital Goods",
+    "c": 2391.3,
+    "d": 0.0046,
+    "b": "BUY",
+    "t": "BUY",
+    "k": 1.0
+   },
+   {
+    "s": "IRB",
+    "n": "IRB Infrastructure Developers Ltd.",
+    "i": "Construction",
+    "c": 16.25,
+    "d": 0.0112,
     "b": "HOLD",
     "t": null,
     "k": 0.0
@@ -5877,7 +7937,37 @@
     "d": -0.005,
     "b": "HOLD",
     "t": "NEAR",
-    "k": 0.889
+    "k": 0.891
+   },
+   {
+    "s": "ITI",
+    "n": "ITI Ltd.",
+    "i": "Telecommunication",
+    "c": 253.05,
+    "d": -0.0082,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.123
+   },
+   {
+    "s": "INDIACEM",
+    "n": "India Cements Ltd.",
+    "i": "Construction Materials",
+    "c": 275.2,
+    "d": -0.0133,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "INDIAMART",
+    "n": "Indiamart Intermesh Ltd.",
+    "i": "Consumer Services",
+    "c": 1487.0,
+    "d": -0.0122,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
    },
    {
     "s": "INDIANB",
@@ -5917,7 +8007,7 @@
     "d": 0.0005,
     "b": "HOLD",
     "t": null,
-    "k": 0.6
+    "k": 0.603
    },
    {
     "s": "IOB",
@@ -5970,6 +8060,26 @@
     "k": 0.0
    },
    {
+    "s": "INDUSTOWER",
+    "n": "Indus Towers Ltd.",
+    "i": "Telecommunication",
+    "c": 381.15,
+    "d": 0.0099,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "INDUSINDBK",
+    "n": "IndusInd Bank Ltd.",
+    "i": "Financial Services",
+    "c": 963.7,
+    "d": -0.0226,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.663
+   },
+   {
     "s": "NAUKRI",
     "n": "Info Edge (India) Ltd.",
     "i": "Consumer Services",
@@ -6000,6 +8110,26 @@
     "k": 0.0
    },
    {
+    "s": "INTELLECT",
+    "n": "Intellect Design Arena Ltd.",
+    "i": "Information Technology",
+    "c": 532.65,
+    "d": -0.0044,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "INDIGO",
+    "n": "InterGlobe Aviation Ltd.",
+    "i": "Services",
+    "c": 5793.0,
+    "d": 0.0089,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.657
+   },
+   {
     "s": "IGIL",
     "n": "International Gemological Institute Ltd.",
     "i": "Services",
@@ -6020,6 +8150,26 @@
     "k": 0.0
    },
    {
+    "s": "IPCALAB",
+    "n": "Ipca Laboratories Ltd.",
+    "i": "Healthcare",
+    "c": 1784.3,
+    "d": 0.0094,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "JKCEMENT",
+    "n": "J.K. Cement Ltd.",
+    "i": "Construction Materials",
+    "c": 5112.0,
+    "d": 0.0024,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.08
+   },
+   {
     "s": "JBMA",
     "n": "JBM Auto Ltd.",
     "i": "Automobile and Auto Components",
@@ -6038,6 +8188,16 @@
     "b": "HOLD",
     "t": null,
     "k": 0.683
+   },
+   {
+    "s": "JMFINANCIL",
+    "n": "JM Financial Ltd.",
+    "i": "Financial Services",
+    "c": 110.03,
+    "d": -0.0015,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
    },
    {
     "s": "JSWCEMENT",
@@ -6110,11 +8270,31 @@
     "k": 0.203
    },
    {
+    "s": "JINDALSAW",
+    "n": "Jindal Saw Ltd.",
+    "i": "Capital Goods",
+    "c": 238.09,
+    "d": 0.0257,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "JSL",
     "n": "Jindal Stainless Ltd.",
     "i": "Metals & Mining",
     "c": 684.0,
     "d": -0.0101,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "JINDALSTEL",
+    "n": "Jindal Steel Ltd.",
+    "i": "Metals & Mining",
+    "c": 1089.7,
+    "d": -0.0097,
     "b": "HOLD",
     "t": null,
     "k": 0.0
@@ -6140,6 +8320,26 @@
     "k": 0.0
    },
    {
+    "s": "JUBLINGREA",
+    "n": "Jubilant Ingrevia Ltd.",
+    "i": "Chemicals",
+    "c": 565.5,
+    "d": -0.0195,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "JWL",
+    "n": "Jupiter Wagons Ltd.",
+    "i": "Capital Goods",
+    "c": 198.99,
+    "d": -0.0063,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "JYOTICNC",
     "n": "Jyoti CNC Automation Ltd.",
     "i": "Capital Goods",
@@ -6148,6 +8348,16 @@
     "b": "HOLD",
     "t": "NEAR",
     "k": 0.763
+   },
+   {
+    "s": "KPRMILL",
+    "n": "K.P.R. Mill Ltd.",
+    "i": "Textiles",
+    "c": 1237.8,
+    "d": -0.009,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.674
    },
    {
     "s": "KEI",
@@ -6170,6 +8380,36 @@
     "k": 0.067
    },
    {
+    "s": "KSB",
+    "n": "KSB Ltd.",
+    "i": "Capital Goods",
+    "c": 616.95,
+    "d": -0.0192,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "KAJARIACER",
+    "n": "Kajaria Ceramics Ltd.",
+    "i": "Consumer Durables",
+    "c": 1109.8,
+    "d": -0.0008,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "KPIL",
+    "n": "Kalpataru Projects International Ltd.",
+    "i": "Construction",
+    "c": 1284.8,
+    "d": -0.0119,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "KALYANKJIL",
     "n": "Kalyan Jewellers India Ltd.",
     "i": "Consumer Durables",
@@ -6190,11 +8430,41 @@
     "k": 0.007
    },
    {
+    "s": "KAYNES",
+    "n": "Kaynes Technology India Ltd.",
+    "i": "Capital Goods",
+    "c": 2622.0,
+    "d": -0.0135,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "KEC",
     "n": "Kec International Ltd.",
     "i": "Construction",
     "c": 297.9,
     "d": -0.0052,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "KFINTECH",
+    "n": "Kfin Technologies Ltd.",
+    "i": "Financial Services",
+    "c": 984.1,
+    "d": -0.0314,
+    "b": "HOLD",
+    "t": "NEAR",
+    "k": 0.786
+   },
+   {
+    "s": "KIRLOSBROS",
+    "n": "Kirloskar Brothers Ltd.",
+    "i": "Capital Goods",
+    "c": 1626.4,
+    "d": 0.0147,
     "b": "HOLD",
     "t": null,
     "k": 0.0
@@ -6220,6 +8490,16 @@
     "k": 1.0
    },
    {
+    "s": "KIMS",
+    "n": "Krishna Institute of Medical Sciences Ltd.",
+    "i": "Healthcare",
+    "c": 748.95,
+    "d": -0.0203,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.334
+   },
+   {
     "s": "LTF",
     "n": "L&T Finance Ltd.",
     "i": "Financial Services",
@@ -6228,6 +8508,26 @@
     "b": "HOLD",
     "t": null,
     "k": 0.0
+   },
+   {
+    "s": "LTTS",
+    "n": "L&T Technology Services Ltd.",
+    "i": "Information Technology",
+    "c": 4476.1,
+    "d": 0.0188,
+    "b": "BUY",
+    "t": "BUY",
+    "k": 1.0
+   },
+   {
+    "s": "LGEINDIA",
+    "n": "LG Electronics India Ltd.",
+    "i": "Consumer Durables",
+    "c": 1764.3,
+    "d": 0.0051,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.2
    },
    {
     "s": "LICHSGFIN",
@@ -6267,7 +8567,7 @@
     "d": 0.0205,
     "b": "HOLD",
     "t": "NEAR",
-    "k": 0.729
+    "k": 0.731
    },
    {
     "s": "LAURUSLABS",
@@ -6277,7 +8577,27 @@
     "d": 0.0186,
     "b": "HOLD",
     "t": "NEAR",
-    "k": 0.997
+    "k": 0.994
+   },
+   {
+    "s": "LEMONTREE",
+    "n": "Lemon Tree Hotels Ltd.",
+    "i": "Consumer Services",
+    "c": 123.29,
+    "d": -0.0061,
+    "b": "BUY",
+    "t": "BUY",
+    "k": 1.0
+   },
+   {
+    "s": "LENSKART",
+    "n": "Lenskart Solutions Ltd.",
+    "i": "Consumer Services",
+    "c": 727.45,
+    "d": 0.0203,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
    },
    {
     "s": "LICI",
@@ -6290,6 +8610,26 @@
     "k": 0.253
    },
    {
+    "s": "LINDEINDIA",
+    "n": "Linde India Ltd.",
+    "i": "Chemicals",
+    "c": 6416.0,
+    "d": 0.0064,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.111
+   },
+   {
+    "s": "LLOYDSME",
+    "n": "Lloyds Metals And Energy Ltd.",
+    "i": "Metals & Mining",
+    "c": 1588.7,
+    "d": 0.0085,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "LODHA",
     "n": "Lodha Developers Ltd.",
     "i": "Realty",
@@ -6297,7 +8637,37 @@
     "d": -0.0089,
     "b": "HOLD",
     "t": null,
-    "k": 0.263
+    "k": 0.266
+   },
+   {
+    "s": "LUPIN",
+    "n": "Lupin Ltd.",
+    "i": "Healthcare",
+    "c": 2100.1,
+    "d": -0.007,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.027
+   },
+   {
+    "s": "MMTC",
+    "n": "MMTC Ltd.",
+    "i": "Services",
+    "c": 50.47,
+    "d": -0.023,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "MRF",
+    "n": "MRF Ltd.",
+    "i": "Automobile and Auto Components",
+    "c": 131280.0,
+    "d": 0.0091,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.451
    },
    {
     "s": "MTARTECH",
@@ -6308,6 +8678,16 @@
     "b": "HOLD",
     "t": null,
     "k": 0.12
+   },
+   {
+    "s": "MGL",
+    "n": "Mahanagar Gas Ltd.",
+    "i": "Oil Gas & Consumable Fuels",
+    "c": 1110.2,
+    "d": -0.0067,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
    },
    {
     "s": "M&MFIN",
@@ -6360,6 +8740,16 @@
     "k": 1.0
    },
    {
+    "s": "MARICO",
+    "n": "Marico Ltd.",
+    "i": "Fast Moving Consumer Goods",
+    "c": 955.0,
+    "d": 0.016,
+    "b": "BUY",
+    "t": "BUY",
+    "k": 1.0
+   },
+   {
     "s": "MARUTI",
     "n": "Maruti Suzuki India Ltd.",
     "i": "Automobile and Auto Components",
@@ -6368,6 +8758,26 @@
     "b": "HOLD",
     "t": "NEAR",
     "k": 0.729
+   },
+   {
+    "s": "MFSL",
+    "n": "Max Financial Services Ltd.",
+    "i": "Financial Services",
+    "c": 1412.4,
+    "d": 0.0,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "MAXHEALTH",
+    "n": "Max Healthcare Institute Ltd.",
+    "i": "Healthcare",
+    "c": 1096.4,
+    "d": 0.0019,
+    "b": "HOLD",
+    "t": "NEAR",
+    "k": 0.78
    },
    {
     "s": "MAZDOCK",
@@ -6408,6 +8818,26 @@
     "b": "HOLD",
     "t": "NEAR",
     "k": 0.874
+   },
+   {
+    "s": "MOTILALOFS",
+    "n": "Motilal Oswal Financial Services Ltd.",
+    "i": "Financial Services",
+    "c": 1304.8,
+    "d": -0.0036,
+    "b": "BUY",
+    "t": "BUY",
+    "k": 1.0
+   },
+   {
+    "s": "MPHASIS",
+    "n": "MphasiS Ltd.",
+    "i": "Information Technology",
+    "c": 2524.8,
+    "d": 0.0433,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.207
    },
    {
     "s": "MCX",
@@ -6460,6 +8890,16 @@
     "k": 0.0
    },
    {
+    "s": "NHPC",
+    "n": "NHPC Ltd.",
+    "i": "Power",
+    "c": 76.21,
+    "d": -0.0073,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "NLCINDIA",
     "n": "NLC India Ltd.",
     "i": "Power",
@@ -6490,6 +8930,16 @@
     "k": 0.0
    },
    {
+    "s": "NTPCGREEN",
+    "n": "NTPC Green Energy Ltd.",
+    "i": "Power",
+    "c": 81.13,
+    "d": 0.0028,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "NTPC",
     "n": "NTPC Ltd.",
     "i": "Power",
@@ -6507,7 +8957,67 @@
     "d": -0.0094,
     "b": "HOLD",
     "t": "NEAR",
-    "k": 0.969
+    "k": 0.971
+   },
+   {
+    "s": "NATIONALUM",
+    "n": "National Aluminium Co. Ltd.",
+    "i": "Metals & Mining",
+    "c": 298.5,
+    "d": 0.0025,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "NAVA",
+    "n": "Nava Ltd.",
+    "i": "Power",
+    "c": 532.05,
+    "d": -0.0076,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "NAVINFLUOR",
+    "n": "Navin Fluorine International Ltd.",
+    "i": "Chemicals",
+    "c": 11776.0,
+    "d": 0.0043,
+    "b": "BUY",
+    "t": "BUY",
+    "k": 1.0
+   },
+   {
+    "s": "NESTLEIND",
+    "n": "Nestle India Ltd.",
+    "i": "Fast Moving Consumer Goods",
+    "c": 1288.8,
+    "d": 0.0012,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "NETWEB",
+    "n": "Netweb Technologies India Ltd.",
+    "i": "Information Technology",
+    "c": 4410.7,
+    "d": 0.0052,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "NEULANDLAB",
+    "n": "Neuland Laboratories Ltd.",
+    "i": "Healthcare",
+    "c": 23290.0,
+    "d": 0.0078,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.574
    },
    {
     "s": "NAM-INDIA",
@@ -6515,6 +9025,16 @@
     "i": "Financial Services",
     "c": 1048.4,
     "d": -0.0121,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "NUVAMA",
+    "n": "Nuvama Wealth Management Ltd.",
+    "i": "Financial Services",
+    "c": 1770.2,
+    "d": -0.0084,
     "b": "HOLD",
     "t": null,
     "k": 0.0
@@ -6528,6 +9048,16 @@
     "b": "HOLD",
     "t": null,
     "k": 0.32
+   },
+   {
+    "s": "OBEROIRLTY",
+    "n": "Oberoi Realty Ltd.",
+    "i": "Realty",
+    "c": 1865.0,
+    "d": -0.0211,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.586
    },
    {
     "s": "ONGC",
@@ -6560,6 +9090,16 @@
     "k": 0.0
    },
    {
+    "s": "OLECTRA",
+    "n": "Olectra Greentech Ltd.",
+    "i": "Automobile and Auto Components",
+    "c": 987.35,
+    "d": -0.006,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "PAYTM",
     "n": "One 97 Communications Ltd.",
     "i": "Financial Services",
@@ -6580,6 +9120,16 @@
     "k": 0.0
    },
    {
+    "s": "OFSS",
+    "n": "Oracle Financial Services Software Ltd.",
+    "i": "Information Technology",
+    "c": 9573.0,
+    "d": 0.0077,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "POLICYBZR",
     "n": "PB Fintech Ltd.",
     "i": "Financial Services",
@@ -6588,6 +9138,16 @@
     "b": "HOLD",
     "t": null,
     "k": 0.167
+   },
+   {
+    "s": "PCBL",
+    "n": "PCBL Chemical Ltd.",
+    "i": "Chemicals",
+    "c": 260.9,
+    "d": -0.0117,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
    },
    {
     "s": "PGEL",
@@ -6610,6 +9170,16 @@
     "k": 0.0
    },
    {
+    "s": "PNBHOUSING",
+    "n": "PNB Housing Finance Ltd.",
+    "i": "Financial Services",
+    "c": 1122.5,
+    "d": 0.0038,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.111
+   },
+   {
     "s": "PTCIL",
     "n": "PTC Industries Ltd.",
     "i": "Capital Goods",
@@ -6617,7 +9187,17 @@
     "d": -0.0042,
     "b": "HOLD",
     "t": null,
-    "k": 0.546
+    "k": 0.549
+   },
+   {
+    "s": "PVRINOX",
+    "n": "PVR INOX Ltd.",
+    "i": "Media Entertainment & Publication",
+    "c": 1672.8,
+    "d": -0.0099,
+    "b": "BUY",
+    "t": "BUY",
+    "k": 1.0
    },
    {
     "s": "PAGEIND",
@@ -6625,6 +9205,16 @@
     "i": "Textiles",
     "c": 31200.0,
     "d": -0.0142,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "PARADEEP",
+    "n": "Paradeep Phosphates Ltd.",
+    "i": "Chemicals",
+    "c": 146.57,
+    "d": -0.0127,
     "b": "HOLD",
     "t": null,
     "k": 0.0
@@ -6670,11 +9260,41 @@
     "k": 1.0
    },
    {
+    "s": "PWL",
+    "n": "Physicswallah Ltd.",
+    "i": "Consumer Services",
+    "c": 145.32,
+    "d": -0.0008,
+    "b": "HOLD",
+    "t": "NEAR",
+    "k": 0.766
+   },
+   {
+    "s": "PIDILITIND",
+    "n": "Pidilite Industries Ltd.",
+    "i": "Chemicals",
+    "c": 1636.0,
+    "d": -0.0053,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.113
+   },
+   {
     "s": "PINELABS",
     "n": "Pine Labs Ltd.",
     "i": "Financial Services",
     "c": 160.66,
     "d": -0.0124,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "PIRAMALFIN",
+    "n": "Piramal Finance Ltd.",
+    "i": "Financial Services",
+    "c": 1815.5,
+    "d": 0.0161,
     "b": "HOLD",
     "t": null,
     "k": 0.0
@@ -6688,6 +9308,16 @@
     "b": "BUY",
     "t": "BUY",
     "k": 1.0
+   },
+   {
+    "s": "POLYMED",
+    "n": "Poly Medicure Ltd.",
+    "i": "Healthcare",
+    "c": 1661.6,
+    "d": 0.0321,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
    },
    {
     "s": "POLYCAB",
@@ -6730,6 +9360,46 @@
     "k": 0.0
    },
    {
+    "s": "PREMIERENE",
+    "n": "Premier Energies Ltd.",
+    "i": "Capital Goods",
+    "c": 788.65,
+    "d": -0.0106,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "PRESTIGE",
+    "n": "Prestige Estates Projects Ltd.",
+    "i": "Realty",
+    "c": 1739.4,
+    "d": -0.031,
+    "b": "HOLD",
+    "t": "NEAR",
+    "k": 0.811
+   },
+   {
+    "s": "PFOCUS",
+    "n": "Prime Focus Ltd.",
+    "i": "Media Entertainment & Publication",
+    "c": 241.07,
+    "d": -0.015,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "PRIVISCL",
+    "n": "Privi Speciality Chemicals Ltd.",
+    "i": "Chemicals",
+    "c": 3957.0,
+    "d": 0.0099,
+    "b": "HOLD",
+    "t": "NEAR",
+    "k": 0.929
+   },
+   {
     "s": "PNB",
     "n": "Punjab National Bank",
     "i": "Financial Services",
@@ -6738,6 +9408,16 @@
     "b": "BUY",
     "t": "BUY",
     "k": 1.0
+   },
+   {
+    "s": "RRKABEL",
+    "n": "R R Kabel Ltd.",
+    "i": "Capital Goods",
+    "c": 1600.0,
+    "d": -0.0061,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
    },
    {
     "s": "RBLBANK",
@@ -6755,6 +9435,16 @@
     "i": "Financial Services",
     "c": 284.75,
     "d": -0.0042,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "RHIM",
+    "n": "RHI MAGNESITA INDIA LTD.",
+    "i": "Capital Goods",
+    "c": 349.1,
+    "d": 0.0063,
     "b": "HOLD",
     "t": null,
     "k": 0.0
@@ -6800,6 +9490,16 @@
     "k": 0.0
    },
    {
+    "s": "RAINBOW",
+    "n": "Rainbow Childrens Medicare Ltd.",
+    "i": "Healthcare",
+    "c": 1299.2,
+    "d": -0.0279,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "RKFORGE",
     "n": "Ramkrishna Forgings Ltd.",
     "i": "Automobile and Auto Components",
@@ -6807,7 +9507,7 @@
     "d": 0.0693,
     "b": "HOLD",
     "t": null,
-    "k": 0.643
+    "k": 0.64
    },
    {
     "s": "REDINGTON",
@@ -6840,6 +9540,16 @@
     "k": 0.0
    },
    {
+    "s": "RUBICON",
+    "n": "Rubicon Research Ltd.",
+    "i": "Healthcare",
+    "c": 2051.2,
+    "d": 0.026,
+    "b": "HOLD",
+    "t": "NEAR",
+    "k": 0.954
+   },
+   {
     "s": "SBICARD",
     "n": "SBI Cards and Payment Services Ltd.",
     "i": "Financial Services",
@@ -6850,6 +9560,16 @@
     "k": 0.0
    },
    {
+    "s": "SBILIFE",
+    "n": "SBI Life Insurance Company Ltd.",
+    "i": "Financial Services",
+    "c": 1813.0,
+    "d": 0.022,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.346
+   },
+   {
     "s": "SJVN",
     "n": "SJVN Ltd.",
     "i": "Power",
@@ -6858,6 +9578,16 @@
     "b": "HOLD",
     "t": null,
     "k": 0.0
+   },
+   {
+    "s": "SHRIPISTON",
+    "n": "SPR Auto Technologies Ltd.",
+    "i": "Automobile and Auto Components",
+    "c": 4737.9,
+    "d": 0.0814,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.107
    },
    {
     "s": "SRF",
@@ -6875,6 +9605,26 @@
     "i": "Information Technology",
     "c": 44.42,
     "d": 0.0048,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "SAILIFE",
+    "n": "Sai Life Sciences Ltd.",
+    "i": "Healthcare",
+    "c": 2076.3,
+    "d": 0.0231,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.66
+   },
+   {
+    "s": "SAMMAANCAP",
+    "n": "Sammaan Capital Ltd.",
+    "i": "Financial Services",
+    "c": 130.54,
+    "d": -0.0015,
     "b": "HOLD",
     "t": null,
     "k": 0.0
@@ -6900,6 +9650,36 @@
     "k": 1.0
    },
    {
+    "s": "SARDAEN",
+    "n": "Sarda Energy and Minerals Ltd.",
+    "i": "Metals & Mining",
+    "c": 449.9,
+    "d": -0.0022,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "SCHAEFFLER",
+    "n": "Schaeffler India Ltd.",
+    "i": "Automobile and Auto Components",
+    "c": 3774.6,
+    "d": -0.0012,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.06
+   },
+   {
+    "s": "SCHNEIDER",
+    "n": "Schneider Electric Infrastructure Ltd.",
+    "i": "Capital Goods",
+    "c": 1068.9,
+    "d": -0.0173,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "SCI",
     "n": "Shipping Corporation of India Ltd.",
     "i": "Services",
@@ -6908,6 +9688,16 @@
     "b": "HOLD",
     "t": null,
     "k": 0.0
+   },
+   {
+    "s": "SHREECEM",
+    "n": "Shree Cement Ltd.",
+    "i": "Construction Materials",
+    "c": 23735.0,
+    "d": -0.0063,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.191
    },
    {
     "s": "SHRIRAMFIN",
@@ -6920,11 +9710,61 @@
     "k": 0.0
    },
    {
+    "s": "SHYAMMETL",
+    "n": "Shyam Metalics and Energy Ltd.",
+    "i": "Capital Goods",
+    "c": 1288.0,
+    "d": -0.0242,
+    "b": "BUY",
+    "t": "BUY",
+    "k": 1.0
+   },
+   {
+    "s": "ENRIN",
+    "n": "Siemens Energy India Ltd.",
+    "i": "Capital Goods",
+    "c": 3410.0,
+    "d": 0.0059,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.611
+   },
+   {
     "s": "SIEMENS",
     "n": "Siemens Ltd.",
     "i": "Capital Goods",
     "c": 3701.6,
     "d": 0.0014,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "SIGNATURE",
+    "n": "Signatureglobal (India) Ltd.",
+    "i": "Realty",
+    "c": 836.75,
+    "d": -0.0244,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.437
+   },
+   {
+    "s": "SOBHA",
+    "n": "Sobha Ltd.",
+    "i": "Realty",
+    "c": 1274.6,
+    "d": -0.0103,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.594
+   },
+   {
+    "s": "SOLARINDS",
+    "n": "Solar Industries India Ltd.",
+    "i": "Chemicals",
+    "c": 20100.0,
+    "d": 0.0113,
     "b": "HOLD",
     "t": null,
     "k": 0.0
@@ -6937,7 +9777,17 @@
     "d": 0.0194,
     "b": "HOLD",
     "t": "NEAR",
-    "k": 0.851
+    "k": 0.849
+   },
+   {
+    "s": "STARHEALTH",
+    "n": "Star Health and Allied Insurance Company Ltd.",
+    "i": "Financial Services",
+    "c": 614.4,
+    "d": -0.0004,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.331
    },
    {
     "s": "SBIN",
@@ -6947,7 +9797,7 @@
     "d": -0.0068,
     "b": "HOLD",
     "t": "NEAR",
-    "k": 0.914
+    "k": 0.917
    },
    {
     "s": "SAIL",
@@ -6970,6 +9820,16 @@
     "k": 0.0
    },
    {
+    "s": "SUMICHEM",
+    "n": "Sumitomo Chemical India Ltd.",
+    "i": "Chemicals",
+    "c": 341.15,
+    "d": -0.0204,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "SUNPHARMA",
     "n": "Sun Pharmaceutical Industries Ltd.",
     "i": "Healthcare",
@@ -6977,7 +9837,7 @@
     "d": 0.0259,
     "b": "HOLD",
     "t": "NEAR",
-    "k": 0.863
+    "k": 0.866
    },
    {
     "s": "SUNTV",
@@ -6995,6 +9855,16 @@
     "i": "Financial Services",
     "c": 4214.5,
     "d": -0.0108,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "SUPREMEIND",
+    "n": "Supreme Industries Ltd.",
+    "i": "Capital Goods",
+    "c": 2995.0,
+    "d": -0.0123,
     "b": "HOLD",
     "t": null,
     "k": 0.0
@@ -7030,6 +9900,16 @@
     "k": 0.193
    },
    {
+    "s": "SYNGENE",
+    "n": "Syngene International Ltd.",
+    "i": "Healthcare",
+    "c": 453.6,
+    "d": -0.0057,
+    "b": "BUY",
+    "t": "BUY",
+    "k": 1.0
+   },
+   {
     "s": "SYRMA",
     "n": "Syrma SGS Technology Ltd.",
     "i": "Capital Goods",
@@ -7038,6 +9918,16 @@
     "b": "HOLD",
     "t": null,
     "k": 0.073
+   },
+   {
+    "s": "TBOTEK",
+    "n": "TBO Tek Ltd.",
+    "i": "Consumer Services",
+    "c": 1518.2,
+    "d": 0.0038,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
    },
    {
     "s": "TDPOWERSYS",
@@ -7057,7 +9947,7 @@
     "d": 0.0194,
     "b": "HOLD",
     "t": null,
-    "k": 0.337
+    "k": 0.34
    },
    {
     "s": "TATACAP",
@@ -7077,7 +9967,17 @@
     "d": -0.0466,
     "b": "HOLD",
     "t": "NEAR",
-    "k": 0.983
+    "k": 0.986
+   },
+   {
+    "s": "TATACOMM",
+    "n": "Tata Communications Ltd.",
+    "i": "Telecommunication",
+    "c": 1825.9,
+    "d": -0.031,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.2
    },
    {
     "s": "TCS",
@@ -7090,6 +9990,16 @@
     "k": 0.826
    },
    {
+    "s": "TATACONSUM",
+    "n": "Tata Consumer Products Ltd.",
+    "i": "Fast Moving Consumer Goods",
+    "c": 1144.4,
+    "d": 0.0004,
+    "b": "HOLD",
+    "t": "NEAR",
+    "k": 0.834
+   },
+   {
     "s": "TATAELXSI",
     "n": "Tata Elxsi Ltd.",
     "i": "Information Technology",
@@ -7098,6 +10008,16 @@
     "b": "HOLD",
     "t": null,
     "k": 0.429
+   },
+   {
+    "s": "TATAINVEST",
+    "n": "Tata Investment Corporation Ltd.",
+    "i": "Financial Services",
+    "c": 603.05,
+    "d": -0.0234,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.107
    },
    {
     "s": "TMCV",
@@ -7170,6 +10090,26 @@
     "k": 1.0
    },
    {
+    "s": "TECHNOE",
+    "n": "Techno Electric & Engineering Company Ltd.",
+    "i": "Construction",
+    "c": 946.35,
+    "d": -0.0076,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "TEGA",
+    "n": "Tega Industries Ltd.",
+    "i": "Capital Goods",
+    "c": 1536.0,
+    "d": -0.0063,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "TEJASNET",
     "n": "Tejas Networks Ltd.",
     "i": "Telecommunication",
@@ -7210,6 +10150,46 @@
     "k": 0.0
    },
    {
+    "s": "RAMCOCEM",
+    "n": "The Ramco Cements Ltd.",
+    "i": "Construction Materials",
+    "c": 772.95,
+    "d": -0.0165,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "THERMAX",
+    "n": "Thermax Ltd.",
+    "i": "Capital Goods",
+    "c": 2701.6,
+    "d": 0.009,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "TIMKEN",
+    "n": "Timken India Ltd.",
+    "i": "Capital Goods",
+    "c": 3036.4,
+    "d": 0.0059,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "TITAGARH",
+    "n": "Titagarh Rail Systems Ltd.",
+    "i": "Capital Goods",
+    "c": 712.3,
+    "d": -0.0084,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "TITAN",
     "n": "Titan Company Ltd.",
     "i": "Consumer Durables",
@@ -7218,6 +10198,16 @@
     "b": "HOLD",
     "t": null,
     "k": 0.0
+   },
+   {
+    "s": "TORNTPHARM",
+    "n": "Torrent Pharmaceuticals Ltd.",
+    "i": "Healthcare",
+    "c": 5106.5,
+    "d": 0.0027,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.669
    },
    {
     "s": "TORNTPOWER",
@@ -7230,6 +10220,16 @@
     "k": 0.0
    },
    {
+    "s": "TARIL",
+    "n": "Transformers And Rectifiers (India) Ltd.",
+    "i": "Capital Goods",
+    "c": 284.4,
+    "d": -0.0113,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "TRENT",
     "n": "Trent Ltd.",
     "i": "Consumer Services",
@@ -7237,7 +10237,7 @@
     "d": 0.0127,
     "b": "HOLD",
     "t": "NEAR",
-    "k": 0.989
+    "k": 0.991
    },
    {
     "s": "TRIDENT",
@@ -7248,6 +10248,16 @@
     "b": "BUY",
     "t": "BUY",
     "k": 1.0
+   },
+   {
+    "s": "TRITURBINE",
+    "n": "Triveni Turbine Ltd.",
+    "i": "Capital Goods",
+    "c": 464.65,
+    "d": -0.0119,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
    },
    {
     "s": "TIINDIA",
@@ -7290,6 +10300,16 @@
     "k": 0.0
    },
    {
+    "s": "UTIAMC",
+    "n": "UTI Asset Management Company Ltd.",
+    "i": "Financial Services",
+    "c": 821.25,
+    "d": -0.022,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "ULTRACEMCO",
     "n": "UltraTech Cement Ltd.",
     "i": "Construction Materials",
@@ -7297,7 +10317,7 @@
     "d": -0.0088,
     "b": "HOLD",
     "t": null,
-    "k": 0.563
+    "k": 0.566
    },
    {
     "s": "UNIONBANK",
@@ -7308,6 +10328,16 @@
     "b": "BUY",
     "t": "BUY",
     "k": 1.0
+   },
+   {
+    "s": "UBL",
+    "n": "United Breweries Ltd.",
+    "i": "Fast Moving Consumer Goods",
+    "c": 1307.5,
+    "d": 0.0023,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
    },
    {
     "s": "UNITDSPR",
@@ -7410,6 +10440,16 @@
     "k": 0.0
    },
    {
+    "s": "VIJAYA",
+    "n": "Vijaya Diagnostic Centre Ltd.",
+    "i": "Healthcare",
+    "c": 1585.4,
+    "d": -0.0287,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.674
+   },
+   {
     "s": "VMM",
     "n": "Vishal Mega Mart Ltd.",
     "i": "Consumer Services",
@@ -7430,14 +10470,54 @@
     "k": 0.0
    },
    {
+    "s": "VOLTAS",
+    "n": "Voltas Ltd.",
+    "i": "Consumer Durables",
+    "c": 1235.2,
+    "d": -0.0009,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.323
+   },
+   {
+    "s": "WAAREEENER",
+    "n": "Waaree Energies Ltd.",
+    "i": "Capital Goods",
+    "c": 2347.0,
+    "d": -0.0122,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "WELCORP",
+    "n": "Welspun Corp Ltd.",
+    "i": "Capital Goods",
+    "c": 2213.2,
+    "d": 0.025,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
     "s": "WELSPUNLIV",
     "n": "Welspun Living Ltd.",
     "i": "Textiles",
     "c": 291.1,
     "d": 0.0228,
     "b": "HOLD",
-    "t": "NEAR",
-    "k": 0.7
+    "t": null,
+    "k": 0.697
+   },
+   {
+    "s": "WHIRLPOOL",
+    "n": "Whirlpool of India Ltd.",
+    "i": "Consumer Durables",
+    "c": 804.15,
+    "d": -0.029,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
    },
    {
     "s": "WIPRO",
@@ -7517,7 +10597,27 @@
     "d": 0.0079,
     "b": "HOLD",
     "t": null,
-    "k": 0.474
+    "k": 0.477
+   },
+   {
+    "s": "ZYDUSWELL",
+    "n": "Zydus Wellness Ltd.",
+    "i": "Fast Moving Consumer Goods",
+    "c": 424.3,
+    "d": -0.0076,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
+   },
+   {
+    "s": "ECLERX",
+    "n": "eClerx Services Ltd.",
+    "i": "Services",
+    "c": 1548.3,
+    "d": 0.0005,
+    "b": "HOLD",
+    "t": null,
+    "k": 0.0
    }
   ],
   "scans": [
@@ -7530,10 +10630,12 @@
     "error": null,
     "matches": [
      "DELHIVERY",
+     "GRANULES",
      "HDFCLIFE",
      "LT",
      "POONAWALLA",
      "RKFORGE",
+     "SHRIPISTON",
      "SWIGGY"
     ]
    },
@@ -7546,11 +10648,16 @@
     "error": null,
     "matches": [
      "ASTERDM",
+     "AVANTIFEED",
+     "BIOCON",
      "COROMANDEL",
      "GLENMARK",
+     "GRANULES",
      "LT",
      "PPLPHARMA",
+     "PRIVISCL",
      "RKFORGE",
+     "SHRIPISTON",
      "SUNPHARMA"
     ]
    },
@@ -7563,7 +10670,11 @@
     "error": null,
     "matches": [
      "BHEL",
+     "CEMPRO",
+     "LENSKART",
+     "MPHASIS",
      "PGEL",
+     "SBILIFE",
      "TVSMOTOR"
     ]
    },
@@ -7574,7 +10685,10 @@
     "source": "",
     "note": "opens more than 2% above yesterday's high and volume is at least twice its 20-day average",
     "error": null,
-    "matches": []
+    "matches": [
+     "AVANTIFEED",
+     "ELGIEQUIP"
+    ]
    },
    {
     "id": "golden_cross",
@@ -7585,6 +10699,7 @@
     "error": null,
     "matches": [
      "BANKBARODA",
+     "FORCEMOT",
      "INFY",
      "NH",
      "SUNPHARMA"
@@ -7604,7 +10719,10 @@
      "LAURUSLABS",
      "MANKIND",
      "PPLPHARMA",
-     "RKFORGE"
+     "PRIVISCL",
+     "RKFORGE",
+     "RUBICON",
+     "SAILIFE"
     ]
    },
    {
@@ -7619,10 +10737,14 @@
      "AUROPHARMA",
      "BAJAJFINSV",
      "EICHERMOT",
+     "MEDANTA",
      "GODREJIND",
+     "GRASIM",
      "HDFCLIFE",
      "LTFOODS",
      "LICI",
+     "MPHASIS",
+     "POLYMED",
      "MOTHERSON"
     ]
    },
@@ -7634,20 +10756,30 @@
     "note": "today's range is the narrowest of the last 7 days while the close is above the 50-day average - a quiet day that often comes before a bigger move",
     "error": null,
     "matches": [
+     "ABB",
+     "ABCAPITAL",
      "AEGISVOPAK",
      "AUROPHARMA",
+     "BANKINDIA",
      "MAHABANK",
+     "GROWW",
      "BOSCHLTD",
      "CANBK",
      "CHOICEIN",
      "COFORGE",
+     "DOMS",
      "DABUR",
+     "DATAPATTNS",
+     "DEEPAKNTR",
      "DIVISLAB",
      "ETERNAL",
      "NYKAA",
      "FSL",
+     "FRACTAL",
+     "GRASIM",
      "HINDUNILVR",
      "POWERINDIA",
+     "HONASA",
      "INDIANB",
      "IEX",
      "IGIL",
@@ -7656,8 +10788,10 @@
      "NTPC",
      "PERSISTENT",
      "PNB",
+     "ENRIN",
      "SBIN",
      "SWANCORP",
+     "SYNGENE",
      "TATACAP",
      "TATAELXSI",
      "TENNIND",
@@ -7688,6 +10822,7 @@
     "note": "RSI(14) below 40 while the close is above the 200-day average",
     "error": null,
     "matches": [
+     "FINCABLES",
      "JSWINFRA",
      "KARURVYSYA",
      "NUVOCO",
@@ -7704,16 +10839,23 @@
     "note": "ADX(14) above 25 with buyers in control (+DI above -DI) and the close above the 50-day EMA",
     "error": null,
     "matches": [
+     "360ONE",
+     "ABBOTINDIA",
      "ACE",
      "ACUTAAS",
      "ABREL",
+     "CPPLUS",
+     "AEGISLOG",
      "AEGISVOPAK",
      "AETHER",
      "ABDL",
      "AMBER",
+     "ANANDRATHI",
      "ANGELONE",
      "ANTHEM",
+     "ANURAS",
      "APOLLOHOSP",
+     "APOLLOTYRE",
      "ASAHIINDIA",
      "ASTERDM",
      "ATHERENERG",
@@ -7722,13 +10864,21 @@
      "BEML",
      "BLS",
      "BSE",
+     "BAJFINANCE",
      "BAJAJFINSV",
+     "BALKRISIND",
      "BANKBARODA",
+     "BANKINDIA",
      "MAHABANK",
      "BDL",
      "BHARATFORG",
+     "GROWW",
+     "BIOCON",
      "BBOX",
+     "BLUESTARCO",
      "BOSCHLTD",
+     "BRIGADE",
+     "CIEINDIA",
      "CANBK",
      "CENTRALBK",
      "CMPDI",
@@ -7736,71 +10886,122 @@
      "CIPLA",
      "COHANCE",
      "CAMS",
+     "CRAFTSMAN",
      "CUPID",
      "CYIENT",
      "DLF",
+     "DOMS",
      "DABUR",
+     "DATAPATTNS",
+     "DEEPAKFERT",
      "DELHIVERY",
      "DIVISLAB",
+     "LALPATHLAB",
+     "EIHOTEL",
      "EICHERMOT",
+     "EMCURE",
      "ENDURANCE",
      "ETERNAL",
      "NYKAA",
+     "FACT",
+     "FORCEMOT",
+     "FORTIS",
      "GILLETTE",
+     "GLAND",
+     "GLAXO",
      "GLENMARK",
+     "MEDANTA",
+     "GODREJPROP",
+     "GESHIP",
+     "FLUOROCHEM",
      "HCLTECH",
+     "HDFCAMC",
      "HDFCBANK",
      "HDFCLIFE",
+     "HEGAM",
      "HSCL",
      "HAL",
      "HINDPETRO",
      "HINDUNILVR",
+     "HONASA",
      "ICICIBANK",
+     "INOXINDIA",
      "ITCHOTELS",
      "ITC",
      "INDIANB",
      "INDHOTEL",
      "IOC",
      "IREDA",
+     "INDUSINDBK",
      "IGIL",
      "JKTYRE",
      "JYOTICNC",
+     "KPRMILL",
      "KALYANKJIL",
+     "KFINTECH",
      "KOTAKBANK",
+     "LTTS",
      "LT",
      "LAURUSLABS",
+     "LEMONTREE",
+     "MRF",
      "MTARTECH",
      "M&M",
      "MANKIND",
+     "MARICO",
      "MARUTI",
+     "MFSL",
+     "MAXHEALTH",
      "MEESHO",
      "MINDACORP",
      "MSUMI",
+     "MOTILALOFS",
      "MCX",
      "NATCOPHARM",
      "NH",
+     "NAVINFLUOR",
+     "NEULANDLAB",
+     "OBEROIRLTY",
      "POLICYBZR",
+     "PVRINOX",
+     "PARADEEP",
      "PETRONET",
      "PHOENIXLTD",
      "PPLPHARMA",
      "POONAWALLA",
+     "PRESTIGE",
+     "PRIVISCL",
      "PNB",
      "RBLBANK",
      "RKFORGE",
+     "RUBICON",
+     "SBILIFE",
      "SRF",
+     "SAILIFE",
      "SANSERA",
+     "SCHAEFFLER",
+     "SHYAMMETL",
+     "ENRIN",
+     "SOBHA",
      "SONACOMS",
+     "STARHEALTH",
      "SBIN",
      "SUNPHARMA",
      "SWIGGY",
+     "SYNGENE",
      "TATACHEM",
+     "TATACOMM",
      "TCS",
+     "TATACONSUM",
      "TECHM",
+     "TORNTPHARM",
      "TRIDENT",
      "UNOMINDA",
      "ULTRACEMCO",
      "UNIONBANK",
+     "UBL",
      "URBANCO",
+     "VIJAYA",
      "WELSPUNLIV",
      "WOCKPHARMA",
      "ZENTEC",
@@ -7814,7 +11015,9 @@
     "source": "",
     "note": "close crosses above Supertrend(10, 3)",
     "error": null,
-    "matches": []
+    "matches": [
+     "SHRIPISTON"
+    ]
    },
    {
     "id": "volume_shocker",
@@ -7824,7 +11027,8 @@
     "note": "today's volume above 5x its 10-day average and the price up more than 5% on the day",
     "error": null,
     "matches": [
-     "SJVN"
+     "SJVN",
+     "SHRIPISTON"
     ]
    }
   ],
