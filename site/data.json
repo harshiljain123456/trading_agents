@@ -1,6 +1,6 @@
 {
  "universe": "nifty50",
- "updated": "18-Dec-2026 22:13 IST",
+ "updated": "22-Dec-2026 01:37 IST",
  "as_of": "Fri 18-Dec-2026",
  "next_session": "Mon 21-Dec",
  "filter": "INVESTED",
@@ -1853,14 +1853,14 @@
    "close": 25728.55078125,
    "agent": "market_intel",
    "signal": "HOLD",
-   "confidence": 0.063,
+   "confidence": 0.068,
    "available": true,
-   "summary": "proxy flow +0.21 and momentum +0.08 (no real order-flow data)",
-   "why": "Neutral: recent momentum is positive (+0.08) and buying-vs-selling pressure (estimated from price ticks) is +0.21; combined score +0.13 is inside +/-0.15. (NSE has no real order-flow data, so this is an estimate.)",
+   "summary": "proxy flow +0.23 and momentum +0.09 (no real order-flow data)",
+   "why": "Neutral: recent momentum is positive (+0.09) and buying-vs-selling pressure (estimated from price ticks) is +0.23; combined score +0.14 is inside +/-0.15. (NSE has no real order-flow data, so this is an estimate.)",
    "inputs": {
-    "cvd_norm": 0.2088,
-    "inst_momentum": 0.0841,
-    "score": 0.1257,
+    "cvd_norm": 0.227,
+    "inst_momentum": 0.0893,
+    "score": 0.1352,
     "cvd_is_proxy": true,
     "proxy_mode": true
    }
@@ -1903,8 +1903,8 @@
     "bearish_sweep": false,
     "prior_low": 25104.8008,
     "prior_high": 26150.5508,
-    "cvd_norm_short": -1.0,
-    "absorption_ratio": 0.0,
+    "cvd_norm_short": -0.1236,
+    "absorption_ratio": 1.3623,
     "cvd_is_proxy": true
    }
   },
@@ -1922,7 +1922,7 @@
     "index_trend": 0.7709,
     "rel_strength": 0.0,
     "vix_term": 0.0,
-    "india_vix": 13.3925,
+    "india_vix": 13.39,
     "vix_pct": 0.424,
     "score": 0.3084,
     "coverage": 1.0
@@ -1963,7 +1963,7 @@
      {
       "agent": "market_intel",
       "signal": "HOLD",
-      "confidence": 0.063,
+      "confidence": 0.068,
       "input": 0.066,
       "weight": 1.4,
       "contribution": 0.018,
@@ -2108,7 +2108,7 @@
      "setups": 38,
      "target_pct": 0.3157894736842105,
      "stop_pct": 0.34210526315789475,
-     "avg_r": 0.33999671922422525
+     "avg_r": 0.33999671254038105
     },
     "agree": 3,
     "against": 0,
@@ -2125,7 +2125,7 @@
     "k": 1.0,
     "c": 199.94,
     "d": -0.02401639243525755,
-    "conf": 0.497,
+    "conf": 0.498,
     "S": 0.408,
     "why": "BUY: the weighted vote is +0.41 and strength 0.50 clears the 0.35 bar.",
     "plan": {
@@ -2159,7 +2159,7 @@
     "k": 1.0,
     "c": 59100.0,
     "d": 0.019844693701466687,
-    "conf": 0.491,
+    "conf": 0.49,
     "S": 0.378,
     "why": "BUY: the weighted vote is +0.38 and strength 0.49 clears the 0.35 bar.",
     "plan": {
@@ -2177,7 +2177,7 @@
      "setups": 55,
      "target_pct": 0.2,
      "stop_pct": 0.38181818181818183,
-     "avg_r": 0.21246881120069658
+     "avg_r": 0.21246877737190928
     },
     "agree": 3,
     "against": 0,
@@ -2212,7 +2212,7 @@
      "setups": 26,
      "target_pct": 0.2692307692307692,
      "stop_pct": 0.38461538461538464,
-     "avg_r": 0.1757128236614022
+     "avg_r": 0.17571272984496986
     },
     "agree": 3,
     "against": 0,
@@ -2247,7 +2247,7 @@
      "setups": 50,
      "target_pct": 0.24,
      "stop_pct": 0.42,
-     "avg_r": 0.24136250336997375
+     "avg_r": 0.24136256747849585
     },
     "agree": 2,
     "against": 0,
@@ -2282,7 +2282,7 @@
      "setups": 42,
      "target_pct": 0.16666666666666666,
      "stop_pct": 0.3333333333333333,
-     "avg_r": 0.2361005887966173
+     "avg_r": 0.23610021588180538
     },
     "agree": 2,
     "against": 0,
@@ -2316,7 +2316,7 @@
      "setups": 36,
      "target_pct": 0.1111111111111111,
      "stop_pct": 0.4722222222222222,
-     "avg_r": -0.029438317895142705
+     "avg_r": -0.029438439072534923
     },
     "agree": 3,
     "against": 0,
@@ -2351,7 +2351,7 @@
      "setups": 28,
      "target_pct": 0.2857142857142857,
      "stop_pct": 0.5714285714285714,
-     "avg_r": -0.012140663564839338
+     "avg_r": -0.012140651700764489
     },
     "agree": 3,
     "against": 0,
@@ -2385,7 +2385,7 @@
      "setups": 46,
      "target_pct": 0.1956521739130435,
      "stop_pct": 0.3695652173913043,
-     "avg_r": 0.16015853042496156
+     "avg_r": 0.160158415296328
     },
     "agree": 2,
     "against": 0,
@@ -2419,7 +2419,7 @@
      "setups": 46,
      "target_pct": 0.30434782608695654,
      "stop_pct": 0.43478260869565216,
-     "avg_r": 0.2741931875905372
+     "avg_r": 0.2741931976592707
     },
     "agree": 3,
     "against": 0,
@@ -2454,7 +2454,7 @@
      "setups": 42,
      "target_pct": 0.16666666666666666,
      "stop_pct": 0.5476190476190477,
-     "avg_r": -0.13665448952707268
+     "avg_r": -0.13665447697174257
     },
     "agree": 3,
     "against": 0,
@@ -2488,7 +2488,7 @@
      "setups": 29,
      "target_pct": 0.20689655172413793,
      "stop_pct": 0.41379310344827586,
-     "avg_r": 0.09825967108417259
+     "avg_r": 0.09825966042891164
     },
     "agree": 3,
     "against": 0,
@@ -2557,7 +2557,7 @@
      "setups": 49,
      "target_pct": 0.22448979591836735,
      "stop_pct": 0.30612244897959184,
-     "avg_r": 0.27783164980017594
+     "avg_r": 0.27783168220358556
     },
     "agree": 3,
     "against": 0,
@@ -2592,7 +2592,7 @@
      "setups": 29,
      "target_pct": 0.3103448275862069,
      "stop_pct": 0.3793103448275862,
-     "avg_r": 0.39044818443776036
+     "avg_r": 0.3904481296914375
     },
     "agree": 3,
     "against": 0,
@@ -2628,7 +2628,7 @@
      "setups": 31,
      "target_pct": 0.41935483870967744,
      "stop_pct": 0.3225806451612903,
-     "avg_r": 0.4950017103871636
+     "avg_r": 0.4950016964615647
     },
     "agree": 3,
     "against": 0,
@@ -2666,7 +2666,7 @@
      "setups": 15,
      "target_pct": 0.26666666666666666,
      "stop_pct": 0.26666666666666666,
-     "avg_r": 0.3298537468425823
+     "avg_r": 0.3298533655695207
     },
     "agree": 3,
     "against": 0,
@@ -2702,7 +2702,7 @@
      "setups": 39,
      "target_pct": 0.20512820512820512,
      "stop_pct": 0.38461538461538464,
-     "avg_r": 0.13990307578915176
+     "avg_r": 0.13990307051596892
     },
     "agree": 3,
     "against": 0,
@@ -2737,7 +2737,7 @@
      "setups": 39,
      "target_pct": 0.20512820512820512,
      "stop_pct": 0.4358974358974359,
-     "avg_r": 0.04187723069944994
+     "avg_r": 0.04187706332816109
     },
     "agree": 2,
     "against": 0,
@@ -2769,48 +2769,11 @@
      "setups": 32,
      "target_pct": 0.21875,
      "stop_pct": 0.5,
-     "avg_r": 0.10467550998329993
+     "avg_r": 0.10467549134944747
     },
     "agree": 3,
     "against": 0,
     "scans": [
-     "Strong uptrend (ADX)"
-    ]
-   },
-   {
-    "s": "CIPLA",
-    "n": "Cipla Ltd.",
-    "i": "Healthcare",
-    "t": "BUY",
-    "k": 1.0,
-    "c": 1589.5,
-    "d": 0.04537980927326535,
-    "conf": 0.433,
-    "S": 0.308,
-    "why": "BUY: the weighted vote is +0.31 and strength 0.43 clears the 0.35 bar.",
-    "plan": {
-     "entry": 1589.5,
-     "stop": 1523.28,
-     "target": 1721.94,
-     "risk": 66.22,
-     "stop_pct": 0.0417,
-     "rr": 2.0,
-     "atr": 33.11
-    },
-    "chk": "PASS",
-    "chk_why": "all checks pass",
-    "rp": {
-     "setups": 40,
-     "target_pct": 0.225,
-     "stop_pct": 0.4,
-     "avg_r": 0.16131064533255765
-    },
-    "agree": 3,
-    "against": 0,
-    "scans": [
-     "Bollinger band breakout",
-     "20-day high breakout with volume",
-     "52-week high breakout",
      "Strong uptrend (ADX)"
     ]
    },
@@ -2876,7 +2839,7 @@
      "setups": 39,
      "target_pct": 0.28205128205128205,
      "stop_pct": 0.3076923076923077,
-     "avg_r": 0.2919783521998135
+     "avg_r": 0.29197835219981355
     },
     "agree": 3,
     "against": 0,
@@ -2910,12 +2873,49 @@
      "setups": 37,
      "target_pct": 0.32432432432432434,
      "stop_pct": 0.35135135135135137,
-     "avg_r": 0.49787939554168836
+     "avg_r": 0.4978793941184085
     },
     "agree": 3,
     "against": 0,
     "scans": [
      "EMA20 reclaim in an uptrend",
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "CIPLA",
+    "n": "Cipla Ltd.",
+    "i": "Healthcare",
+    "t": "BUY",
+    "k": 1.0,
+    "c": 1589.5,
+    "d": 0.04537980927326535,
+    "conf": 0.424,
+    "S": 0.306,
+    "why": "BUY: the weighted vote is +0.31 and strength 0.42 clears the 0.35 bar.",
+    "plan": {
+     "entry": 1589.5,
+     "stop": 1523.28,
+     "target": 1721.94,
+     "risk": 66.22,
+     "stop_pct": 0.0417,
+     "rr": 2.0,
+     "atr": 33.11
+    },
+    "chk": "PASS",
+    "chk_why": "all checks pass",
+    "rp": {
+     "setups": 40,
+     "target_pct": 0.225,
+     "stop_pct": 0.4,
+     "avg_r": 0.1613103643862825
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
+     "Bollinger band breakout",
+     "20-day high breakout with volume",
+     "52-week high breakout",
      "Strong uptrend (ADX)"
     ]
    },
@@ -2927,7 +2927,7 @@
     "k": 1.0,
     "c": 2170.8,
     "d": 0.04616869823042169,
-    "conf": 0.415,
+    "conf": 0.413,
     "S": 0.272,
     "why": "BUY: the weighted vote is +0.27 and strength 0.41 clears the 0.35 bar.",
     "plan": {
@@ -2945,7 +2945,7 @@
      "setups": 56,
      "target_pct": 0.23214285714285715,
      "stop_pct": 0.4642857142857143,
-     "avg_r": 0.13921890616159627
+     "avg_r": 0.13921880449215088
     },
     "agree": 3,
     "against": 0,
@@ -3015,7 +3015,7 @@
      "setups": 39,
      "target_pct": 0.10256410256410256,
      "stop_pct": 0.6153846153846154,
-     "avg_r": -0.27389872924860226
+     "avg_r": -0.27389876058201995
     },
     "agree": 3,
     "against": 0,
@@ -3153,7 +3153,7 @@
      "setups": 45,
      "target_pct": 0.28888888888888886,
      "stop_pct": 0.4666666666666667,
-     "avg_r": 0.3027605574908393
+     "avg_r": 0.3027604656943866
     },
     "agree": 3,
     "against": 0,
@@ -3169,7 +3169,7 @@
     "k": 1.0,
     "c": 876.45,
     "d": -0.001196567285434491,
-    "conf": 0.405,
+    "conf": 0.404,
     "S": 0.331,
     "why": "BUY: the weighted vote is +0.33 and strength 0.40 clears the 0.35 bar.",
     "plan": {
@@ -3187,9 +3187,43 @@
      "setups": 41,
      "target_pct": 0.1951219512195122,
      "stop_pct": 0.43902439024390244,
-     "avg_r": 0.0918802351727677
+     "avg_r": 0.09187989414158823
     },
     "agree": 3,
+    "against": 0,
+    "scans": [
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "PETRONET",
+    "n": "Petronet LNG Ltd.",
+    "i": "Oil Gas & Consumable Fuels",
+    "t": "BUY",
+    "k": 1.0,
+    "c": 340.05,
+    "d": 0.013561811603483687,
+    "conf": 0.401,
+    "S": 0.266,
+    "why": "BUY: the weighted vote is +0.27 and strength 0.40 clears the 0.35 bar.",
+    "plan": {
+     "entry": 340.05,
+     "stop": 322.64,
+     "target": 374.87,
+     "risk": 17.41,
+     "stop_pct": 0.0512,
+     "rr": 2.0,
+     "atr": 8.7
+    },
+    "chk": "PASS",
+    "chk_why": "all checks pass",
+    "rp": {
+     "setups": 30,
+     "target_pct": 0.2,
+     "stop_pct": 0.5333333333333333,
+     "avg_r": 0.05289470457620407
+    },
+    "agree": 2,
     "against": 0,
     "scans": [
      "Strong uptrend (ADX)"
@@ -3221,7 +3255,7 @@
      "setups": 34,
      "target_pct": 0.20588235294117646,
      "stop_pct": 0.5,
-     "avg_r": -0.06945159899696388
+     "avg_r": -0.06945143681784817
     },
     "agree": 3,
     "against": 0,
@@ -3255,7 +3289,7 @@
      "setups": 42,
      "target_pct": 0.21428571428571427,
      "stop_pct": 0.42857142857142855,
-     "avg_r": 0.08699249190393318
+     "avg_r": 0.08699236531513346
     },
     "agree": 3,
     "against": 0,
@@ -3289,7 +3323,7 @@
      "setups": 27,
      "target_pct": 0.2962962962962963,
      "stop_pct": 0.4074074074074074,
-     "avg_r": 0.35459951375171433
+     "avg_r": 0.35459939717678174
     },
     "agree": 3,
     "against": 0,
@@ -3323,7 +3357,7 @@
      "setups": 47,
      "target_pct": 0.2127659574468085,
      "stop_pct": 0.425531914893617,
-     "avg_r": 0.1580760262601888
+     "avg_r": 0.15807610729090796
     },
     "agree": 2,
     "against": 0,
@@ -3357,7 +3391,7 @@
      "setups": 36,
      "target_pct": 0.05555555555555555,
      "stop_pct": 0.4166666666666667,
-     "avg_r": -0.18096577701315775
+     "avg_r": -0.18096582506689718
     },
     "agree": 3,
     "against": 0,
@@ -3393,7 +3427,7 @@
      "setups": 39,
      "target_pct": 0.1794871794871795,
      "stop_pct": 0.6153846153846154,
-     "avg_r": -0.22251711950387218
+     "avg_r": -0.22251708475588836
     },
     "agree": 3,
     "against": 0,
@@ -3428,7 +3462,7 @@
      "setups": 55,
      "target_pct": 0.2727272727272727,
      "stop_pct": 0.4,
-     "avg_r": 0.24773729299662192
+     "avg_r": 0.24773749899383507
     },
     "agree": 3,
     "against": 0,
@@ -3462,7 +3496,7 @@
      "setups": 40,
      "target_pct": 0.125,
      "stop_pct": 0.35,
-     "avg_r": 0.14298162315799903
+     "avg_r": 0.14298202617097405
     },
     "agree": 2,
     "against": 0,
@@ -3494,7 +3528,7 @@
      "setups": 34,
      "target_pct": 0.17647058823529413,
      "stop_pct": 0.35294117647058826,
-     "avg_r": 0.24420709188880774
+     "avg_r": 0.24420661891052498
     },
     "agree": 2,
     "against": 0,
@@ -3526,7 +3560,7 @@
      "setups": 38,
      "target_pct": 0.2894736842105263,
      "stop_pct": 0.39473684210526316,
-     "avg_r": 0.3086378016836123
+     "avg_r": 0.3086378557765342
     },
     "agree": 3,
     "against": 0,
@@ -3594,7 +3628,7 @@
      "setups": 52,
      "target_pct": 0.2692307692307692,
      "stop_pct": 0.4230769230769231,
-     "avg_r": 0.1839532784896505
+     "avg_r": 0.18395326281819668
     },
     "agree": 3,
     "against": 0,
@@ -3628,7 +3662,7 @@
      "setups": 37,
      "target_pct": 0.24324324324324326,
      "stop_pct": 0.43243243243243246,
-     "avg_r": 0.24002221157452422
+     "avg_r": 0.24002214715423756
     },
     "agree": 3,
     "against": 1,
@@ -3663,7 +3697,7 @@
      "setups": 43,
      "target_pct": 0.23255813953488372,
      "stop_pct": 0.4186046511627907,
-     "avg_r": 0.2902695220199601
+     "avg_r": 0.2902696611539286
     },
     "agree": 3,
     "against": 0,
@@ -3697,7 +3731,7 @@
      "setups": 56,
      "target_pct": 0.21428571428571427,
      "stop_pct": 0.375,
-     "avg_r": 0.23370455910113577
+     "avg_r": 0.23370450673198348
     },
     "agree": 3,
     "against": 0,
@@ -3713,7 +3747,7 @@
     "k": 1.0,
     "c": 385.0,
     "d": 0.015563159592441034,
-    "conf": 0.377,
+    "conf": 0.376,
     "S": 0.25,
     "why": "BUY: the weighted vote is +0.25 and strength 0.38 clears the 0.35 bar.",
     "plan": {
@@ -3737,40 +3771,6 @@
     "against": 0,
     "scans": [
      "52-week high breakout",
-     "Strong uptrend (ADX)"
-    ]
-   },
-   {
-    "s": "TECHM",
-    "n": "Tech Mahindra Ltd.",
-    "i": "Information Technology",
-    "t": "BUY",
-    "k": 1.0,
-    "c": 960.8,
-    "d": 0.0314546299441425,
-    "conf": 0.375,
-    "S": 0.286,
-    "why": "BUY: the weighted vote is +0.29 and strength 0.37 clears the 0.35 bar.",
-    "plan": {
-     "entry": 960.8,
-     "stop": 905.12,
-     "target": 1072.17,
-     "risk": 55.68,
-     "stop_pct": 0.058,
-     "rr": 2.0,
-     "atr": 27.84
-    },
-    "chk": "PASS",
-    "chk_why": "all checks pass",
-    "rp": {
-     "setups": 45,
-     "target_pct": 0.24444444444444444,
-     "stop_pct": 0.5111111111111111,
-     "avg_r": 0.1209856065256662
-    },
-    "agree": 3,
-    "against": 0,
-    "scans": [
      "Strong uptrend (ADX)"
     ]
    },
@@ -3834,12 +3834,46 @@
      "setups": 44,
      "target_pct": 0.29545454545454547,
      "stop_pct": 0.4090909090909091,
-     "avg_r": 0.36309840877528426
+     "avg_r": 0.36309842964087796
     },
     "agree": 2,
     "against": 0,
     "scans": [
      "EMA20 reclaim in an uptrend",
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "TECHM",
+    "n": "Tech Mahindra Ltd.",
+    "i": "Information Technology",
+    "t": "BUY",
+    "k": 1.0,
+    "c": 960.8,
+    "d": 0.0314546299441425,
+    "conf": 0.374,
+    "S": 0.286,
+    "why": "BUY: the weighted vote is +0.29 and strength 0.37 clears the 0.35 bar.",
+    "plan": {
+     "entry": 960.8,
+     "stop": 905.12,
+     "target": 1072.17,
+     "risk": 55.68,
+     "stop_pct": 0.058,
+     "rr": 2.0,
+     "atr": 27.84
+    },
+    "chk": "PASS",
+    "chk_why": "all checks pass",
+    "rp": {
+     "setups": 45,
+     "target_pct": 0.24444444444444444,
+     "stop_pct": 0.5111111111111111,
+     "avg_r": 0.12098545933581138
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
      "Strong uptrend (ADX)"
     ]
    },
@@ -3869,7 +3903,7 @@
      "setups": 63,
      "target_pct": 0.31746031746031744,
      "stop_pct": 0.25396825396825395,
-     "avg_r": 0.5036022923190946
+     "avg_r": 0.5036024152168642
     },
     "agree": 3,
     "against": 0,
@@ -3906,7 +3940,7 @@
      "setups": 34,
      "target_pct": 0.2647058823529412,
      "stop_pct": 0.20588235294117646,
-     "avg_r": 0.6455103240307005
+     "avg_r": 0.6455102385705555
     },
     "agree": 3,
     "against": 0,
@@ -3922,7 +3956,7 @@
     "k": 1.0,
     "c": 5561.5,
     "d": 0.02497235532620712,
-    "conf": 0.368,
+    "conf": 0.367,
     "S": 0.266,
     "why": "BUY: the weighted vote is +0.27 and strength 0.37 clears the 0.35 bar.",
     "plan": {
@@ -3940,7 +3974,7 @@
      "setups": 65,
      "target_pct": 0.26153846153846155,
      "stop_pct": 0.4,
-     "avg_r": 0.2509242751324996
+     "avg_r": 0.25092450360673735
     },
     "agree": 3,
     "against": 0,
@@ -3956,9 +3990,9 @@
     "k": 1.0,
     "c": 1265.0,
     "d": 0.0015835312747427555,
-    "conf": 0.366,
-    "S": 0.27,
-    "why": "BUY: the weighted vote is +0.27 and strength 0.37 clears the 0.35 bar.",
+    "conf": 0.362,
+    "S": 0.269,
+    "why": "BUY: the weighted vote is +0.27 and strength 0.36 clears the 0.35 bar.",
     "plan": {
      "entry": 1265.0,
      "stop": 1195.37,
@@ -3974,7 +4008,7 @@
      "setups": 51,
      "target_pct": 0.17647058823529413,
      "stop_pct": 0.45098039215686275,
-     "avg_r": 0.03267821602159735
+     "avg_r": 0.032678222179788996
     },
     "agree": 3,
     "against": 0,
@@ -4081,7 +4115,7 @@
      "setups": 50,
      "target_pct": 0.28,
      "stop_pct": 0.42,
-     "avg_r": 0.3420035479068868
+     "avg_r": 0.3420035420061286
     },
     "agree": 2,
     "against": 0,
@@ -4186,7 +4220,7 @@
      "setups": 17,
      "target_pct": 0.17647058823529413,
      "stop_pct": 0.35294117647058826,
-     "avg_r": 0.04921402414970871
+     "avg_r": 0.04921403967954102
     },
     "agree": 3,
     "against": 0,
@@ -4221,7 +4255,7 @@
      "setups": 49,
      "target_pct": 0.24489795918367346,
      "stop_pct": 0.3877551020408163,
-     "avg_r": 0.33003966992774786
+     "avg_r": 0.3300397684506775
     },
     "agree": 2,
     "against": 0,
@@ -4256,7 +4290,7 @@
      "setups": 44,
      "target_pct": 0.1590909090909091,
      "stop_pct": 0.5,
-     "avg_r": -0.08069264899866233
+     "avg_r": -0.08069264011648619
     },
     "agree": 3,
     "against": 0,
@@ -4290,7 +4324,7 @@
      "setups": 26,
      "target_pct": 0.11538461538461539,
      "stop_pct": 0.5,
-     "avg_r": -0.10086065054855133
+     "avg_r": -0.10086072122935383
     },
     "agree": 3,
     "against": 0,
@@ -4325,7 +4359,7 @@
      "setups": 52,
      "target_pct": 0.17307692307692307,
      "stop_pct": 0.4807692307692308,
-     "avg_r": 0.024669284922397193
+     "avg_r": 0.024669258544931103
     },
     "agree": 3,
     "against": 0,
@@ -4359,7 +4393,7 @@
      "setups": 24,
      "target_pct": 0.2916666666666667,
      "stop_pct": 0.2916666666666667,
-     "avg_r": 0.35869482398006897
+     "avg_r": 0.358694584893746
     },
     "agree": 3,
     "against": 0,
@@ -4428,7 +4462,7 @@
      "setups": 47,
      "target_pct": 0.1702127659574468,
      "stop_pct": 0.5106382978723404,
-     "avg_r": -0.04945214695747838
+     "avg_r": -0.049452049341732744
     },
     "agree": 3,
     "against": 0,
@@ -4462,41 +4496,7 @@
      "setups": 30,
      "target_pct": 0.23333333333333334,
      "stop_pct": 0.3333333333333333,
-     "avg_r": 0.32428095974408866
-    },
-    "agree": 3,
-    "against": 0,
-    "scans": [
-     "Strong uptrend (ADX)"
-    ]
-   },
-   {
-    "s": "LT",
-    "n": "Larsen & Toubro Ltd.",
-    "i": "Construction",
-    "t": "NEAR",
-    "k": 0.943,
-    "c": 4324.8,
-    "d": 0.008111842584498818,
-    "conf": 0.33,
-    "S": 0.226,
-    "why": "HOLD: the vote leans up (+0.23) but it is held back by: strength 0.33 below 0.35.",
-    "plan": {
-     "entry": 4324.8,
-     "stop": 4179.13,
-     "target": 4616.14,
-     "risk": 145.67,
-     "stop_pct": 0.0337,
-     "rr": 2.0,
-     "atr": 72.83
-    },
-    "chk": "PASS",
-    "chk_why": "all checks pass",
-    "rp": {
-     "setups": 56,
-     "target_pct": 0.26785714285714285,
-     "stop_pct": 0.44642857142857145,
-     "avg_r": 0.25352850975576635
+     "avg_r": 0.324280832941536
     },
     "agree": 3,
     "against": 0,
@@ -4530,7 +4530,7 @@
      "setups": 49,
      "target_pct": 0.16326530612244897,
      "stop_pct": 0.46938775510204084,
-     "avg_r": 0.016958999271804817
+     "avg_r": 0.016958845304074124
     },
     "agree": 3,
     "against": 0,
@@ -4540,32 +4540,32 @@
     ]
    },
    {
-    "s": "PETRONET",
-    "n": "Petronet LNG Ltd.",
-    "i": "Oil Gas & Consumable Fuels",
+    "s": "LT",
+    "n": "Larsen & Toubro Ltd.",
+    "i": "Construction",
     "t": "NEAR",
-    "k": 0.943,
-    "c": 340.05,
-    "d": 0.013561811603483687,
-    "conf": 0.33,
-    "S": 0.273,
-    "why": "HOLD: the vote leans up (+0.27) but it is held back by: strength 0.33 below 0.35.",
+    "k": 0.94,
+    "c": 4324.8,
+    "d": 0.008111842584498818,
+    "conf": 0.329,
+    "S": 0.226,
+    "why": "HOLD: the vote leans up (+0.23) but it is held back by: strength 0.33 below 0.35.",
     "plan": {
-     "entry": 340.05,
-     "stop": 322.64,
-     "target": 374.87,
-     "risk": 17.41,
-     "stop_pct": 0.0512,
+     "entry": 4324.8,
+     "stop": 4179.13,
+     "target": 4616.14,
+     "risk": 145.67,
+     "stop_pct": 0.0337,
      "rr": 2.0,
-     "atr": 8.7
+     "atr": 72.83
     },
     "chk": "PASS",
     "chk_why": "all checks pass",
     "rp": {
-     "setups": 30,
-     "target_pct": 0.2,
-     "stop_pct": 0.5333333333333333,
-     "avg_r": 0.05289452157132746
+     "setups": 56,
+     "target_pct": 0.26785714285714285,
+     "stop_pct": 0.44642857142857145,
+     "avg_r": 0.25352848680762896
     },
     "agree": 3,
     "against": 0,
@@ -4635,7 +4635,7 @@
      "setups": 40,
      "target_pct": 0.2,
      "stop_pct": 0.325,
-     "avg_r": 0.18063561646606266
+     "avg_r": 0.1806355004370906
     },
     "agree": 3,
     "against": 0,
@@ -4669,7 +4669,7 @@
      "setups": 32,
      "target_pct": 0.0625,
      "stop_pct": 0.65625,
-     "avg_r": -0.35152929395844196
+     "avg_r": -0.35152890237441836
     },
     "agree": 2,
     "against": 0,
@@ -4704,7 +4704,7 @@
      "setups": 26,
      "target_pct": 0.3076923076923077,
      "stop_pct": 0.4230769230769231,
-     "avg_r": 0.3650221372246572
+     "avg_r": 0.3650220354521994
     },
     "agree": 3,
     "against": 0,
@@ -4748,41 +4748,6 @@
     ]
    },
    {
-    "s": "TORNTPHARM",
-    "n": "Torrent Pharmaceuticals Ltd.",
-    "i": "Healthcare",
-    "t": "NEAR",
-    "k": 0.906,
-    "c": 5264.0,
-    "d": 0.01690331304935766,
-    "conf": 0.317,
-    "S": 0.196,
-    "why": "HOLD: the vote leans up (+0.20) but it is held back by: strength 0.32 below 0.35.",
-    "plan": {
-     "entry": 5264.0,
-     "stop": 5040.39,
-     "target": 5711.22,
-     "risk": 223.61,
-     "stop_pct": 0.0425,
-     "rr": 2.0,
-     "atr": 111.81
-    },
-    "chk": "PASS",
-    "chk_why": "all checks pass",
-    "rp": {
-     "setups": 50,
-     "target_pct": 0.16,
-     "stop_pct": 0.26,
-     "avg_r": 0.2655102580054608
-    },
-    "agree": 3,
-    "against": 0,
-    "scans": [
-     "52-week high breakout",
-     "Strong uptrend (ADX)"
-    ]
-   },
-   {
     "s": "UNIONBANK",
     "n": "Union Bank of India",
     "i": "Financial Services",
@@ -4808,12 +4773,47 @@
      "setups": 46,
      "target_pct": 0.391304347826087,
      "stop_pct": 0.45652173913043476,
-     "avg_r": 0.39532775970001
+     "avg_r": 0.39532775976194007
     },
     "agree": 2,
     "against": 0,
     "scans": [
      "EMA20 reclaim in an uptrend"
+    ]
+   },
+   {
+    "s": "TORNTPHARM",
+    "n": "Torrent Pharmaceuticals Ltd.",
+    "i": "Healthcare",
+    "t": "NEAR",
+    "k": 0.903,
+    "c": 5264.0,
+    "d": 0.01690331304935766,
+    "conf": 0.316,
+    "S": 0.195,
+    "why": "HOLD: the vote leans up (+0.20) but it is held back by: strength 0.32 below 0.35.",
+    "plan": {
+     "entry": 5264.0,
+     "stop": 5040.39,
+     "target": 5711.22,
+     "risk": 223.61,
+     "stop_pct": 0.0425,
+     "rr": 2.0,
+     "atr": 111.81
+    },
+    "chk": "PASS",
+    "chk_why": "all checks pass",
+    "rp": {
+     "setups": 50,
+     "target_pct": 0.16,
+     "stop_pct": 0.26,
+     "avg_r": 0.26551062495823075
+    },
+    "agree": 3,
+    "against": 0,
+    "scans": [
+     "52-week high breakout",
+     "Strong uptrend (ADX)"
     ]
    },
    {
@@ -4842,7 +4842,7 @@
      "setups": 33,
      "target_pct": 0.30303030303030304,
      "stop_pct": 0.3333333333333333,
-     "avg_r": 0.3280702285368055
+     "avg_r": 0.32807014908553966
     },
     "agree": 3,
     "against": 0,
@@ -4876,7 +4876,7 @@
      "setups": 32,
      "target_pct": 0.15625,
      "stop_pct": 0.375,
-     "avg_r": 0.09005505676848649
+     "avg_r": 0.09005470758216091
     },
     "agree": 2,
     "against": 1,
@@ -4908,7 +4908,7 @@
      "setups": 36,
      "target_pct": 0.1388888888888889,
      "stop_pct": 0.4722222222222222,
-     "avg_r": -0.011317662293802452
+     "avg_r": -0.01131765702810212
     },
     "agree": 3,
     "against": 0,
@@ -4942,7 +4942,7 @@
      "setups": 43,
      "target_pct": 0.18604651162790697,
      "stop_pct": 0.4883720930232558,
-     "avg_r": 0.02023928023175451
+     "avg_r": 0.02023930239916256
     },
     "agree": 2,
     "against": 0,
@@ -4976,7 +4976,7 @@
      "setups": 41,
      "target_pct": 0.17073170731707318,
      "stop_pct": 0.4878048780487805,
-     "avg_r": 0.04359002893547776
+     "avg_r": 0.043589925118591055
     },
     "agree": 2,
     "against": 0,
@@ -5010,7 +5010,7 @@
      "setups": 43,
      "target_pct": 0.18604651162790697,
      "stop_pct": 0.5116279069767442,
-     "avg_r": 0.0493611472121392
+     "avg_r": 0.04936102827672634
     },
     "agree": 2,
     "against": 0,
@@ -5044,7 +5044,7 @@
      "setups": 31,
      "target_pct": 0.12903225806451613,
      "stop_pct": 0.45161290322580644,
-     "avg_r": -0.08654998315457069
+     "avg_r": -0.0865496938316865
     },
     "agree": 3,
     "against": 0,
@@ -5078,7 +5078,7 @@
      "setups": 55,
      "target_pct": 0.21818181818181817,
      "stop_pct": 0.4,
-     "avg_r": 0.2251004668067518
+     "avg_r": 0.22510054808313082
     },
     "agree": 2,
     "against": 0,
@@ -5146,7 +5146,7 @@
      "setups": 33,
      "target_pct": 0.30303030303030304,
      "stop_pct": 0.3939393939393939,
-     "avg_r": 0.30479061058158213
+     "avg_r": 0.30479063788793065
     },
     "agree": 2,
     "against": 0,
@@ -5181,7 +5181,7 @@
      "setups": 48,
      "target_pct": 0.20833333333333334,
      "stop_pct": 0.4375,
-     "avg_r": 0.23532322200289169
+     "avg_r": 0.23532339085228507
     },
     "agree": 2,
     "against": 0,
@@ -5194,10 +5194,10 @@
     "n": "Tata Consumer Products Ltd.",
     "i": "Fast Moving Consumer Goods",
     "t": "NEAR",
-    "k": 0.809,
+    "k": 0.806,
     "c": 1166.2,
     "d": 0.01496949623313748,
-    "conf": 0.283,
+    "conf": 0.282,
     "S": 0.232,
     "why": "HOLD: the vote leans up (+0.23) but it is held back by: strength 0.28 below 0.35.",
     "plan": {
@@ -5215,7 +5215,7 @@
      "setups": 42,
      "target_pct": 0.23809523809523808,
      "stop_pct": 0.47619047619047616,
-     "avg_r": 0.0699609268059814
+     "avg_r": 0.06996113211217629
     },
     "agree": 3,
     "against": 0,
@@ -5321,7 +5321,7 @@
      "setups": 40,
      "target_pct": 0.25,
      "stop_pct": 0.375,
-     "avg_r": 0.1961636975387772
+     "avg_r": 0.19616375145833687
     },
     "agree": 2,
     "against": 0,
@@ -5422,7 +5422,7 @@
      "setups": 37,
      "target_pct": 0.1891891891891892,
      "stop_pct": 0.4594594594594595,
-     "avg_r": 0.040344790502684955
+     "avg_r": 0.04034467996951759
     },
     "agree": 2,
     "against": 0,
@@ -5453,10 +5453,10 @@
     "chk": "PASS",
     "chk_why": "all checks pass",
     "rp": {
-     "setups": 34,
-     "target_pct": 0.17647058823529413,
-     "stop_pct": 0.5,
-     "avg_r": -0.03539910437868321
+     "setups": 33,
+     "target_pct": 0.18181818181818182,
+     "stop_pct": 0.48484848484848486,
+     "avg_r": -0.012127631426931386
     },
     "agree": 3,
     "against": 0,
@@ -5492,7 +5492,7 @@
      "setups": 44,
      "target_pct": 0.1590909090909091,
      "stop_pct": 0.4090909090909091,
-     "avg_r": 0.1869794953328572
+     "avg_r": 0.18697941732049592
     },
     "agree": 2,
     "against": 0,
@@ -5526,7 +5526,7 @@
      "setups": 43,
      "target_pct": 0.16279069767441862,
      "stop_pct": 0.5581395348837209,
-     "avg_r": -0.14416039176958428
+     "avg_r": -0.1441604339318077
     },
     "agree": 3,
     "against": 0,
@@ -5558,10 +5558,10 @@
     "chk": "PASS",
     "chk_why": "passes; warnings: Results date",
     "rp": {
-     "setups": 34,
-     "target_pct": 0.29411764705882354,
-     "stop_pct": 0.47058823529411764,
-     "avg_r": 0.1202794429467932
+     "setups": 35,
+     "target_pct": 0.2857142857142857,
+     "stop_pct": 0.42857142857142855,
+     "avg_r": 0.12475563831744353
     },
     "agree": 3,
     "against": 0,
@@ -5596,48 +5596,12 @@
      "setups": 22,
      "target_pct": 0.4090909090909091,
      "stop_pct": 0.3181818181818182,
-     "avg_r": 0.5332797602943463
+     "avg_r": 0.5418469585467355
     },
     "agree": 2,
     "against": 0,
     "scans": [
      "EMA20 reclaim in an uptrend",
-     "Strong uptrend (ADX)"
-    ]
-   },
-   {
-    "s": "INDUSINDBK",
-    "n": "IndusInd Bank Ltd.",
-    "i": "Financial Services",
-    "t": "NEAR",
-    "k": 0.72,
-    "c": 1015.45,
-    "d": 0.03018159646096419,
-    "conf": 0.252,
-    "S": 0.157,
-    "why": "HOLD: the vote leans up (+0.16) but it is held back by: strength 0.25 below 0.35.",
-    "plan": {
-     "entry": 1015.45,
-     "stop": 958.14,
-     "target": 1130.06,
-     "risk": 57.31,
-     "stop_pct": 0.0564,
-     "rr": 2.0,
-     "atr": 28.65
-    },
-    "chk": "PASS",
-    "chk_why": "all checks pass",
-    "rp": {
-     "setups": 29,
-     "target_pct": 0.13793103448275862,
-     "stop_pct": 0.3793103448275862,
-     "avg_r": 0.023113969076335776
-    },
-    "agree": 2,
-    "against": 0,
-    "scans": [
-     "Bollinger band breakout",
-     "20-day high breakout with volume",
      "Strong uptrend (ADX)"
     ]
    },
@@ -5702,11 +5666,47 @@
      "setups": 33,
      "target_pct": 0.18181818181818182,
      "stop_pct": 0.5151515151515151,
-     "avg_r": -0.04617600299339241
+     "avg_r": -0.04617586541906981
     },
     "agree": 1,
     "against": 0,
     "scans": [
+     "Strong uptrend (ADX)"
+    ]
+   },
+   {
+    "s": "INDUSINDBK",
+    "n": "IndusInd Bank Ltd.",
+    "i": "Financial Services",
+    "t": "NEAR",
+    "k": 0.711,
+    "c": 1015.45,
+    "d": 0.03018159646096419,
+    "conf": 0.249,
+    "S": 0.156,
+    "why": "HOLD: the vote leans up (+0.16) but it is held back by: strength 0.25 below 0.35.",
+    "plan": {
+     "entry": 1015.45,
+     "stop": 958.14,
+     "target": 1130.06,
+     "risk": 57.31,
+     "stop_pct": 0.0564,
+     "rr": 2.0,
+     "atr": 28.65
+    },
+    "chk": "PASS",
+    "chk_why": "all checks pass",
+    "rp": {
+     "setups": 29,
+     "target_pct": 0.13793103448275862,
+     "stop_pct": 0.3793103448275862,
+     "avg_r": 0.023113931224580497
+    },
+    "agree": 2,
+    "against": 0,
+    "scans": [
+     "Bollinger band breakout",
+     "20-day high breakout with volume",
      "Strong uptrend (ADX)"
     ]
    },
@@ -5770,7 +5770,7 @@
      "setups": 33,
      "target_pct": 0.30303030303030304,
      "stop_pct": 0.48484848484848486,
-     "avg_r": 0.22334975881025873
+     "avg_r": 0.22334989260548768
     },
     "agree": 2,
     "against": 0,
@@ -5905,7 +5905,7 @@
      "setups": 28,
      "target_pct": 0.25,
      "stop_pct": 0.35714285714285715,
-     "avg_r": 0.25568606365888835
+     "avg_r": 0.25568606863598725
     },
     "agree": 2,
     "against": 0,
@@ -7183,7 +7183,7 @@
     "d": 0.0117,
     "b": "HOLD",
     "t": null,
-    "k": 0.589
+    "k": 0.586
    },
    {
     "s": "CRAFTSMAN",
@@ -8343,7 +8343,7 @@
     "d": 0.0302,
     "b": "HOLD",
     "t": "NEAR",
-    "k": 0.72
+    "k": 0.711
    },
    {
     "s": "NAUKRI",
@@ -8833,7 +8833,7 @@
     "d": 0.0081,
     "b": "HOLD",
     "t": "NEAR",
-    "k": 0.943
+    "k": 0.94
    },
    {
     "s": "LAURUSLABS",
@@ -8913,7 +8913,7 @@
     "d": 0.0376,
     "b": "HOLD",
     "t": null,
-    "k": 0.533
+    "k": 0.527
    },
    {
     "s": "MMTC",
@@ -9511,9 +9511,9 @@
     "i": "Oil Gas & Consumable Fuels",
     "c": 340.05,
     "d": 0.0136,
-    "b": "HOLD",
-    "t": "NEAR",
-    "k": 0.943
+    "b": "BUY",
+    "t": "BUY",
+    "k": 1.0
    },
    {
     "s": "PHOENIXLTD",
@@ -9693,7 +9693,7 @@
     "d": 0.0071,
     "b": "HOLD",
     "t": null,
-    "k": 0.669
+    "k": 0.649
    },
    {
     "s": "RECLTD",
@@ -9863,7 +9863,7 @@
     "d": -0.0006,
     "b": "HOLD",
     "t": null,
-    "k": 0.369
+    "k": 0.366
    },
    {
     "s": "SAGILITY",
@@ -9973,7 +9973,7 @@
     "d": 0.02,
     "b": "HOLD",
     "t": null,
-    "k": 0.313
+    "k": 0.32
    },
    {
     "s": "SHYAMMETL",
@@ -10183,7 +10183,7 @@
     "d": 0.017,
     "b": "HOLD",
     "t": null,
-    "k": 0.454
+    "k": 0.449
    },
    {
     "s": "TBOTEK",
@@ -10253,7 +10253,7 @@
     "d": 0.018,
     "b": "HOLD",
     "t": null,
-    "k": 0.646
+    "k": 0.643
    },
    {
     "s": "TATACONSUM",
@@ -10263,7 +10263,7 @@
     "d": 0.015,
     "b": "HOLD",
     "t": "NEAR",
-    "k": 0.809
+    "k": 0.806
    },
    {
     "s": "TATAELXSI",
@@ -10473,7 +10473,7 @@
     "d": 0.0169,
     "b": "HOLD",
     "t": "NEAR",
-    "k": 0.906
+    "k": 0.903
    },
    {
     "s": "TORNTPOWER",
@@ -10863,7 +10863,7 @@
     "d": 0.0043,
     "b": "HOLD",
     "t": null,
-    "k": 0.674
+    "k": 0.671
    },
    {
     "s": "ZYDUSWELL",
