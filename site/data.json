@@ -1,6 +1,6 @@
 {
  "universe": "nifty50",
- "updated": "01-Jan-2027 00:01 IST",
+ "updated": "02-Jan-2027 00:20 IST",
  "as_of": "Thu 31-Dec-2026",
  "next_session": "Fri 01-Jan",
  "filter": "INVESTED",
@@ -1855,14 +1855,14 @@
    "close": 25309.900390625,
    "agent": "market_intel",
    "signal": "HOLD",
-   "confidence": 0.025,
+   "confidence": 0.026,
    "available": true,
-   "summary": "proxy flow +0.18 and momentum -0.17 (no real order-flow data)",
-   "why": "Neutral: recent momentum is negative (-0.17) and buying-vs-selling pressure (estimated from price ticks) is +0.18; combined score -0.05 is inside +/-0.15. (NSE has no real order-flow data, so this is an estimate.)",
+   "summary": "proxy flow +0.19 and momentum -0.17 (no real order-flow data)",
+   "why": "Neutral: recent momentum is negative (-0.17) and buying-vs-selling pressure (estimated from price ticks) is +0.19; combined score -0.05 is inside +/-0.15. (NSE has no real order-flow data, so this is an estimate.)",
    "inputs": {
-    "cvd_norm": 0.1791,
-    "inst_momentum": -0.1655,
-    "score": -0.0507,
+    "cvd_norm": 0.1888,
+    "inst_momentum": -0.1717,
+    "score": -0.0515,
     "cvd_is_proxy": true,
     "proxy_mode": true
    }
@@ -1905,8 +1905,8 @@
     "bearish_sweep": false,
     "prior_low": 25027.25,
     "prior_high": 26142.0508,
-    "cvd_norm_short": -1.0,
-    "absorption_ratio": 0.0,
+    "cvd_norm_short": -0.4952,
+    "absorption_ratio": 0.7438,
     "cvd_is_proxy": true
    }
   },
@@ -1919,13 +1919,13 @@
    "confidence": 0.207,
    "available": true,
    "summary": "market mood +0.21 (3/3 inputs)",
-   "why": "Positive mood: the Nifty is above its 100-day average; the stock is lagging the Nifty over 3 months; India VIX is 13.4 (41% of the past year's readings were lower) (score +0.21).",
+   "why": "Positive mood: the Nifty is above its 100-day average; the stock is lagging the Nifty over 3 months; India VIX is 13.4 (40% of the past year's readings were lower) (score +0.21).",
    "inputs": {
     "index_trend": 0.5164,
     "rel_strength": 0.0,
     "vix_term": 0.0,
-    "india_vix": 13.3875,
-    "vix_pct": 0.408,
+    "india_vix": 13.37,
+    "vix_pct": 0.404,
     "score": 0.2066,
     "coverage": 1.0
    }
@@ -1965,7 +1965,7 @@
      {
       "agent": "market_intel",
       "signal": "HOLD",
-      "confidence": 0.025,
+      "confidence": 0.026,
       "input": 0.002,
       "weight": 1.4,
       "contribution": 0.001,
@@ -2110,7 +2110,7 @@
      "setups": 38,
      "target_pct": 0.21052631578947367,
      "stop_pct": 0.39473684210526316,
-     "avg_r": 0.11138980057635293
+     "avg_r": 0.1113899788474353
     },
     "agree": 2,
     "against": 0,
@@ -2142,7 +2142,7 @@
      "setups": 35,
      "target_pct": 0.2,
      "stop_pct": 0.4857142857142857,
-     "avg_r": -0.036602601908324726
+     "avg_r": -0.03660244374241102
     },
     "agree": 2,
     "against": 0,
@@ -2177,7 +2177,7 @@
      "setups": 29,
      "target_pct": 0.20689655172413793,
      "stop_pct": 0.41379310344827586,
-     "avg_r": 0.11966773954365113
+     "avg_r": 0.11966797234234322
     },
     "agree": 3,
     "against": 0,
@@ -2212,7 +2212,7 @@
      "setups": 26,
      "target_pct": 0.2692307692307692,
      "stop_pct": 0.4230769230769231,
-     "avg_r": 0.1491209653329001
+     "avg_r": 0.1491211169400236
     },
     "agree": 3,
     "against": 0,
@@ -2247,7 +2247,7 @@
      "setups": 36,
      "target_pct": 0.1111111111111111,
      "stop_pct": 0.4722222222222222,
-     "avg_r": -0.029438579962497366
+     "avg_r": -0.029438282345037068
     },
     "agree": 3,
     "against": 0,
@@ -2281,7 +2281,7 @@
      "setups": 46,
      "target_pct": 0.30434782608695654,
      "stop_pct": 0.43478260869565216,
-     "avg_r": 0.2741932388235319
+     "avg_r": 0.2741931619110678
     },
     "agree": 3,
     "against": 0,
@@ -2315,7 +2315,7 @@
      "setups": 40,
      "target_pct": 0.2,
      "stop_pct": 0.325,
-     "avg_r": 0.1806356186279982
+     "avg_r": 0.18063558934172105
     },
     "agree": 3,
     "against": 0,
@@ -2351,7 +2351,7 @@
      "setups": 57,
      "target_pct": 0.22807017543859648,
      "stop_pct": 0.3684210526315789,
-     "avg_r": 0.2714785061266789
+     "avg_r": 0.2714784837563386
     },
     "agree": 3,
     "against": 0,
@@ -2385,7 +2385,7 @@
      "setups": 25,
      "target_pct": 0.24,
      "stop_pct": 0.52,
-     "avg_r": 0.014498729634981208
+     "avg_r": 0.01449871545699743
     },
     "agree": 3,
     "against": 0,
@@ -2520,7 +2520,7 @@
      "setups": 38,
      "target_pct": 0.2894736842105263,
      "stop_pct": 0.2894736842105263,
-     "avg_r": 0.3259778069905114
+     "avg_r": 0.32597774529502255
     },
     "agree": 3,
     "against": 0,
@@ -2554,7 +2554,7 @@
      "setups": 39,
      "target_pct": 0.1794871794871795,
      "stop_pct": 0.6153846153846154,
-     "avg_r": -0.222517079352858
+     "avg_r": -0.22251711373646452
     },
     "agree": 3,
     "against": 0,
@@ -2588,7 +2588,7 @@
      "setups": 42,
      "target_pct": 0.16666666666666666,
      "stop_pct": 0.5476190476190477,
-     "avg_r": -0.13665450140360016
+     "avg_r": -0.13665450303533472
     },
     "agree": 3,
     "against": 0,
@@ -2622,7 +2622,7 @@
      "setups": 32,
      "target_pct": 0.21875,
      "stop_pct": 0.46875,
-     "avg_r": 0.17075578197867927
+     "avg_r": 0.17075571632687342
     },
     "agree": 3,
     "against": 0,
@@ -2656,7 +2656,7 @@
      "setups": 17,
      "target_pct": 0.17647058823529413,
      "stop_pct": 0.35294117647058826,
-     "avg_r": 0.04921422055780992
+     "avg_r": 0.04921404188356329
     },
     "agree": 1,
     "against": 0,
@@ -2756,7 +2756,7 @@
      "setups": 28,
      "target_pct": 0.21428571428571427,
      "stop_pct": 0.2857142857142857,
-     "avg_r": 0.18999011455927425
+     "avg_r": 0.1899901617432416
     },
     "agree": 3,
     "against": 0,
@@ -2790,7 +2790,7 @@
      "setups": 37,
      "target_pct": 0.24324324324324326,
      "stop_pct": 0.43243243243243246,
-     "avg_r": 0.24002211092988565
+     "avg_r": 0.2400222279701189
     },
     "agree": 1,
     "against": 0,
@@ -2824,7 +2824,7 @@
      "setups": 52,
      "target_pct": 0.2692307692307692,
      "stop_pct": 0.4230769230769231,
-     "avg_r": 0.1839532638151495
+     "avg_r": 0.18395335112798192
     },
     "agree": 3,
     "against": 0,
@@ -2858,7 +2858,7 @@
      "setups": 57,
      "target_pct": 0.24561403508771928,
      "stop_pct": 0.45614035087719296,
-     "avg_r": 0.17186414316957746
+     "avg_r": 0.17186429487567914
     },
     "agree": 3,
     "against": 0,
@@ -2960,7 +2960,7 @@
      "setups": 50,
      "target_pct": 0.24,
      "stop_pct": 0.3,
-     "avg_r": 0.3122748770020945
+     "avg_r": 0.3122751128238167
     },
     "agree": 3,
     "against": 0,
@@ -2994,7 +2994,7 @@
      "setups": 46,
      "target_pct": 0.1956521739130435,
      "stop_pct": 0.3695652173913043,
-     "avg_r": 0.16015841306665027
+     "avg_r": 0.16015853752964282
     },
     "agree": 3,
     "against": 0,
@@ -3028,7 +3028,7 @@
      "setups": 36,
      "target_pct": 0.05555555555555555,
      "stop_pct": 0.4166666666666667,
-     "avg_r": -0.1809657574339644
+     "avg_r": -0.18096536294899088
     },
     "agree": 2,
     "against": 0,
@@ -3096,7 +3096,7 @@
      "setups": 45,
      "target_pct": 0.17777777777777778,
      "stop_pct": 0.4888888888888889,
-     "avg_r": -0.03445493576504814
+     "avg_r": -0.034455025891675393
     },
     "agree": 3,
     "against": 0,
@@ -3130,7 +3130,7 @@
      "setups": 30,
      "target_pct": 0.4,
      "stop_pct": 0.3333333333333333,
-     "avg_r": 0.444835050685491
+     "avg_r": 0.4448351301205713
     },
     "agree": 3,
     "against": 0,
@@ -3164,7 +3164,7 @@
      "setups": 36,
      "target_pct": 0.25,
      "stop_pct": 0.3611111111111111,
-     "avg_r": 0.22902379974496367
+     "avg_r": 0.22902379974492057
     },
     "agree": 3,
     "against": 0,
@@ -3262,7 +3262,7 @@
      "setups": 39,
      "target_pct": 0.3076923076923077,
      "stop_pct": 0.3333333333333333,
-     "avg_r": 0.34572595272000056
+     "avg_r": 0.3457257489134205
     },
     "agree": 2,
     "against": 0,
@@ -3297,7 +3297,7 @@
      "setups": 44,
      "target_pct": 0.1590909090909091,
      "stop_pct": 0.4090909090909091,
-     "avg_r": 0.18697948106648765
+     "avg_r": 0.18697956037332517
     },
     "agree": 2,
     "against": 0,
@@ -3365,7 +3365,7 @@
      "setups": 29,
      "target_pct": 0.27586206896551724,
      "stop_pct": 0.5517241379310345,
-     "avg_r": -0.02042527749105003
+     "avg_r": -0.020425274854833805
     },
     "agree": 3,
     "against": 0,
@@ -3400,7 +3400,7 @@
      "setups": 28,
      "target_pct": 0.2857142857142857,
      "stop_pct": 0.5357142857142857,
-     "avg_r": 0.09094687385800979
+     "avg_r": 0.09094690729126863
     },
     "agree": 3,
     "against": 0,
@@ -3435,7 +3435,7 @@
      "setups": 63,
      "target_pct": 0.31746031746031744,
      "stop_pct": 0.25396825396825395,
-     "avg_r": 0.5036023783170985
+     "avg_r": 0.5036025107544737
     },
     "agree": 3,
     "against": 0,
@@ -3469,7 +3469,7 @@
      "setups": 38,
      "target_pct": 0.2894736842105263,
      "stop_pct": 0.42105263157894735,
-     "avg_r": 0.27241473374982705
+     "avg_r": 0.272414860233106
     },
     "agree": 3,
     "against": 0,
@@ -3503,7 +3503,7 @@
      "setups": 52,
      "target_pct": 0.17307692307692307,
      "stop_pct": 0.4807692307692308,
-     "avg_r": 0.024669406469142615
+     "avg_r": 0.024669371145478347
     },
     "agree": 3,
     "against": 0,
@@ -3537,7 +3537,7 @@
      "setups": 50,
      "target_pct": 0.24,
      "stop_pct": 0.42,
-     "avg_r": 0.24136250388845729
+     "avg_r": 0.24136251463458475
     },
     "agree": 2,
     "against": 0,
@@ -3569,7 +3569,7 @@
      "setups": 27,
      "target_pct": 0.2962962962962963,
      "stop_pct": 0.4074074074074074,
-     "avg_r": 0.35459951375171433
+     "avg_r": 0.35459939717678174
     },
     "agree": 3,
     "against": 0,
@@ -3637,7 +3637,7 @@
      "setups": 41,
      "target_pct": 0.17073170731707318,
      "stop_pct": 0.34146341463414637,
-     "avg_r": 0.22995035431826052
+     "avg_r": 0.22995081869326275
     },
     "agree": 2,
     "against": 0,
@@ -3671,7 +3671,7 @@
      "setups": 38,
      "target_pct": 0.23684210526315788,
      "stop_pct": 0.3684210526315789,
-     "avg_r": 0.22243222333117138
+     "avg_r": 0.22243205909305133
     },
     "agree": 2,
     "against": 0,
@@ -3774,7 +3774,7 @@
      "setups": 37,
      "target_pct": 0.13513513513513514,
      "stop_pct": 0.4594594594594595,
-     "avg_r": 0.00921681861270594
+     "avg_r": 0.009216803991966005
     },
     "agree": 3,
     "against": 0,
@@ -3808,7 +3808,7 @@
      "setups": 33,
      "target_pct": 0.30303030303030304,
      "stop_pct": 0.3333333333333333,
-     "avg_r": 0.3280702283683955
+     "avg_r": 0.32807019018015904
     },
     "agree": 3,
     "against": 0,
@@ -3874,7 +3874,7 @@
      "setups": 39,
      "target_pct": 0.1282051282051282,
      "stop_pct": 0.5897435897435898,
-     "avg_r": -0.1807044764286975
+     "avg_r": -0.18070454799469993
     },
     "agree": 3,
     "against": 0,
@@ -3941,7 +3941,7 @@
      "setups": 37,
      "target_pct": 0.32432432432432434,
      "stop_pct": 0.35135135135135137,
-     "avg_r": 0.4978793441789433
+     "avg_r": 0.49787955220299485
     },
     "agree": 2,
     "against": 0,
@@ -3973,7 +3973,7 @@
      "setups": 39,
      "target_pct": 0.20512820512820512,
      "stop_pct": 0.4358974358974359,
-     "avg_r": 0.04187715857386058
+     "avg_r": 0.041877157486229326
     },
     "agree": 2,
     "against": 0,
@@ -4005,7 +4005,7 @@
      "setups": 47,
      "target_pct": 0.1702127659574468,
      "stop_pct": 0.5106382978723404,
-     "avg_r": -0.04945223993202092
+     "avg_r": -0.049452263961956976
     },
     "agree": 2,
     "against": 0,
@@ -4040,7 +4040,7 @@
      "setups": 47,
      "target_pct": 0.2127659574468085,
      "stop_pct": 0.425531914893617,
-     "avg_r": 0.15807602722813754
+     "avg_r": 0.15807595363637764
     },
     "agree": 2,
     "against": 0,
@@ -4074,7 +4074,7 @@
      "setups": 34,
      "target_pct": 0.2647058823529412,
      "stop_pct": 0.20588235294117646,
-     "avg_r": 0.6455103675537412
+     "avg_r": 0.6455102537536249
     },
     "agree": 3,
     "against": 0,
@@ -4108,7 +4108,7 @@
      "setups": 49,
      "target_pct": 0.24489795918367346,
      "stop_pct": 0.40816326530612246,
-     "avg_r": 0.30867694859317885
+     "avg_r": 0.3086770271530793
     },
     "agree": 2,
     "against": 0,
@@ -4143,7 +4143,7 @@
      "setups": 51,
      "target_pct": 0.17647058823529413,
      "stop_pct": 0.45098039215686275,
-     "avg_r": 0.03267796058103805
+     "avg_r": 0.032677992773710696
     },
     "agree": 3,
     "against": 0,
@@ -4178,7 +4178,7 @@
      "setups": 65,
      "target_pct": 0.26153846153846155,
      "stop_pct": 0.4,
-     "avg_r": 0.2509242853476122
+     "avg_r": 0.25092447184278815
     },
     "agree": 2,
     "against": 0,
@@ -4210,7 +4210,7 @@
      "setups": 30,
      "target_pct": 0.2,
      "stop_pct": 0.5333333333333333,
-     "avg_r": 0.05289468938329353
+     "avg_r": 0.05289509706337771
     },
     "agree": 2,
     "against": 0,
@@ -4279,7 +4279,7 @@
      "setups": 29,
      "target_pct": 0.2413793103448276,
      "stop_pct": 0.27586206896551724,
-     "avg_r": 0.4735142752173026
+     "avg_r": 0.4735141300324513
     },
     "agree": 3,
     "against": 0,
@@ -4313,7 +4313,7 @@
      "setups": 44,
      "target_pct": 0.25,
      "stop_pct": 0.4772727272727273,
-     "avg_r": 0.2524784184436516
+     "avg_r": 0.2524783529666932
     },
     "agree": 3,
     "against": 0,
@@ -4347,7 +4347,7 @@
      "setups": 41,
      "target_pct": 0.1951219512195122,
      "stop_pct": 0.43902439024390244,
-     "avg_r": 0.09188020260753685
+     "avg_r": 0.09187961510160421
     },
     "agree": 2,
     "against": 0,
@@ -4379,7 +4379,7 @@
      "setups": 44,
      "target_pct": 0.29545454545454547,
      "stop_pct": 0.4090909090909091,
-     "avg_r": 0.36309842214117777
+     "avg_r": 0.3630983356941734
     },
     "agree": 1,
     "against": 0,
@@ -4479,7 +4479,7 @@
      "setups": 33,
      "target_pct": 0.30303030303030304,
      "stop_pct": 0.48484848484848486,
-     "avg_r": 0.22334981220533662
+     "avg_r": 0.22334980608677255
     },
     "agree": 2,
     "against": 0,
@@ -6853,7 +6853,7 @@
     "s": "IRCTC",
     "n": "Indian Railway Catering And Tourism Corporation Ltd.",
     "i": "Consumer Services",
-    "c": 431.8,
+    "c": 425.8,
     "d": 0.007,
     "b": "HOLD",
     "t": null,
@@ -8187,7 +8187,7 @@
     "d": -0.0029,
     "b": "HOLD",
     "t": null,
-    "k": 0.0
+    "k": 0.16
    },
    {
     "s": "PREMIERENE",
